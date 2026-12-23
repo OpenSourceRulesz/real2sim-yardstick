@@ -1,0 +1,354 @@
+{
+  "manifest_id": "ground_truth_corner_own_items_v1",
+  "created": "2026-12-22",
+  "source": "Dallas's own physical items, measured by Dallas; no published reference",
+  "axis_convention": "x=width, y=depth, z=height",
+  "provenance_labels": [
+    "measured",
+    "computed",
+    "estimated",
+    "templated",
+    "authored",
+    "unknown"
+  ],
+  "objects": [
+    {
+      "object_id": "own_001_box",
+      "identity": {
+        "name": "Box (rigid, Dallas's own)",
+        "shape": "box",
+        "reference_asset": "none \u2014 new object, measured from scratch; no published reference values retained",
+        "identity_rule": "Identity is this specific physical item, verified by Dallas's photo with ruler in frame. Fill in exact product/description in notes when chosen.",
+        "identity_verified_by_dallas": null
+      },
+      "dimensions_m": {
+        "value": null,
+        "provenance": "unknown",
+        "uncertainty": null,
+        "source": "not yet measured",
+        "method": null
+      },
+      "mass_kg": {
+        "value": null,
+        "provenance": "unknown",
+        "uncertainty": null,
+        "source": "not yet measured",
+        "method": null
+      },
+      "center_of_mass_m": {
+        "value": null,
+        "provenance": "unknown",
+        "uncertainty": null,
+        "source": "not yet measured; balance-edge optional",
+        "method": null
+      },
+      "inertia_kg_m2": {
+        "value": null,
+        "provenance": "unknown",
+        "uncertainty": null,
+        "source": "not household-measurable; stays unknown",
+        "method": null
+      },
+      "friction_static": {
+        "value": null,
+        "provenance": "unknown",
+        "uncertainty": null,
+        "source": "surface-pair specific; incline test only",
+        "method": null
+      },
+      "friction_dynamic": {
+        "value": null,
+        "provenance": "unknown",
+        "uncertainty": null,
+        "source": "known-force drag only; never from push video",
+        "method": null
+      },
+      "restitution": {
+        "value": null,
+        "provenance": "unknown",
+        "uncertainty": null,
+        "source": "drop test only, optional",
+        "method": null
+      },
+      "material": {
+        "value": null,
+        "provenance": "unknown",
+        "uncertainty": null,
+        "source": "record from item when chosen",
+        "method": null
+      }
+    },
+    {
+      "object_id": "own_002_mug",
+      "identity": {
+        "name": "Mug (Dallas's own)",
+        "shape": "mug",
+        "reference_asset": "none \u2014 new object, measured from scratch; no published reference values retained",
+        "identity_rule": "Identity is this specific physical item, verified by Dallas's photo with ruler in frame. Fill in exact product/description in notes when chosen.",
+        "identity_verified_by_dallas": null
+      },
+      "dimensions_m": {
+        "value": null,
+        "provenance": "unknown",
+        "uncertainty": null,
+        "source": "not yet measured",
+        "method": null
+      },
+      "mass_kg": {
+        "value": null,
+        "provenance": "unknown",
+        "uncertainty": null,
+        "source": "not yet measured",
+        "method": null
+      },
+      "center_of_mass_m": {
+        "value": null,
+        "provenance": "unknown",
+        "uncertainty": null,
+        "source": "not yet measured; balance-edge optional",
+        "method": null
+      },
+      "inertia_kg_m2": {
+        "value": null,
+        "provenance": "unknown",
+        "uncertainty": null,
+        "source": "not household-measurable; stays unknown",
+        "method": null
+      },
+      "friction_static": {
+        "value": null,
+        "provenance": "unknown",
+        "uncertainty": null,
+        "source": "surface-pair specific; incline test only",
+        "method": null
+      },
+      "friction_dynamic": {
+        "value": null,
+        "provenance": "unknown",
+        "uncertainty": null,
+        "source": "known-force drag only; never from push video",
+        "method": null
+      },
+      "restitution": {
+        "value": null,
+        "provenance": "unknown",
+        "uncertainty": null,
+        "source": "drop test only, optional",
+        "method": null
+      },
+      "material": {
+        "value": null,
+        "provenance": "unknown",
+        "uncertainty": null,
+        "source": "record from item when chosen",
+        "method": null
+      }
+    },
+    {
+      "object_id": "own_003_bottle",
+      "identity": {
+        "name": "Bottle (Dallas's own)",
+        "shape": "bottle",
+        "reference_asset": "none \u2014 new object, measured from scratch; no published reference values retained",
+        "identity_rule": "Identity is this specific physical item, verified by Dallas's photo with ruler in frame. Fill in exact product/description in notes when chosen.",
+        "identity_verified_by_dallas": null
+      },
+      "dimensions_m": {
+        "value": null,
+        "provenance": "unknown",
+        "uncertainty": null,
+        "source": "not yet measured",
+        "method": null
+      },
+      "mass_kg": {
+        "value": null,
+        "provenance": "unknown",
+        "uncertainty": null,
+        "source": "not yet measured",
+        "method": null
+      },
+      "center_of_mass_m": {
+        "value": null,
+        "provenance": "unknown",
+        "uncertainty": null,
+        "source": "not yet measured; balance-edge optional",
+        "method": null
+      },
+      "inertia_kg_m2": {
+        "value": null,
+        "provenance": "unknown",
+        "uncertainty": null,
+        "source": "not household-measurable; stays unknown",
+        "method": null
+      },
+      "friction_static": {
+        "value": null,
+        "provenance": "unknown",
+        "uncertainty": null,
+        "source": "surface-pair specific; incline test only",
+        "method": null
+      },
+      "friction_dynamic": {
+        "value": null,
+        "provenance": "unknown",
+        "uncertainty": null,
+        "source": "known-force drag only; never from push video",
+        "method": null
+      },
+      "restitution": {
+        "value": null,
+        "provenance": "unknown",
+        "uncertainty": null,
+        "source": "drop test only, optional",
+        "method": null
+      },
+      "material": {
+        "value": null,
+        "provenance": "unknown",
+        "uncertainty": null,
+        "source": "record from item when chosen",
+        "method": null
+      }
+    },
+    {
+      "object_id": "own_004_can",
+      "identity": {
+        "name": "Can (Dallas's own)",
+        "shape": "can",
+        "reference_asset": "none \u2014 new object, measured from scratch; no published reference values retained",
+        "identity_rule": "Identity is this specific physical item, verified by Dallas's photo with ruler in frame. Fill in exact product/description in notes when chosen.",
+        "identity_verified_by_dallas": null
+      },
+      "dimensions_m": {
+        "value": null,
+        "provenance": "unknown",
+        "uncertainty": null,
+        "source": "not yet measured",
+        "method": null
+      },
+      "mass_kg": {
+        "value": null,
+        "provenance": "unknown",
+        "uncertainty": null,
+        "source": "not yet measured",
+        "method": null
+      },
+      "center_of_mass_m": {
+        "value": null,
+        "provenance": "unknown",
+        "uncertainty": null,
+        "source": "not yet measured; balance-edge optional",
+        "method": null
+      },
+      "inertia_kg_m2": {
+        "value": null,
+        "provenance": "unknown",
+        "uncertainty": null,
+        "source": "not household-measurable; stays unknown",
+        "method": null
+      },
+      "friction_static": {
+        "value": null,
+        "provenance": "unknown",
+        "uncertainty": null,
+        "source": "surface-pair specific; incline test only",
+        "method": null
+      },
+      "friction_dynamic": {
+        "value": null,
+        "provenance": "unknown",
+        "uncertainty": null,
+        "source": "known-force drag only; never from push video",
+        "method": null
+      },
+      "restitution": {
+        "value": null,
+        "provenance": "unknown",
+        "uncertainty": null,
+        "source": "drop test only, optional",
+        "method": null
+      },
+      "material": {
+        "value": null,
+        "provenance": "unknown",
+        "uncertainty": null,
+        "source": "record from item when chosen",
+        "method": null
+      }
+    },
+    {
+      "object_id": "own_005_bowl",
+      "identity": {
+        "name": "Bowl (Dallas's own)",
+        "shape": "bowl",
+        "reference_asset": "none \u2014 new object, measured from scratch; no published reference values retained",
+        "identity_rule": "Identity is this specific physical item, verified by Dallas's photo with ruler in frame. Fill in exact product/description in notes when chosen.",
+        "identity_verified_by_dallas": null
+      },
+      "dimensions_m": {
+        "value": null,
+        "provenance": "unknown",
+        "uncertainty": null,
+        "source": "not yet measured",
+        "method": null
+      },
+      "mass_kg": {
+        "value": null,
+        "provenance": "unknown",
+        "uncertainty": null,
+        "source": "not yet measured",
+        "method": null
+      },
+      "center_of_mass_m": {
+        "value": null,
+        "provenance": "unknown",
+        "uncertainty": null,
+        "source": "not yet measured; balance-edge optional",
+        "method": null
+      },
+      "inertia_kg_m2": {
+        "value": null,
+        "provenance": "unknown",
+        "uncertainty": null,
+        "source": "not household-measurable; stays unknown",
+        "method": null
+      },
+      "friction_static": {
+        "value": null,
+        "provenance": "unknown",
+        "uncertainty": null,
+        "source": "surface-pair specific; incline test only",
+        "method": null
+      },
+      "friction_dynamic": {
+        "value": null,
+        "provenance": "unknown",
+        "uncertainty": null,
+        "source": "known-force drag only; never from push video",
+        "method": null
+      },
+      "restitution": {
+        "value": null,
+        "provenance": "unknown",
+        "uncertainty": null,
+        "source": "drop test only, optional",
+        "method": null
+      },
+      "material": {
+        "value": null,
+        "provenance": "unknown",
+        "uncertainty": null,
+        "source": "record from item when chosen",
+        "method": null
+      }
+    }
+  ],
+  "fields_requiring_dallas_physical_measurement": [
+    "choose + photograph each item (ruler in frame)",
+    "dimensions x/y/z (tape, mm)",
+    "mass (kitchen scale, x3)",
+    "optional: CoM balance-edge, incline static friction, drop restitution",
+    "dynamic friction only via known-force test, else unknown",
+    "inertia stays unknown"
+  ]
+}

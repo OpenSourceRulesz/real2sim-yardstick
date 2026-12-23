@@ -1,0 +1,32 @@
+{
+  "video": {
+    "path": "workspace/user/media_library/video/2b/2bd97eeae69c213b0f2d824aa67fd4ace680f0fb1f2e7e748e440141685def3f.mp4",
+    "sha256": "2bd97eeae69c213b0f2d824aa67fd4ace680f0fb1f2e7e748e440141685def3f",
+    "bytes": 26436167,
+    "duration_s": 101.905,
+    "width": 1280,
+    "height": 720,
+    "fps": 30,
+    "codec": "hevc Main 10 (hvc1), yuv420p10le, bt2020/HLG",
+    "audio": "aac 44.1kHz stereo (unused)",
+    "creation_time_utc": "2026-12-23T18:31:16Z",
+    "blurdetect_mean_1fps": 7.148
+  },
+  "contact_sheet": "results/desk_capture_20261223/frames/contact_sheet.jpg",
+  "coverage": "Full walk-around: both long sides, both ends, high and low angles across 12 sampled frames; all four items visible from multiple sides; desk legs/floor visible.",
+  "occlusion": "Robot arms (declared excluded) occlude the bottle-end corner in some frames; no scored item is occluded in all views. Translucent bottle/box and soft hat remain hard cases as labelled.",
+  "blur": "Contact-sheet frames sharp, item edges/labels readable; ffmpeg blurdetect mean 7.15 at 1 fps (reported, not thresholded). No sampled frame unusable.",
+  "protocol_compliance": [
+    "bottle upright in video (was on side in top-down still), full per Dallas",
+    "tape removed for orbit",
+    "box fully on desk, contents inside",
+    "items otherwise unmoved vs top-down still",
+    "duration 101.9 s, longer than 30-60 s ask (more coverage, no harm)"
+  ],
+  "verdict": "PASS - usable capture, no reshoot needed",
+  "next_options": [
+    "run a converter on the video and score vs manifest (needs Dallas go; commercial = terms/credits decision)",
+    "push updated manifest/sheet to private repo (needs Dallas go)",
+    "optional friction/CoM tests later; unknown fields do not block dims/mass/position scoring"
+  ]
+}

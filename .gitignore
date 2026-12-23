@@ -21,3 +21,9 @@ results/stage6_hifi/evaluation_rigid_groups.json
 results/stage5_controls/assets/
 results/stage5_controls/*_stdout.log
 *.npz
+
+# Personal raw capture media (Dallas desk video/photos): never committed.
+# Manifest records path + sha256 references only; contact sheet is derived.
+*.mp4
+*.mov
+results/desk_capture_20261223/blurdetect.log

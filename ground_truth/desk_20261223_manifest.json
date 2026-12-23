@@ -1,0 +1,553 @@
+{
+  "manifest_id": "desk_ground_truth_20261223",
+  "created": "2026-12-23",
+  "source": "Dallas's own desk items; dims/mass measured by Dallas 2026-12-23, transcribed from notebook photo; no published reference values used",
+  "axis_convention": "x=width, y=depth, z=height, as item sits on desk",
+  "provenance_labels": [
+    "measured",
+    "computed",
+    "estimated",
+    "templated",
+    "authored",
+    "unknown"
+  ],
+  "scene": {
+    "support": "desk_001",
+    "capture": "top-down still with tape in frame, then slow orbit video 30-60s, low angles, items unmoved between measuring and video",
+    "excluded_clutter_declared_before_capture": [
+      "robot arms at far end of desk",
+      "tape measure (keep for top-down still, remove for orbit or declare excluded)"
+    ],
+    "known_limits": [
+      "desk against wall: no full 360 orbit, wall side occluded",
+      "bottle and box are translucent: hard reconstruction cases, labelled as such, not hidden",
+      "hat is deformable: dims are as-sits, mass is the firm number",
+      "object positions on desk to be read from top-down photo with tape, provenance estimated-from-photo unless Dallas tapes them"
+    ],
+    "positions_on_desk_m": {
+      "value": {
+        "desk_002_akai_mpk_mini": [
+          0.41,
+          0.46
+        ],
+        "desk_003_water_bottle": [
+          0.11,
+          0.19
+        ],
+        "desk_004_hat": [
+          0.11,
+          0.61
+        ],
+        "desk_005_translucent_box": [
+          0.16,
+          0.9
+        ]
+      },
+      "uncertainty": {
+        "desk_002_akai_mpk_mini": [
+          0.04,
+          0.03
+        ],
+        "desk_003_water_bottle": [
+          0.03,
+          0.05
+        ],
+        "desk_004_hat": [
+          0.04,
+          0.05
+        ],
+        "desk_005_translucent_box": [
+          0.03,
+          0.03
+        ]
+      },
+      "provenance": "estimated",
+      "frame": "origin at desk corner, tape-zero end, left edge in top-down photo; x across width toward keyboard side, y along length toward box end, item centres, metres",
+      "source": "top-down still: y from tape readings, x from centre fraction across desk width; perspective uncertainty included; bottle y covers lying-centre to upright spot"
+    },
+    "photo_references": {
+      "top_down_still_with_tape": "workspace/user/files/EB293B59-BBD8-44F4-9863-1B9C2964E5E1-photo-7531CBCF-EEA5-4233-840C-10EC70241CC5.jpg",
+      "notebook_measurements": "workspace/user/files/B2B2F784-CBFC-43B9-8600-84261F9B34F1-photo-A2BBD5F4-C2D3-4BEF-BBCA-ED2046418ECA.jpg",
+      "setup_photo_earlier": "workspace/user/files/E2FBB42D-6F59-424C-B5A7-4DE5EDC38B52-photo-2B763AC9-29EF-425F-9ED1-85017B589E5E.jpg"
+    },
+    "measurement_notes": [
+      "uncertainty = half smallest reported increment (fraction resolution) only; instrument error not recorded",
+      "notebook LxWxH mapped to manifest x=width,y=depth,z=height using top-down photo orientation; original order in sheet notes",
+      "box contents inside visible in top-down photo; mass/dims as-is with contents, lid state not recorded",
+      "hat deformable: dims as-sits, mass is the firm number",
+      "desk mass not measured by design",
+      "bottle full and upright in orbit video (Dallas 2026-12-23); cap on in frames; mass as-weighed full",
+      "orbit video received 2026-12-23, 101.9 s 1280x720 30fps HEVC, sha256 recorded in scene.capture_video; capture PASS, no reshoot",
+      "positions_on_desk_m estimated from top-down still with stated uncertainties, provenance estimated not measured"
+    ],
+    "capture_video": {
+      "path": "workspace/user/media_library/video/2b/2bd97eeae69c213b0f2d824aa67fd4ace680f0fb1f2e7e748e440141685def3f.mp4",
+      "sha256": "2bd97eeae69c213b0f2d824aa67fd4ace680f0fb1f2e7e748e440141685def3f",
+      "duration_s": 101.905,
+      "resolution": "1280x720",
+      "fps": 30,
+      "codec": "hevc",
+      "verdict": "PASS - usable capture, no reshoot needed",
+      "contact_sheet": "results/desk_capture_20261223/frames/contact_sheet.jpg",
+      "assessment": "results/desk_capture_20261223/capture_assessment.json"
+    }
+  },
+  "objects": [
+    {
+      "object_id": "desk_001",
+      "identity": {
+        "name": "Desk (static support)",
+        "shape": "desk",
+        "reference_asset": "none - measured from scratch",
+        "identity_rule": "light wood top, against wall on one long side",
+        "identity_verified_by_dallas": true
+      },
+      "dimensions_m": {
+        "value": [
+          0.4953,
+          1.0033,
+          0.7493
+        ],
+        "provenance": "measured",
+        "uncertainty": [
+          0.00635,
+          0.00635,
+          0.00635
+        ],
+        "source": "Dallas physical measurement",
+        "method": "method=tape (inches, converted x0.0254); surface/setup=as sits on desk; date=2026-12-23; notebook LxWxH 39.5x19.5x29.5 in; x=width across desk, y=length along desk; no mass by design",
+        "interval": [
+          [
+            0.48895,
+            0.50165
+          ],
+          [
+            0.9969500000000001,
+            1.0096500000000002
+          ],
+          [
+            0.74295,
+            0.7556499999999999
+          ]
+        ]
+      },
+      "mass_kg": {
+        "value": null,
+        "provenance": "unknown",
+        "uncertainty": null,
+        "source": "not yet measured; skip rather than bathroom-scale guess for light items",
+        "method": null
+      },
+      "center_of_mass_m": {
+        "value": null,
+        "provenance": "unknown",
+        "uncertainty": null,
+        "source": "optional, skipped v1",
+        "method": null
+      },
+      "inertia_kg_m2": {
+        "value": null,
+        "provenance": "unknown",
+        "uncertainty": null,
+        "source": "not household-measurable",
+        "method": null
+      },
+      "friction_static": {
+        "value": null,
+        "provenance": "unknown",
+        "uncertainty": null,
+        "source": "optional, skipped v1",
+        "method": null
+      },
+      "friction_dynamic": {
+        "value": null,
+        "provenance": "unknown",
+        "uncertainty": null,
+        "source": "optional, skipped v1",
+        "method": null
+      },
+      "restitution": {
+        "value": null,
+        "provenance": "unknown",
+        "uncertainty": null,
+        "source": "optional, skipped v1",
+        "method": null
+      },
+      "material": {
+        "value": null,
+        "provenance": "unknown",
+        "uncertainty": null,
+        "source": "light wood top, against wall on one long side",
+        "method": null
+      }
+    },
+    {
+      "object_id": "desk_002_akai_mpk_mini",
+      "identity": {
+        "name": "Akai MPK mini MIDI keyboard",
+        "shape": "rigid box-like",
+        "reference_asset": "none - measured from scratch",
+        "identity_rule": "black/red, keys+ pads; identity readable in 2026-12-23 photo",
+        "identity_verified_by_dallas": true
+      },
+      "dimensions_m": {
+        "value": [
+          0.174625,
+          0.3175,
+          0.04826
+        ],
+        "provenance": "measured",
+        "uncertainty": [
+          0.001587,
+          0.00635,
+          0.00127
+        ],
+        "source": "Dallas physical measurement",
+        "method": "method=tape (inches, converted x0.0254); surface/setup=as sits on desk; date=2026-12-23; notebook LxWxH 6 7/8x12.5x1.9 in (L along desk=y); height presumably incl. knobs, unverified",
+        "interval": [
+          [
+            0.173038,
+            0.176212
+          ],
+          [
+            0.31115,
+            0.32385
+          ],
+          [
+            0.04699,
+            0.04953
+          ]
+        ]
+      },
+      "mass_kg": {
+        "value": 0.884505,
+        "provenance": "measured",
+        "uncertainty": 0.002268,
+        "source": "Dallas physical measurement",
+        "method": "method=scale (lb, converted); surface/setup=as-is; date=2026-12-23; notebook LxWxH 6 7/8x12.5x1.9 in (L along desk=y); height presumably incl. knobs, unverified",
+        "interval": [
+          0.8822369999999999,
+          0.886773
+        ]
+      },
+      "center_of_mass_m": {
+        "value": null,
+        "provenance": "unknown",
+        "uncertainty": null,
+        "source": "optional, skipped v1",
+        "method": null
+      },
+      "inertia_kg_m2": {
+        "value": null,
+        "provenance": "unknown",
+        "uncertainty": null,
+        "source": "not household-measurable",
+        "method": null
+      },
+      "friction_static": {
+        "value": null,
+        "provenance": "unknown",
+        "uncertainty": null,
+        "source": "optional, skipped v1",
+        "method": null
+      },
+      "friction_dynamic": {
+        "value": null,
+        "provenance": "unknown",
+        "uncertainty": null,
+        "source": "optional, skipped v1",
+        "method": null
+      },
+      "restitution": {
+        "value": null,
+        "provenance": "unknown",
+        "uncertainty": null,
+        "source": "optional, skipped v1",
+        "method": null
+      },
+      "material": {
+        "value": null,
+        "provenance": "unknown",
+        "uncertainty": null,
+        "source": "black/red, keys+ pads; identity readable in 2026-12-23 photo",
+        "method": null
+      }
+    },
+    {
+      "object_id": "desk_003_water_bottle",
+      "identity": {
+        "name": "Water bottle",
+        "shape": "cylinder, translucent",
+        "reference_asset": "none - measured from scratch",
+        "identity_rule": "clear plastic; FULL, cap on, upright in orbit video (on side in top-down still)",
+        "identity_verified_by_dallas": true
+      },
+      "dimensions_m": {
+        "value": [
+          0.06985,
+          0.06985,
+          0.2032
+        ],
+        "provenance": "measured",
+        "uncertainty": [
+          0.003175,
+          0.003175,
+          0.0127
+        ],
+        "source": "Dallas physical measurement",
+        "method": "method=tape (inches, converted x0.0254); surface/setup=as sits on desk; date=2026-12-23; notebook: 8 in tall, 2.75 in diameter (x=y=diameter, round); bottle full, cap on (Dallas 2026-12-23); mass as-weighed full",
+        "interval": [
+          [
+            0.066675,
+            0.07302499999999999
+          ],
+          [
+            0.066675,
+            0.07302499999999999
+          ],
+          [
+            0.1905,
+            0.21589999999999998
+          ]
+        ]
+      },
+      "mass_kg": {
+        "value": 0.562455,
+        "provenance": "measured",
+        "uncertainty": 0.002268,
+        "source": "Dallas physical measurement",
+        "method": "method=scale (lb, converted); surface/setup=as-is; date=2026-12-23; notebook: 8 in tall, 2.75 in diameter (x=y=diameter, round); bottle full, cap on (Dallas 2026-12-23); mass as-weighed full",
+        "interval": [
+          0.560187,
+          0.5647230000000001
+        ]
+      },
+      "center_of_mass_m": {
+        "value": null,
+        "provenance": "unknown",
+        "uncertainty": null,
+        "source": "optional, skipped v1",
+        "method": null
+      },
+      "inertia_kg_m2": {
+        "value": null,
+        "provenance": "unknown",
+        "uncertainty": null,
+        "source": "not household-measurable",
+        "method": null
+      },
+      "friction_static": {
+        "value": null,
+        "provenance": "unknown",
+        "uncertainty": null,
+        "source": "optional, skipped v1",
+        "method": null
+      },
+      "friction_dynamic": {
+        "value": null,
+        "provenance": "unknown",
+        "uncertainty": null,
+        "source": "optional, skipped v1",
+        "method": null
+      },
+      "restitution": {
+        "value": null,
+        "provenance": "unknown",
+        "uncertainty": null,
+        "source": "optional, skipped v1",
+        "method": null
+      },
+      "material": {
+        "value": null,
+        "provenance": "unknown",
+        "uncertainty": null,
+        "source": "clear plastic; record full/half/empty and cap on/off; upright pose preferred",
+        "method": null
+      }
+    },
+    {
+      "object_id": "desk_004_hat",
+      "identity": {
+        "name": "Hat (baseball cap)",
+        "shape": "deformable",
+        "reference_asset": "none - measured from scratch",
+        "identity_rule": "tan/red cap, soft; dims as it sits, do not flatten after measuring",
+        "identity_verified_by_dallas": true
+      },
+      "dimensions_m": {
+        "value": [
+          0.1778,
+          0.254,
+          0.05715
+        ],
+        "provenance": "measured",
+        "uncertainty": [
+          0.0127,
+          0.0127,
+          0.003175
+        ],
+        "source": "Dallas physical measurement",
+        "method": "method=tape (inches, converted x0.0254); surface/setup=as sits on desk; date=2026-12-23; notebook LxWxH 10x7x2.25 in (L along desk=y); deformable, dims as-sits",
+        "interval": [
+          [
+            0.16510000000000002,
+            0.1905
+          ],
+          [
+            0.24130000000000001,
+            0.2667
+          ],
+          [
+            0.053975,
+            0.060325
+          ]
+        ]
+      },
+      "mass_kg": {
+        "value": 0.056699,
+        "provenance": "measured",
+        "uncertainty": 0.001417,
+        "source": "Dallas physical measurement",
+        "method": "method=scale (oz, converted); surface/setup=as-is; date=2026-12-23; notebook LxWxH 10x7x2.25 in (L along desk=y); deformable, dims as-sits",
+        "interval": [
+          0.055282,
+          0.058116
+        ]
+      },
+      "center_of_mass_m": {
+        "value": null,
+        "provenance": "unknown",
+        "uncertainty": null,
+        "source": "optional, skipped v1",
+        "method": null
+      },
+      "inertia_kg_m2": {
+        "value": null,
+        "provenance": "unknown",
+        "uncertainty": null,
+        "source": "not household-measurable",
+        "method": null
+      },
+      "friction_static": {
+        "value": null,
+        "provenance": "unknown",
+        "uncertainty": null,
+        "source": "optional, skipped v1",
+        "method": null
+      },
+      "friction_dynamic": {
+        "value": null,
+        "provenance": "unknown",
+        "uncertainty": null,
+        "source": "optional, skipped v1",
+        "method": null
+      },
+      "restitution": {
+        "value": null,
+        "provenance": "unknown",
+        "uncertainty": null,
+        "source": "optional, skipped v1",
+        "method": null
+      },
+      "material": {
+        "value": null,
+        "provenance": "unknown",
+        "uncertainty": null,
+        "source": "tan/red cap, soft; dims as it sits, do not flatten after measuring",
+        "method": null
+      }
+    },
+    {
+      "object_id": "desk_005_translucent_box",
+      "identity": {
+        "name": "Translucent plastic box",
+        "shape": "rigid box, translucent",
+        "reference_asset": "none - measured from scratch",
+        "identity_rule": "clear container with lid; record empty vs contents-stay; fully on desk",
+        "identity_verified_by_dallas": true
+      },
+      "dimensions_m": {
+        "value": [
+          0.1016,
+          0.17145,
+          0.08255
+        ],
+        "provenance": "measured",
+        "uncertainty": [
+          0.003175,
+          0.003175,
+          0.003175
+        ],
+        "source": "Dallas physical measurement",
+        "method": "method=tape (inches, converted x0.0254); surface/setup=as sits on desk; date=2026-12-23; notebook LxWxH 6.75x4x3.25 in (L along desk=y); contents inside visible in top-down photo, mass/dims as-is with contents; lid state not recorded",
+        "interval": [
+          [
+            0.098425,
+            0.104775
+          ],
+          [
+            0.16827499999999998,
+            0.174625
+          ],
+          [
+            0.079375,
+            0.085725
+          ]
+        ]
+      },
+      "mass_kg": {
+        "value": 0.167262,
+        "provenance": "measured",
+        "uncertainty": 0.001417,
+        "source": "Dallas physical measurement",
+        "method": "method=scale (oz, converted); surface/setup=as-is; date=2026-12-23; notebook LxWxH 6.75x4x3.25 in (L along desk=y); contents inside visible in top-down photo, mass/dims as-is with contents; lid state not recorded",
+        "interval": [
+          0.165845,
+          0.168679
+        ]
+      },
+      "center_of_mass_m": {
+        "value": null,
+        "provenance": "unknown",
+        "uncertainty": null,
+        "source": "optional, skipped v1",
+        "method": null
+      },
+      "inertia_kg_m2": {
+        "value": null,
+        "provenance": "unknown",
+        "uncertainty": null,
+        "source": "not household-measurable",
+        "method": null
+      },
+      "friction_static": {
+        "value": null,
+        "provenance": "unknown",
+        "uncertainty": null,
+        "source": "optional, skipped v1",
+        "method": null
+      },
+      "friction_dynamic": {
+        "value": null,
+        "provenance": "unknown",
+        "uncertainty": null,
+        "source": "optional, skipped v1",
+        "method": null
+      },
+      "restitution": {
+        "value": null,
+        "provenance": "unknown",
+        "uncertainty": null,
+        "source": "optional, skipped v1",
+        "method": null
+      },
+      "material": {
+        "value": null,
+        "provenance": "unknown",
+        "uncertainty": null,
+        "source": "clear container with lid; record empty vs contents-stay; fully on desk",
+        "method": null
+      }
+    }
+  ]
+}
