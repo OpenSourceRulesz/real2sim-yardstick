@@ -1,0 +1,81 @@
+{
+  "source": "Calli et al. 2015, 'Benchmarking in Manipulation Research: Using the Yale-CMU-Berkeley Object and Model Set', IEEE RAM, Table 1. https://www.eng.yale.edu/grablab/pubs/Calli_RAM2015.pdf",
+  "objects": [
+    {
+      "object_id": "ycb_003_cracker_box",
+      "name": "Cracker box",
+      "mass_kg": 0.411,
+      "dimensions_m": [
+        0.158,
+        0.06,
+        0.21
+      ],
+      "published_dims_mm": [
+        60,
+        158,
+        210
+      ]
+    },
+    {
+      "object_id": "ycb_004_sugar_box",
+      "name": "Sugar box",
+      "mass_kg": 0.514,
+      "dimensions_m": [
+        0.089,
+        0.038,
+        0.175
+      ],
+      "published_dims_mm": [
+        38,
+        89,
+        175
+      ]
+    },
+    {
+      "object_id": "ycb_005_tomato_soup_can",
+      "name": "Tomato soup can",
+      "mass_kg": 0.349,
+      "dimensions_m": [
+        0.066,
+        0.066,
+        0.101
+      ],
+      "published_dims_mm": [
+        66,
+        101
+      ]
+    },
+    {
+      "object_id": "ycb_006_mustard_bottle",
+      "name": "Mustard bottle",
+      "mass_kg": 0.603,
+      "dimensions_m": [
+        0.095,
+        0.058,
+        0.19
+      ],
+      "published_dims_mm": [
+        58,
+        95,
+        190
+      ]
+    },
+    {
+      "object_id": "ycb_008_pudding_box",
+      "name": "Pudding box",
+      "mass_kg": 0.187,
+      "dimensions_m": [
+        0.11,
+        0.035,
+        0.089
+      ],
+      "published_dims_mm": [
+        35,
+        110,
+        89
+      ]
+    }
+  ],
+  "friction": "unknown for all (not published, not inferred)",
+  "scene_hash": "f6c2d26e142d6f44534d1e81b4a2fd6352a972d57514255bad0c9ae0ffeb08a3"
+}

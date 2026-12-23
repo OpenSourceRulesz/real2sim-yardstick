@@ -1,0 +1,3194 @@
+{
+  "raw_dir": "/home/hatch/workspace/goals/world-model-contribution/hidden_files/hifiscenes-first-look/scene_132",
+  "frozen_unix": 1797978613.3704472,
+  "note": "hash manifest only; raw files neither copied nor modified",
+  "file_count": 636,
+  "total_bytes": 156271006,
+  "files": [
+    {
+      "path": "gs/gaussian.usdz",
+      "bytes": 72385026,
+      "sha256": "9af5f42f676d578ea529f5ef28a4d48b1c2c87ed1e7497db60c481c7f5b0029e"
+    },
+    {
+      "path": "objects.json",
+      "bytes": 745079,
+      "sha256": "6b4c1d97b58955eb98ac39bde6307f8bce1e0cc8578d65fb59b6cc862815ee31"
+    },
+    {
+      "path": "scene.usdc",
+      "bytes": 17982943,
+      "sha256": "3f58e57c8bd89243cb80bce7385cb31d543f7ee02cfd4b145bfb93e197698edb"
+    },
+    {
+      "path": "textures/tex_000001.jpg",
+      "bytes": 270391,
+      "sha256": "bc0faae0ca2233c811a06f4e8c0c9ef4b509440bcbb6d1cd2243979628e89d63"
+    },
+    {
+      "path": "textures/tex_000002.png",
+      "bytes": 1142781,
+      "sha256": "61e83190afe08f562878316e8643ba21edd0ca07bb55e631c758f4c3445e238a"
+    },
+    {
+      "path": "textures/tex_000003.png",
+      "bytes": 298327,
+      "sha256": "68921722df8d19eb8a083b6701aadc5cc928843e5e5bfbdc1ecbc4d101fbd51e"
+    },
+    {
+      "path": "textures/tex_000004.png",
+      "bytes": 106716,
+      "sha256": "6c9bc6b43ef75689ab24326a6a2de5b5a06d60fa4799391a611aca61955744d4"
+    },
+    {
+      "path": "textures/tex_000005.png",
+      "bytes": 68618,
+      "sha256": "8af0a752584009bd4b7a4635d14b651a7ff7e7c56330565cbe4ac634f90b34d6"
+    },
+    {
+      "path": "textures/tex_000006.png",
+      "bytes": 63554,
+      "sha256": "e6f0d0420c6aeb5e221d461579d386ba16b52896cd718109fa5246af3aa5b34c"
+    },
+    {
+      "path": "textures/tex_000007.png",
+      "bytes": 161174,
+      "sha256": "7ff928112e95bb93df6bc4f11afb5743c8ceaad5cbffbcea94bc751ef30d8696"
+    },
+    {
+      "path": "textures/tex_000008.png",
+      "bytes": 104335,
+      "sha256": "49bf012b022072dd84041bc4e6fceb5f70642bfa7d40b7d3bba9bef48b0876c4"
+    },
+    {
+      "path": "textures/tex_000009.png",
+      "bytes": 115316,
+      "sha256": "595944bc2ad79649a4276c857ad983ce762f8f7e2e580ffdfe9c9b7a5bad8a50"
+    },
+    {
+      "path": "textures/tex_000010.png",
+      "bytes": 407845,
+      "sha256": "ca8cc71fb94ca7474632a01c25fc904f2e153d50d380887d7815851925db901b"
+    },
+    {
+      "path": "textures/tex_000011.png",
+      "bytes": 1521427,
+      "sha256": "223101a85a133c88da8887a3f4fbeadacefc3f6fe69e9c7cb2a7d2da8ab0fdc6"
+    },
+    {
+      "path": "textures/tex_000012.png",
+      "bytes": 320500,
+      "sha256": "fbfa411dac048654ba53a365b1f50363350b606f3d2f10dd28a975fdfc6c3ab2"
+    },
+    {
+      "path": "textures/tex_000013.png",
+      "bytes": 354651,
+      "sha256": "4bbfc9894c4e766586a0156f1f5edb8bb955b353734e0738823e4a96226e1af8"
+    },
+    {
+      "path": "textures/tex_000014.png",
+      "bytes": 1596807,
+      "sha256": "e54608023dfabe886abedd4ed2ad1e0a24200b9afa42992b98235adcf21183ec"
+    },
+    {
+      "path": "textures/tex_000015.png",
+      "bytes": 364472,
+      "sha256": "a40e2a9f12d56ac52e6c8ca8ec5a008a74404d7d701a4fecefdecace3ef82a16"
+    },
+    {
+      "path": "textures/tex_000016.png",
+      "bytes": 82526,
+      "sha256": "44a1f911959537765f8e87fbe7ab7095f6f7c4e747853f818565ed972294b4be"
+    },
+    {
+      "path": "textures/tex_000017.png",
+      "bytes": 105532,
+      "sha256": "5675befd264e7b214f633389ef51da4d1d8aa8e4e4f25a6d69cbdfeb5652356b"
+    },
+    {
+      "path": "textures/tex_000018.png",
+      "bytes": 62861,
+      "sha256": "89f6af47e49a41ed6eb3cf3607903e8001bc03a672e757d6e5d86e190c6d9a27"
+    },
+    {
+      "path": "textures/tex_000019.jpg",
+      "bytes": 132102,
+      "sha256": "9b7b70ab63c2800a85e0aa48d6aeecc5a94f030ba2f00db6b8419bd05eb7f04b"
+    },
+    {
+      "path": "textures/tex_000020.png",
+      "bytes": 25859,
+      "sha256": "fe8843f912421930d9d1aad8514dad7d099a56e3704932e3f4c740f171751498"
+    },
+    {
+      "path": "textures/tex_000021.png",
+      "bytes": 27207,
+      "sha256": "f072325e231a95fb60b8f683b9015109597c0654306f49f1d4f52e64b590c0ee"
+    },
+    {
+      "path": "textures/tex_000022.png",
+      "bytes": 53370,
+      "sha256": "61cf9426945c17275c2d2520855417c54aa2d8d93bebcb68bda9052bd159301f"
+    },
+    {
+      "path": "textures/tex_000023.png",
+      "bytes": 59538,
+      "sha256": "04229bfaaa33c034856b4290f0cc69525092e81940e9aae86edd946179a98e4c"
+    },
+    {
+      "path": "textures/tex_000024.png",
+      "bytes": 55113,
+      "sha256": "b62ee626d54c8547e51d6970a380bfcba2b4782ab4330187b909d48d37bb09b5"
+    },
+    {
+      "path": "textures/tex_000025.png",
+      "bytes": 128257,
+      "sha256": "8401bb4609959cbbf84e158437857f12468b09b4b719219a51a65da97ad527fb"
+    },
+    {
+      "path": "textures/tex_000026.png",
+      "bytes": 111075,
+      "sha256": "305c6347b47a6e403d285e649564e0adaa265ae143f7d904125398a4eebc9488"
+    },
+    {
+      "path": "textures/tex_000027.png",
+      "bytes": 71260,
+      "sha256": "b42d184b027c5a1f7a446c905dd49584e611fa4a9905f9833a2e3a09250a630f"
+    },
+    {
+      "path": "textures/tex_000028.jpg",
+      "bytes": 108470,
+      "sha256": "b03090aba282e41caf01174878421376b2462e88ef174605fc816ba1474baf67"
+    },
+    {
+      "path": "textures/tex_000029.png",
+      "bytes": 137933,
+      "sha256": "2ae11d9286b34688c43718e4b17f8631bb6b4a316b7a2673c6f08b979865dcf6"
+    },
+    {
+      "path": "textures/tex_000030.png",
+      "bytes": 197907,
+      "sha256": "b31403d45df048bf0ec3854ffaa1b7aacc01de8d9e3307d2c569edf18fafe530"
+    },
+    {
+      "path": "textures/tex_000031.png",
+      "bytes": 32411,
+      "sha256": "ac7ae4c19331679d31f24403a91bb2ca4f3dced23e7aa6153be4b83dacbc7ba8"
+    },
+    {
+      "path": "textures/tex_000032.png",
+      "bytes": 19179,
+      "sha256": "59c2e7f35254a6432db634a692db93883d6e2dc723b673e858a5a84c50b43017"
+    },
+    {
+      "path": "textures/tex_000033.png",
+      "bytes": 16322,
+      "sha256": "488d82c9190bf426700a4184cb4003246340d8b3113cda0f46d097e6a00cf081"
+    },
+    {
+      "path": "textures/tex_000034.png",
+      "bytes": 115606,
+      "sha256": "7b1a376629f20d72d9504a1e1b323b4c10dc981f31aa73768e8e07a3da9d1e6c"
+    },
+    {
+      "path": "textures/tex_000035.png",
+      "bytes": 72847,
+      "sha256": "ba5c301707f64f204279b6c6f74898c4ab40a61ef0d32b1ccd9585165abd7a70"
+    },
+    {
+      "path": "textures/tex_000036.png",
+      "bytes": 68974,
+      "sha256": "5ae1d4dd22d21dcf468ab09b7ab2e4e3c9d9b863daf8fde4095b7edf9ada4944"
+    },
+    {
+      "path": "textures/tex_000037.jpg",
+      "bytes": 124830,
+      "sha256": "1ac0726f7c8f719100865339212939880cd388fcd5eac114d7b6b9783e6cf40d"
+    },
+    {
+      "path": "textures/tex_000038.png",
+      "bytes": 87509,
+      "sha256": "63a60f2d6ba8421d259bace58a33c215cfffd1a62eea49541fbe45502e0f710c"
+    },
+    {
+      "path": "textures/tex_000039.png",
+      "bytes": 87973,
+      "sha256": "c3c170324b5de70a99be7b2266471ade76936fc8035965f3deff7e930b8a20d3"
+    },
+    {
+      "path": "textures/tex_000040.jpg",
+      "bytes": 214077,
+      "sha256": "0b3f75e203145c3c86161df32e0f493d34cc0649a06a5070dd86fd7abfa8c103"
+    },
+    {
+      "path": "textures/tex_000041.png",
+      "bytes": 389336,
+      "sha256": "a65c1fe973d3453dbc050a62b47ad55314050aa27a37815fc64a8bbce8fd1625"
+    },
+    {
+      "path": "textures/tex_000042.png",
+      "bytes": 268371,
+      "sha256": "d45c1ad8af5111adc01641fd29994c5258dbe7ffdaae0219031ab95ae79e627d"
+    },
+    {
+      "path": "textures/tex_000043.jpg",
+      "bytes": 139904,
+      "sha256": "7641bb1c6b7157fdcd0ec4483d907bceb2948a7694473018bce78c98fd31e87e"
+    },
+    {
+      "path": "textures/tex_000044.png",
+      "bytes": 264193,
+      "sha256": "4b6676ab22357e4a8728294338a04e33c991ffa73838b2f906606746d481ca9d"
+    },
+    {
+      "path": "textures/tex_000045.png",
+      "bytes": 267449,
+      "sha256": "ead276b71193cd665a1135f4a88bfb10da7c0ce698fe27ef083bfe0366be675b"
+    },
+    {
+      "path": "textures/tex_000046.png",
+      "bytes": 30200,
+      "sha256": "672fd86e716aec683c9d37e662ca21db8afa70eee05c9970373f306b4b4dd14c"
+    },
+    {
+      "path": "textures/tex_000047.png",
+      "bytes": 58859,
+      "sha256": "f2f05559fc2f48ff8a0160a9a93123dda124772a6638dcdf4b75a007c5e21a3e"
+    },
+    {
+      "path": "textures/tex_000048.png",
+      "bytes": 55796,
+      "sha256": "cb7a8e1e24002125961fb810babede4797eeb000b8fca51be44693788696ae00"
+    },
+    {
+      "path": "textures/tex_000049.png",
+      "bytes": 35869,
+      "sha256": "348249ea18073d3a448d134a8af4231c24dddb585e8b23bd60b364795085857f"
+    },
+    {
+      "path": "textures/tex_000050.png",
+      "bytes": 24296,
+      "sha256": "d9b7611ad389a895d004adbb5f535e80cc00f6300d84b647a9d50bd1d1f3b561"
+    },
+    {
+      "path": "textures/tex_000051.png",
+      "bytes": 24482,
+      "sha256": "5119d3af5beb82667fca4adb203d5e5a4d19fb75560a4d6938e5e77164d294b8"
+    },
+    {
+      "path": "textures/tex_000052.jpg",
+      "bytes": 115314,
+      "sha256": "8ba07459aacedf30d66ee688fc5493b64681b7078bbf3097aca39100d077e636"
+    },
+    {
+      "path": "textures/tex_000053.png",
+      "bytes": 81324,
+      "sha256": "70e7dd42053efbff9aae6be54f0583c179c7c90bc748e64c186717bc8fbf568c"
+    },
+    {
+      "path": "textures/tex_000054.png",
+      "bytes": 82079,
+      "sha256": "9d7daed11a4b3a6d36483b2cc208b8f3f7854f62156f3882eec7d8d7da693dca"
+    },
+    {
+      "path": "textures/tex_000055.png",
+      "bytes": 20429,
+      "sha256": "604affb1d5f8f7af5e2c559d8b706275a354877c6a21c624a8a5089a23702f6a"
+    },
+    {
+      "path": "textures/tex_000056.png",
+      "bytes": 19136,
+      "sha256": "904a15582e5f1269e999ae4860531000766caaaee542336a638f10a65b2a3671"
+    },
+    {
+      "path": "textures/tex_000057.png",
+      "bytes": 18727,
+      "sha256": "8be5dab2b9d4ab0894631d768ed2f1c77d9ac5b9ff52d2c16a69a6757fa92954"
+    },
+    {
+      "path": "textures/tex_000058.png",
+      "bytes": 316359,
+      "sha256": "e5415bd6eb734d4ec3edeeea88d5137bac028ed8c2708eec9740bd8d19497172"
+    },
+    {
+      "path": "textures/tex_000059.png",
+      "bytes": 207058,
+      "sha256": "890ff51359a68f03ac19507c6d0e93666c99ba1fb8b3ad88b4197598872fe99a"
+    },
+    {
+      "path": "textures/tex_000060.png",
+      "bytes": 196083,
+      "sha256": "f5a0d46dac83b18930ca2027f35a98bac8be83b7a9e8b8332f7069c527a593b6"
+    },
+    {
+      "path": "textures/tex_000061.jpg",
+      "bytes": 105300,
+      "sha256": "7a9cdb40008f952e9fc0584579e788131705589d3e2dde43a4bb523421bd586d"
+    },
+    {
+      "path": "textures/tex_000062.png",
+      "bytes": 123457,
+      "sha256": "017b0be872e1a24b7801e19525b6decada4dac7355c86ca4cc062a01119c9a3d"
+    },
+    {
+      "path": "textures/tex_000063.png",
+      "bytes": 83290,
+      "sha256": "e80b9788ed0d1dd8d85e311303bde3a409cce6ac449744242bc7909a667be253"
+    },
+    {
+      "path": "textures/tex_000064.png",
+      "bytes": 366432,
+      "sha256": "e5272bc77d99c13d9a4725d1179baf135119125413f2801dd6b549576f26e3b3"
+    },
+    {
+      "path": "textures/tex_000065.png",
+      "bytes": 1774020,
+      "sha256": "dc23ea7a7c2c1b1687545153dea6b6ec6360eff9df1fc3a1cc5bcd4be2409702"
+    },
+    {
+      "path": "textures/tex_000066.png",
+      "bytes": 312129,
+      "sha256": "3d72009b52f4bf41bdebcd29c2736dec6db6cf464d4603cc74a64ea7eecfdceb"
+    },
+    {
+      "path": "textures/tex_000067.png",
+      "bytes": 35018,
+      "sha256": "54c87671181ecf96cc51332f37374c56b904cf1ba3b94992cf3a525cf514a6e9"
+    },
+    {
+      "path": "textures/tex_000068.png",
+      "bytes": 60605,
+      "sha256": "9082796cdaad31e43b8f15cfd6c4cfb9dec01ff5d9bebb46ac3ca7b6f9c9be60"
+    },
+    {
+      "path": "textures/tex_000069.png",
+      "bytes": 56804,
+      "sha256": "9b78bb933e54857f3a4e904d29c100376b1fd4a04b1a8c4d46e884c53966b064"
+    },
+    {
+      "path": "textures/tex_000070.jpg",
+      "bytes": 87731,
+      "sha256": "2bbe9e7b67f45c3bfa02444cb97235d9abd2662ad12b97a35e232b55a6de5586"
+    },
+    {
+      "path": "textures/tex_000071.png",
+      "bytes": 58247,
+      "sha256": "a5cccc57e1566f2bc31de18102a872ce356702ebd58791678610b19c5b4c90e8"
+    },
+    {
+      "path": "textures/tex_000072.png",
+      "bytes": 69501,
+      "sha256": "f8706e2d5bab9dcbf02537df38075ddd918f7658d560c077cf1f721e1279c8f7"
+    },
+    {
+      "path": "textures/tex_000073.png",
+      "bytes": 39983,
+      "sha256": "0a0ec7e98e06fd427b485c69f6faa3b73618cfa000052b83dbf08eee1523d67b"
+    },
+    {
+      "path": "textures/tex_000074.png",
+      "bytes": 58440,
+      "sha256": "bdc6515af0325f470925b7731779ed3125f4b8dab88d4f0a13df139bc8d1c5f3"
+    },
+    {
+      "path": "textures/tex_000075.png",
+      "bytes": 56922,
+      "sha256": "f06202a50266c1ff69c1585118c325a757270b809dbd6aeaa001a87bbac1d0fd"
+    },
+    {
+      "path": "textures/tex_000076.png",
+      "bytes": 169003,
+      "sha256": "6f57b64488c3de5cc035153d7f7c0d197c5bfab47db0d74888914f177fea3f2a"
+    },
+    {
+      "path": "textures/tex_000077.png",
+      "bytes": 196562,
+      "sha256": "968881949cd39ef4508c704f7ec1443c649207108098b59dfdcd298a5f9350db"
+    },
+    {
+      "path": "textures/tex_000078.png",
+      "bytes": 184681,
+      "sha256": "310db7f4f91fcfaea370c0e2fbcc009436d483d76d8d0741ad324bd55e220694"
+    },
+    {
+      "path": "textures/tex_000079.jpg",
+      "bytes": 123226,
+      "sha256": "68851b181a9d6e8bf4423187d622a300e86076435d6243eb38df4def1c1545a9"
+    },
+    {
+      "path": "textures/tex_000080.png",
+      "bytes": 82123,
+      "sha256": "accca21d3e9a5b3c718e29e47f96ef623cf1879678654e539dde48e01b9c0c8c"
+    },
+    {
+      "path": "textures/tex_000081.png",
+      "bytes": 86472,
+      "sha256": "2f4596eaaabe3aa51d24fadd7e4bb57deef044286d9dd9cd1e3a0bacda877b12"
+    },
+    {
+      "path": "textures/tex_000082.png",
+      "bytes": 47141,
+      "sha256": "82f8d48778e10cd845cb077c0ebe70a14ad7b975d2cef4ee35c48bcf19097cca"
+    },
+    {
+      "path": "textures/tex_000083.png",
+      "bytes": 29757,
+      "sha256": "3c3fc45b2bfb83c87f82ddbe536d7dbaff7cac62fe044763808cd15d965cfcaf"
+    },
+    {
+      "path": "textures/tex_000084.png",
+      "bytes": 33307,
+      "sha256": "873b776268525b5f95c5f08a0e22b946ab553016bd00329c0ed3af4ddddeb23f"
+    },
+    {
+      "path": "textures/tex_000085.png",
+      "bytes": 11692,
+      "sha256": "2ad1e7ecdd53218eac3d91529b99659fd81e4819a9d8203abf5107b23b694cc5"
+    },
+    {
+      "path": "textures/tex_000086.png",
+      "bytes": 22281,
+      "sha256": "4dcea1d37bffafc0e154d07e7d2e116added2e05a556aeebea73c7eb20026170"
+    },
+    {
+      "path": "textures/tex_000087.png",
+      "bytes": 16951,
+      "sha256": "d359bcd59853b1a124eb90be22674749c196a20dc0b287f63b9c1e35d1913146"
+    },
+    {
+      "path": "textures/tex_000088.png",
+      "bytes": 185259,
+      "sha256": "441dabce4bd3f1b7e75fc7318fb5f55b96dce3a4ea0251e587787274438bc522"
+    },
+    {
+      "path": "textures/tex_000089.png",
+      "bytes": 198216,
+      "sha256": "ed7e72080fca3b8c016d0752c1e839f6fe70c68faf8b4d5dc5e215b15dcc24f9"
+    },
+    {
+      "path": "textures/tex_000090.png",
+      "bytes": 191312,
+      "sha256": "d00d1873a088be064208511e8d9544ec18c5ab1c401f241236afad3b05620263"
+    },
+    {
+      "path": "textures/tex_000091.png",
+      "bytes": 58155,
+      "sha256": "281ac3302751819b899a17db7c153e94d56bbf4f2111bf0623d67c72654e33b2"
+    },
+    {
+      "path": "textures/tex_000092.png",
+      "bytes": 32218,
+      "sha256": "3a46d697151581df1c11ebefe062f5ef6704225081eac26bf26c42700450ec91"
+    },
+    {
+      "path": "textures/tex_000093.png",
+      "bytes": 39027,
+      "sha256": "359c52b676e0a74c18507c683a28e412477c29c12b11f31b4935ceb4741a1ee6"
+    },
+    {
+      "path": "textures/tex_000094.png",
+      "bytes": 118956,
+      "sha256": "445402dcc1e50d9d5345cd7ee1791fc057b26c1c91d48215ea7d07dec2e7ba2f"
+    },
+    {
+      "path": "textures/tex_000095.png",
+      "bytes": 70114,
+      "sha256": "0041d83ee9e7f65e07364b46467b9a4e6a82068b1d5f26237869e3e240c6d16b"
+    },
+    {
+      "path": "textures/tex_000096.png",
+      "bytes": 62361,
+      "sha256": "cc74e94e286d81ad18777d6c37551cefc6482573ad16db43836ad70f61331d7c"
+    },
+    {
+      "path": "textures/tex_000097.png",
+      "bytes": 10619,
+      "sha256": "2a06907ee37051bb8fb84731653d0b8f20c810e955ff0ad846ea81f3e72b77f2"
+    },
+    {
+      "path": "textures/tex_000098.png",
+      "bytes": 22580,
+      "sha256": "33871d90d8036a632f211a486f32cf65332b50563cc55eb074e2241d7c6b6268"
+    },
+    {
+      "path": "textures/tex_000099.png",
+      "bytes": 17304,
+      "sha256": "326226ed9f672a5a00b7ea2589ca403259eee2dd9560dbd4feadef4d07ff8e31"
+    },
+    {
+      "path": "textures/tex_000100.jpg",
+      "bytes": 134979,
+      "sha256": "8564ecac99f4dc9055b25c130f1d809069ba6f13858d4b9badd7b39462a89a38"
+    },
+    {
+      "path": "textures/tex_000101.png",
+      "bytes": 27811,
+      "sha256": "4134eb88a982de2ce578b805f49aeed15398d0a90b2bac2f528132c4d25f533a"
+    },
+    {
+      "path": "textures/tex_000102.png",
+      "bytes": 21801,
+      "sha256": "3df4250241eb7c5bfbf80326ea37da95e1c2f09c2c68eb701f5caa07bbffb3bb"
+    },
+    {
+      "path": "textures/tex_000103.png",
+      "bytes": 98569,
+      "sha256": "31b89e2c32286cf48fc3ab08b64bdfb91abe95151ae62cc63455716d04b33f5d"
+    },
+    {
+      "path": "textures/tex_000104.png",
+      "bytes": 113430,
+      "sha256": "355c4dc550cbb22591fe2daa9e0f4f75bfedbe504569f9afc24b471964c19390"
+    },
+    {
+      "path": "textures/tex_000105.png",
+      "bytes": 70651,
+      "sha256": "a4fc6260b3ba62167f9af08e8a12cb4c9fb57ef7f77edda37e9b000c4cb18257"
+    },
+    {
+      "path": "textures/tex_000106.png",
+      "bytes": 47148,
+      "sha256": "e367cee332901433baf0aaf2bd38bd0f3895441c05f8000f3b53b008f6589d0c"
+    },
+    {
+      "path": "textures/tex_000107.png",
+      "bytes": 28387,
+      "sha256": "6cc92267f6fbed5b943ccf45aafd155fcb4b1e2a91b093cc921bfbdb995758a6"
+    },
+    {
+      "path": "textures/tex_000108.png",
+      "bytes": 31228,
+      "sha256": "b587c7a203508ccbea9360c1c7b266c9eacfbc505ea1f7b4defb3067b44830ea"
+    },
+    {
+      "path": "textures/tex_000109.jpg",
+      "bytes": 121133,
+      "sha256": "77b4368b25a55c42cbe2b4f78824c4edd18528d40da76e3b4889a1c756e81ed4"
+    },
+    {
+      "path": "textures/tex_000110.png",
+      "bytes": 193663,
+      "sha256": "66ee2d995df3b2a54222205657a47db14cd8cbfb66ae833a2b36dcd313c0a5a0"
+    },
+    {
+      "path": "textures/tex_000111.png",
+      "bytes": 182682,
+      "sha256": "38cf86069f90b7b3ef97a3f634c63d66ffcae1d3f616c82b0f7c5210ac78b50a"
+    },
+    {
+      "path": "textures/tex_000112.jpg",
+      "bytes": 161881,
+      "sha256": "d7c790cd450db1765dc0bcf5209a665ce0f458b732f30218d03c8247aee6229d"
+    },
+    {
+      "path": "textures/tex_000113.png",
+      "bytes": 118491,
+      "sha256": "75e88bbe494b4bef9b88ed4cebc91f3c9925ab205c1440f51af19d1fd004befc"
+    },
+    {
+      "path": "textures/tex_000114.png",
+      "bytes": 77380,
+      "sha256": "3f3b82e7c01d659a4adc1f142e099196e32fa41a374f2c9dfa1dc09bbc26b73a"
+    },
+    {
+      "path": "textures/tex_000115.png",
+      "bytes": 62514,
+      "sha256": "a15fe2d320bea26cfc21597b04a65fb377686026c39fda297486b6c333d9ccd9"
+    },
+    {
+      "path": "textures/tex_000116.png",
+      "bytes": 33240,
+      "sha256": "25d9d82c65345aedffcf9a94b6cce18242e6513e6638ccedcc26f9cc299e9518"
+    },
+    {
+      "path": "textures/tex_000117.png",
+      "bytes": 39058,
+      "sha256": "ed1478ec8c1e93c92d71c3b1ec074ae37ebac2ec3c5da0411167c146625e81fb"
+    },
+    {
+      "path": "textures/tex_000118.jpg",
+      "bytes": 123452,
+      "sha256": "96f1eb93851526968ab3f8ccbe6fdfcc553418fe247c15831482b15bc4220917"
+    },
+    {
+      "path": "textures/tex_000119.png",
+      "bytes": 337347,
+      "sha256": "634116955f3bc196bb181f5df9b3ba40084fe8e70d14dd62963c10f5a167fec8"
+    },
+    {
+      "path": "textures/tex_000120.png",
+      "bytes": 199404,
+      "sha256": "d28bb6b4d7a6b6d253aace476f2c328a6a99b1ff52d929eae8dc62570217fae8"
+    },
+    {
+      "path": "textures/tex_000121.png",
+      "bytes": 44061,
+      "sha256": "062efc7dce8db124d6fe40445beb8c5e26a424b8ca0f4c5301efe48583ec84a1"
+    },
+    {
+      "path": "textures/tex_000122.png",
+      "bytes": 58115,
+      "sha256": "2d227c3249fd0106818650a0b5be0a4a755275e3eb52a174af306310cb6d27be"
+    },
+    {
+      "path": "textures/tex_000123.png",
+      "bytes": 54713,
+      "sha256": "bcd639d0c0ce6ba2f16d58d0c92850b82a489bc1951472d7e3badb26bebfbe12"
+    },
+    {
+      "path": "textures/tex_000124.png",
+      "bytes": 82385,
+      "sha256": "d264f187e537fdd60d25ec192e4c9d5f7e507ff39f06ddd151a0230015067685"
+    },
+    {
+      "path": "textures/tex_000125.png",
+      "bytes": 107209,
+      "sha256": "c1a8f1ccbc83b0c6dbc85ce294d9ba078361fc032e37a026cc7c399fbbf238b8"
+    },
+    {
+      "path": "textures/tex_000126.png",
+      "bytes": 65795,
+      "sha256": "9db0a79d5b174117b14b3be271cab627e0a1b4f6eb7071cf56b94672f7264739"
+    },
+    {
+      "path": "textures/tex_000127.png",
+      "bytes": 19542,
+      "sha256": "ee0e322ba1bd2adde72f894fef42bb33876969a9b992324ea84cd4537223427a"
+    },
+    {
+      "path": "textures/tex_000128.png",
+      "bytes": 16804,
+      "sha256": "7f6d03ff8b93ea11398bd89e17e79497a2ae3eef7d98b263fb183ccb988bada7"
+    },
+    {
+      "path": "textures/tex_000129.png",
+      "bytes": 16319,
+      "sha256": "19b4f9228de52776792d0c18fc48d17c05c416222dca92b0b7fb841095af5655"
+    },
+    {
+      "path": "textures/tex_000130.png",
+      "bytes": 42556,
+      "sha256": "7d5312a7ba0edc76d62e857ef7787e7ec0a5a32e4ed1e8d58822d31cadab9d7c"
+    },
+    {
+      "path": "textures/tex_000131.png",
+      "bytes": 22454,
+      "sha256": "aac728a1fb2c9d8a26c9144b9d961e5c219492c9efe89d57299d87a204c5d317"
+    },
+    {
+      "path": "textures/tex_000132.png",
+      "bytes": 21733,
+      "sha256": "bce9fab27bc8ad679acceb0bf02c26b94e88824e934c4b610d406b8348e6dfa8"
+    },
+    {
+      "path": "textures/tex_000133.png",
+      "bytes": 23023,
+      "sha256": "218aedfa89565603604c836c23f37b68b856dc7ff6075de5ea0fbad1aee99fc9"
+    },
+    {
+      "path": "textures/tex_000134.png",
+      "bytes": 17365,
+      "sha256": "fb76dae24cf598ac62c8f34e61242ffcc95cf4e2cb1e93b0f4751a6e387b62ba"
+    },
+    {
+      "path": "textures/tex_000135.png",
+      "bytes": 16707,
+      "sha256": "135d9a0ebe8022efc220c9403e4726da79546e681dd95089a81708c024d2848a"
+    },
+    {
+      "path": "textures/tex_000136.png",
+      "bytes": 31996,
+      "sha256": "b964fd54913303597a305ac65d56716851f3058d1897af163c173a99079fb04d"
+    },
+    {
+      "path": "textures/tex_000137.png",
+      "bytes": 20231,
+      "sha256": "bdfab2ebae27f9d25b770a60057c761f1be84b34c3f5eeb6330f4dee2f5a7e94"
+    },
+    {
+      "path": "textures/tex_000138.png",
+      "bytes": 19657,
+      "sha256": "58aaaadbdce9979f2b57e098c148acd3936b540f37c8cb068dbe1f9a8bf31f1b"
+    },
+    {
+      "path": "textures/tex_000139.png",
+      "bytes": 23877,
+      "sha256": "803ad08a9bbaa9b0ceaee647a7d453c557cf86e34b50e3a8e69fb0b6677eff54"
+    },
+    {
+      "path": "textures/tex_000140.png",
+      "bytes": 23978,
+      "sha256": "d042398187849b5727ad91fb26d3370990babf9f2a47ea3a1f7efcba13d9e263"
+    },
+    {
+      "path": "textures/tex_000141.png",
+      "bytes": 18511,
+      "sha256": "46161ca66f2989dd7eac20f1dcd8f35a283b5bd0b4960fd1b10fd3ce9c5b592c"
+    },
+    {
+      "path": "textures/tex_000142.png",
+      "bytes": 32024,
+      "sha256": "d905443cacd3725cfe9965ae7917ce3623b5a8eb84b60fc5b8ce8aeb3b0a9091"
+    },
+    {
+      "path": "textures/tex_000143.png",
+      "bytes": 19623,
+      "sha256": "2a462b87a9d286a280d779edf42d315ec33ad3f5ede471a6a5232714ff7a40bb"
+    },
+    {
+      "path": "textures/tex_000144.png",
+      "bytes": 18595,
+      "sha256": "6ab50e791242be0dc07360aa3ea686d3cde556e58ff0ec747177b4ae5c93a3be"
+    },
+    {
+      "path": "textures/tex_000145.png",
+      "bytes": 67573,
+      "sha256": "4d3018f7b6a2ff63a13d207f6bf87508adf5ce13a9898771c2ba70ed308dae71"
+    },
+    {
+      "path": "textures/tex_000146.png",
+      "bytes": 105654,
+      "sha256": "6c77f5f874e63897190cc89e64d1e26f6bfb721777d9f679b37c24ad89b35419"
+    },
+    {
+      "path": "textures/tex_000147.png",
+      "bytes": 63844,
+      "sha256": "01d4c4bbefc253ff8fa104bc4f9a492afa4e3a5432e6223422621909eb1828db"
+    },
+    {
+      "path": "textures/tex_000148.png",
+      "bytes": 218979,
+      "sha256": "dd3ed20163c845cd5626799fd449e9c62e9f363b4a2f1cc808b09ddf35df2761"
+    },
+    {
+      "path": "textures/tex_000149.png",
+      "bytes": 630259,
+      "sha256": "5e722123a9f73d368fb32a863efe7b3789a00f4eb83e78bb152a189d70db7507"
+    },
+    {
+      "path": "textures/tex_000150.png",
+      "bytes": 244653,
+      "sha256": "e6247cbc4be9edd9dfe397d95c40c5ee9ee44380c3a29bec1b65b3a7871940a6"
+    },
+    {
+      "path": "textures/tex_000151.png",
+      "bytes": 591278,
+      "sha256": "b8a5713a19a7f12e9983dc4314f40a759226151a22a7c1bbf1d994979fc07ed0"
+    },
+    {
+      "path": "textures/tex_000152.png",
+      "bytes": 2357572,
+      "sha256": "cfdd533d4f18ef1649fc8fa5578882ee4281c1e4a62d5fec6263ce573e832d42"
+    },
+    {
+      "path": "textures/tex_000153.png",
+      "bytes": 536626,
+      "sha256": "17e62f987f087043fcfc96508e3855f67e28c1d8add46073d783bc789419b64a"
+    },
+    {
+      "path": "textures/tex_000154.png",
+      "bytes": 158362,
+      "sha256": "93fb4422bc04cc6a0fac2b287dde71d0c709c59504b5a0a400f4c9a29ef6bfdd"
+    },
+    {
+      "path": "textures/tex_000155.png",
+      "bytes": 65252,
+      "sha256": "8cba294982c785f13b50e6172cc9fe9fdb1bed4ea73afea3adb973ee94a1f2d9"
+    },
+    {
+      "path": "textures/tex_000156.png",
+      "bytes": 68717,
+      "sha256": "9638ab02591917b2580440804720f8d06f1c98a85b78d75df87b7c43f233e7e1"
+    },
+    {
+      "path": "textures/tex_000157.png",
+      "bytes": 42661,
+      "sha256": "f845afc69b0c116a7d714ee07275ef014402326cba1332ee782ff3479a942747"
+    },
+    {
+      "path": "textures/tex_000158.png",
+      "bytes": 20819,
+      "sha256": "8dfb6f6e0fd294d30c65921f207f1e62a6829fca20fb13762099cea00a6526d4"
+    },
+    {
+      "path": "textures/tex_000159.png",
+      "bytes": 19692,
+      "sha256": "14b4c0923daecce8b0c65714fcdf7992c31e0f8e406587e5ec40a1a99f3f82d3"
+    },
+    {
+      "path": "textures/tex_000160.png",
+      "bytes": 46986,
+      "sha256": "54d7dd3013822ba4e362da5af5636093e868b9639a6a267f9e53ddc5b65d788f"
+    },
+    {
+      "path": "textures/tex_000161.png",
+      "bytes": 51977,
+      "sha256": "2bc9cb5ad5a1441c42010f43510a38befbc9b8ca4f0aa519ee8a10b75e252fe3"
+    },
+    {
+      "path": "textures/tex_000162.png",
+      "bytes": 20540,
+      "sha256": "3feefdc96bdbd2778f6ccc237f63dc8438e952f48248582a79190455f43f3274"
+    },
+    {
+      "path": "textures/tex_000163.png",
+      "bytes": 42002,
+      "sha256": "6ba92bdc400ee6be84f6b4fb3af7f06e30b3523f7fb48d2004ff38f78c99203c"
+    },
+    {
+      "path": "textures/tex_000164.png",
+      "bytes": 26278,
+      "sha256": "b1ca8fa286572a75d97d55ac35897a6656e14770880d8f84d6bf612f99fa9b7c"
+    },
+    {
+      "path": "textures/tex_000165.png",
+      "bytes": 19624,
+      "sha256": "ee872a6e40646fc97a5de85154c4b4cdd60d78a8a064942bd7419e83882650d6"
+    },
+    {
+      "path": "textures/tex_000166.png",
+      "bytes": 36529,
+      "sha256": "302b6b71a01d217cc16ba91d3783410ebf96e5533cb61ade0d27bab101cde6e9"
+    },
+    {
+      "path": "textures/tex_000167.png",
+      "bytes": 21479,
+      "sha256": "cf7a470635f799fd526bb7c534593097f6dd25fb379df52a7a35525253abff0f"
+    },
+    {
+      "path": "textures/tex_000168.png",
+      "bytes": 21375,
+      "sha256": "2ad625ee5d128e257450e7d060a7c5ee8584932e7ac4b1fa26a4e7de4ee8cade"
+    },
+    {
+      "path": "textures/tex_000169.png",
+      "bytes": 46333,
+      "sha256": "ab96122fed6841f22aa9b8723ee20f595c714220df52c5817e7c921ba64dd880"
+    },
+    {
+      "path": "textures/tex_000170.png",
+      "bytes": 18261,
+      "sha256": "a0d2bb8f47b027ce35d1838ced4b52127cf4f331aa19c2bb0bb2a1470b2e28aa"
+    },
+    {
+      "path": "textures/tex_000171.png",
+      "bytes": 20112,
+      "sha256": "6da6c646ff4aa2d9dc0e503079b4f2c3fba13868b8518fa9afaac715519e3688"
+    },
+    {
+      "path": "textures/tex_000172.png",
+      "bytes": 28708,
+      "sha256": "c5514276f74c5a13849ebafb7c36edc6965488a83f6c3eb38470bb46b01ca428"
+    },
+    {
+      "path": "textures/tex_000173.png",
+      "bytes": 17972,
+      "sha256": "c3eb538b3eebe4eecfd5e36928c33c27938fc8edc8570a32706ca1caed5e1980"
+    },
+    {
+      "path": "textures/tex_000174.png",
+      "bytes": 16413,
+      "sha256": "ba1099da395a8de93df4d2eddd248c838eb960b0504abf959aea2dd0c480d89d"
+    },
+    {
+      "path": "textures/tex_000175.png",
+      "bytes": 42016,
+      "sha256": "f1d9718959ec53edf6313d67f8e457b6382ee2ccd997cbb5849473b9d65d8dc8"
+    },
+    {
+      "path": "textures/tex_000176.png",
+      "bytes": 18256,
+      "sha256": "3c2a80d47c5f77261f82b207ead9851601a436e295e67d30eb3c4b37acae04fc"
+    },
+    {
+      "path": "textures/tex_000177.png",
+      "bytes": 18723,
+      "sha256": "51ddb5b0f5a20bc17e75a9eafb478ac0f4363f91bcf8aabcd7a04030901a01fd"
+    },
+    {
+      "path": "textures/tex_000178.png",
+      "bytes": 35767,
+      "sha256": "63152b0d1f0f36be4a9351819baeae08d450456ef3d7cd526830af595c67c1f5"
+    },
+    {
+      "path": "textures/tex_000179.png",
+      "bytes": 24720,
+      "sha256": "e64be6a6c4311f11a3698fcc68dfd6b8344624450268e722007d4fef1a31b5d8"
+    },
+    {
+      "path": "textures/tex_000180.png",
+      "bytes": 413939,
+      "sha256": "3606a59bfe4072e61c93b07929f20b017ec450448753b1623b7a815af18aab27"
+    },
+    {
+      "path": "textures/tex_000181.jpg",
+      "bytes": 133942,
+      "sha256": "b5140328c01a3f52127ba2514401fc62b8797e64b47dbfacc1cbc5567d79052e"
+    },
+    {
+      "path": "textures/tex_000182.png",
+      "bytes": 31681,
+      "sha256": "6a66acf4f4f6a1ed6b6b47b3fde058cc1360bb831edb6a47a016219fcd357906"
+    },
+    {
+      "path": "textures/tex_000183.png",
+      "bytes": 39204,
+      "sha256": "2b6369328e8d16de061d2acaa47c18fc8f6aceae5f3c991893fbd561d2e64e79"
+    },
+    {
+      "path": "textures/tex_000184.png",
+      "bytes": 103399,
+      "sha256": "154d15cbcc7b7df0d750a18bcc899fa2728539f28f047b149d64905d6a41bd56"
+    },
+    {
+      "path": "textures/tex_000185.jpg",
+      "bytes": 141248,
+      "sha256": "2006290fa5d64cb0886df18be1f362967d4248018502a0a1b4acdfbba5f2cba2"
+    },
+    {
+      "path": "textures/tex_000186.png",
+      "bytes": 31834,
+      "sha256": "c958015924751ca1a85eab7c523a3db96decfccf6e97a3876b312cefb0077476"
+    },
+    {
+      "path": "textures/tex_000187.png",
+      "bytes": 61135,
+      "sha256": "a4aa976d0c2d7c09defd5b4d9991da3fb34bcfa6af84f5b8c284dc46b1b871c1"
+    },
+    {
+      "path": "textures/tex_000188.png",
+      "bytes": 106008,
+      "sha256": "0c5b56034d2aec351f64f0370a55b96af8baaaa50a97d1bec8aad224bd71229e"
+    },
+    {
+      "path": "textures/tex_000189.png",
+      "bytes": 101186,
+      "sha256": "1ebf1c9f66dfdb7e3a7504672da129fa97dd5d136a74750881f078290eb12d34"
+    },
+    {
+      "path": "textures/tex_000190.png",
+      "bytes": 106557,
+      "sha256": "b6d6d944910932be4b3bc573924c062a009e2abd0270d6bb5873e6c33580f556"
+    },
+    {
+      "path": "textures/tex_000191.png",
+      "bytes": 42179,
+      "sha256": "f0f47cb0daf09929b8a037789d55a5f94e76707c550ed64998e886a32d62415e"
+    },
+    {
+      "path": "textures/tex_000192.png",
+      "bytes": 27039,
+      "sha256": "1352d4418ac097870f3e7872869e45d535fcc3addfc7da42d43fc2f2580a66e7"
+    },
+    {
+      "path": "textures/tex_000193.jpg",
+      "bytes": 128243,
+      "sha256": "525587cb9346ff211eac084df11bdd744154e3d8c11e0c16a3ba49fcaa0d45e5"
+    },
+    {
+      "path": "textures/tex_000194.png",
+      "bytes": 1096886,
+      "sha256": "7f122d0485215864437bdef9acb5941a68761209723baf86c62443c13979c8fa"
+    },
+    {
+      "path": "textures/tex_000195.png",
+      "bytes": 399137,
+      "sha256": "3ea29d7a571749d81343d053555bc722492bc421765012c2a875e7f02423eec5"
+    },
+    {
+      "path": "textures/tex_000196.png",
+      "bytes": 391327,
+      "sha256": "8212566f4c020aab6c7aadce5e1fc3171b13cb6bcbc39c774672ac82028e5d40"
+    },
+    {
+      "path": "textures/tex_000197.png",
+      "bytes": 188526,
+      "sha256": "137a12059a334b6fa6c323cf80a034db5a487522212a3301eb786bc119b959ce"
+    },
+    {
+      "path": "textures/tex_000198.png",
+      "bytes": 159217,
+      "sha256": "3c79edabc57afcfd645ba8132088efd1712b9dfb133db28f820ea50a3d7c8298"
+    },
+    {
+      "path": "textures/tex_000199.png",
+      "bytes": 82120,
+      "sha256": "16ef201227d08169d8f8d53a593015b65adfa40cd38ec509dbb8dcda1b9f0d4e"
+    },
+    {
+      "path": "textures/tex_000200.png",
+      "bytes": 59737,
+      "sha256": "cd9c91d224e89f901461eb9cdf4b00c271fc39d4dcc10ba531f6f9729aafc198"
+    },
+    {
+      "path": "textures/tex_000201.png",
+      "bytes": 34345,
+      "sha256": "ffea350d1415336a97b0a0807d672ae38bd549419706cd0038fd6b7ead00a61d"
+    },
+    {
+      "path": "textures/tex_000202.png",
+      "bytes": 20745,
+      "sha256": "6fc71f3538dca411ad6314ac59296f815791108443393abb0d4663f3acb3edd3"
+    },
+    {
+      "path": "textures/tex_000203.png",
+      "bytes": 18938,
+      "sha256": "00eb90af9a268608f616d73152cf41dbff5e803e2c693833ed1d084c85d5506f"
+    },
+    {
+      "path": "textures/tex_000204.jpg",
+      "bytes": 114167,
+      "sha256": "a10c7ef7b4b199a643393ea157e8689685a3f1698d6ba20ccdea791c323ae73c"
+    },
+    {
+      "path": "textures/tex_000205.png",
+      "bytes": 77593,
+      "sha256": "64ad651ddf451c0f989cbb083bb3915f2e80bc29bc4e65cb905efbc4b2c5fb95"
+    },
+    {
+      "path": "textures/tex_000206.png",
+      "bytes": 62769,
+      "sha256": "6a5003fe0e76535e3872610da8bcc7279e8e48f577fae880e986fb430afac748"
+    },
+    {
+      "path": "textures/tex_000207.png",
+      "bytes": 153056,
+      "sha256": "314ebe5b4d59f54c21cc979efd7e4b92269b78c8f106b3b23522143c6ef94950"
+    },
+    {
+      "path": "textures/tex_000208.png",
+      "bytes": 85711,
+      "sha256": "d03e0eb067b458f1f2b20a1d4dce8e8e4bce0e5ba885b5077ecacff2788d6266"
+    },
+    {
+      "path": "textures/tex_000209.png",
+      "bytes": 61669,
+      "sha256": "4664cde32474e455187eecb1546951fe7a2d636cd3975dfa81948f81996c388f"
+    },
+    {
+      "path": "textures/tex_000210.png",
+      "bytes": 103302,
+      "sha256": "96e793e275bd6af165129fb30cf7460b34c26cd5cf69530289029733092db58d"
+    },
+    {
+      "path": "textures/tex_000211.png",
+      "bytes": 108535,
+      "sha256": "1fe4adec32692815bf55efae071e08b714fc66023882c10e103465ac913716f2"
+    },
+    {
+      "path": "textures/tex_000212.png",
+      "bytes": 64944,
+      "sha256": "70d6e41c34474fce856c1159ec422ac1aa7c278be3c1ba3c8ec5dad5259c01fc"
+    },
+    {
+      "path": "textures/tex_000213.png",
+      "bytes": 135812,
+      "sha256": "6fba5ae572d1090548d9e45324154684e573e39d647d37128df7e5e1910d0a2d"
+    },
+    {
+      "path": "textures/tex_000214.png",
+      "bytes": 54269,
+      "sha256": "bced4c88f259e8cf75f0c614b371c8241af05ace26b325ceae593e4ad5d094e3"
+    },
+    {
+      "path": "textures/tex_000215.png",
+      "bytes": 57877,
+      "sha256": "a8035c859a8a07d5413d028047b80684b7b9e32dcde28a49f9643335742f964d"
+    },
+    {
+      "path": "textures/tex_000216.png",
+      "bytes": 149265,
+      "sha256": "4f84f5e0365a2832fa021185a91f07041f7d919ac8f129af1017e19e483c9708"
+    },
+    {
+      "path": "textures/tex_000217.png",
+      "bytes": 86092,
+      "sha256": "421e7e5fb81decf5825f3defda05c31359cfe4ddc8be2c4364210e33a9f040f1"
+    },
+    {
+      "path": "textures/tex_000218.png",
+      "bytes": 62969,
+      "sha256": "8c17bc3719ccc1b74e80ac982c77fd3949e114b3f15a62d732198bbfd1ade2ab"
+    },
+    {
+      "path": "textures/tex_000219.png",
+      "bytes": 160943,
+      "sha256": "eea039301ff32891d9485dfe43fe3020530ed352649dd20b1a9550edb0fe6110"
+    },
+    {
+      "path": "textures/tex_000220.png",
+      "bytes": 90699,
+      "sha256": "65df4302d04e684811d4629c8b1de163d78515e9a3d2162a9d3e937347c54e7b"
+    },
+    {
+      "path": "textures/tex_000221.png",
+      "bytes": 66669,
+      "sha256": "6637e69b1ef4c83b36769bcf55687659e6890a7a5e90c8b61bc5c09d082842cb"
+    },
+    {
+      "path": "textures/tex_000222.png",
+      "bytes": 165461,
+      "sha256": "52e9c81019705d1ba8c3df840e32794473120610650fd64311f88ba6e97f559a"
+    },
+    {
+      "path": "textures/tex_000223.png",
+      "bytes": 88656,
+      "sha256": "59244ba4d9d9c79a6dd870ca937f3e463ef65b05ac435f7d0325c312d9e6285a"
+    },
+    {
+      "path": "textures/tex_000224.png",
+      "bytes": 65276,
+      "sha256": "3bce19d0be6274fe5567b17b688c4be0d3978ce41f9e4c36f8cd57f232da8421"
+    },
+    {
+      "path": "textures/tex_000225.png",
+      "bytes": 70605,
+      "sha256": "ff924089e704d423a4f5adde87132a65729596e7ed90ee768e298ace3b02e55f"
+    },
+    {
+      "path": "textures/tex_000226.png",
+      "bytes": 53229,
+      "sha256": "a9f5654f5979d9b0a574d7b6dd3fc5902d5a485de65dc811e1413960fa4dbcb5"
+    },
+    {
+      "path": "textures/tex_000227.png",
+      "bytes": 40853,
+      "sha256": "26091cdf0f67e6d4b73ef5ee420e5d32b89bb636dda93614fe84cf74670cf40e"
+    },
+    {
+      "path": "textures/tex_000228.png",
+      "bytes": 35946,
+      "sha256": "345f2563e62a078e28342472a796c3cba40b9a190d84db7e21ceabcc0f737fcf"
+    },
+    {
+      "path": "textures/tex_000229.png",
+      "bytes": 20704,
+      "sha256": "64a80f290017fe444fcd1ca1dfb456bc1f5b8805f028728723293650c69354ff"
+    },
+    {
+      "path": "textures/tex_000230.png",
+      "bytes": 18780,
+      "sha256": "26492f427dd899232bfe2ac10d77b2d9960630fe7378d950e2145947402bf8b8"
+    },
+    {
+      "path": "textures/tex_000231.png",
+      "bytes": 37152,
+      "sha256": "65625746b1007a907500baa0a27f390c145f2b44b8947564dccf0b2b1c3e4216"
+    },
+    {
+      "path": "textures/tex_000232.png",
+      "bytes": 50888,
+      "sha256": "7a749ccb9c98051756546c968f5aa163afbf17537437af74ea36c10bd5d628c2"
+    },
+    {
+      "path": "textures/tex_000233.png",
+      "bytes": 18752,
+      "sha256": "653b539709c69ba12fccd456a77b2a34dd27222aaa895b43fea040e310481f86"
+    },
+    {
+      "path": "textures/tex_000234.png",
+      "bytes": 28199,
+      "sha256": "fe42aa52b6170a86f58869da3758889e530a975885ab823cd102a8eab5ad0896"
+    },
+    {
+      "path": "textures/tex_000235.png",
+      "bytes": 20060,
+      "sha256": "2e3878fec6fa7fab2c4bc0b58a754d8266ac0b76fa9776e7fceab737e08790a2"
+    },
+    {
+      "path": "textures/tex_000236.png",
+      "bytes": 17561,
+      "sha256": "e472e119b5d8b540a08239fee949cc3102d45cf6103621912de496254e6abf0a"
+    },
+    {
+      "path": "textures/tex_000237.jpg",
+      "bytes": 118778,
+      "sha256": "e939dcaf5f505759f0de3bb3d5a8ef14347e35b5bdeb7782e4f3e1d2cc142d9b"
+    },
+    {
+      "path": "textures/tex_000238.png",
+      "bytes": 22966,
+      "sha256": "4e86ff86710e8caef81da450853914738d50f569b371e2004889ddf8510ebb3c"
+    },
+    {
+      "path": "textures/tex_000239.png",
+      "bytes": 22006,
+      "sha256": "62b05bc808ec45cbf57d2733ca04e164626fafefd7e47b09975924a0dc99b70b"
+    },
+    {
+      "path": "textures/tex_000240.png",
+      "bytes": 7882,
+      "sha256": "36c8b9e1f09ccf7ded5e9425aa8b292909f54dd8ac80a626fb35827b0cf2ad8b"
+    },
+    {
+      "path": "textures/tex_000241.png",
+      "bytes": 19661,
+      "sha256": "7dda439ce71fe0efd80ecf050f1c9c61cc95c1aa0936a12b27abdcb3a364cc96"
+    },
+    {
+      "path": "textures/tex_000242.png",
+      "bytes": 14338,
+      "sha256": "5147a8c4f32841cc9add2103b1ebba3f980ba038e6467516c341fe883f8bb3b0"
+    },
+    {
+      "path": "textures/tex_000243.png",
+      "bytes": 48472,
+      "sha256": "a522186f7f63af89c6ba36bc3a9e4bf52e59db1ac138db5f766316b2d2417d25"
+    },
+    {
+      "path": "textures/tex_000244.png",
+      "bytes": 20708,
+      "sha256": "73261b5c518a7da10ba3a958ebbdf5eb0f84ba75d59b8b23488ec06c9af4090c"
+    },
+    {
+      "path": "textures/tex_000245.png",
+      "bytes": 20516,
+      "sha256": "30878a88f2d214df629b1ffa62107ce77c11f67b9296948f197b3ca5d73d6263"
+    },
+    {
+      "path": "textures/tex_000246.png",
+      "bytes": 21164,
+      "sha256": "e70acda9338d0eb7d1b2491c3485b22343d47c63ac03502608144f8cce2b8bb9"
+    },
+    {
+      "path": "textures/tex_000247.png",
+      "bytes": 18289,
+      "sha256": "ac1173f19f06e4d38396eac5bd918becdd1d97a45a7e89c837c207d202870eff"
+    },
+    {
+      "path": "textures/tex_000248.png",
+      "bytes": 15878,
+      "sha256": "2ece186fd0f0e02483e54a9f31f2bcf82cf364ba0e0ecf2e6b5a35a277a72e4b"
+    },
+    {
+      "path": "textures/tex_000249.png",
+      "bytes": 35318,
+      "sha256": "daa44939882f10b2bbcfb0edc658371e0254ed38c456efdc8f20adcfce45df72"
+    },
+    {
+      "path": "textures/tex_000250.png",
+      "bytes": 18748,
+      "sha256": "52e37e0a5df9be4333bbbaaa4d71eae7cfebe1366aac35bbe899f9b5d4d666a0"
+    },
+    {
+      "path": "textures/tex_000251.png",
+      "bytes": 18019,
+      "sha256": "d6e310395d85396aac9924257f44ad7a98dbb86fd1bd842846b3160e180ca52b"
+    },
+    {
+      "path": "textures/tex_000252.png",
+      "bytes": 23930,
+      "sha256": "778710a1abeb468a546b97014a885da29352bffd7755f312792a17917f661f9e"
+    },
+    {
+      "path": "textures/tex_000253.png",
+      "bytes": 17263,
+      "sha256": "a426fe218c75641358cae5dd3738c512c5ebde0eac54b902ed2d1200dca4dbf8"
+    },
+    {
+      "path": "textures/tex_000254.png",
+      "bytes": 16150,
+      "sha256": "c1815b61d7aad0323b4c1996a8f72be650db832ab1242e0ae2c0abb644de4b84"
+    },
+    {
+      "path": "textures/tex_000255.jpg",
+      "bytes": 146684,
+      "sha256": "621d181edcc069e914314d9acc13ce283ee2253a55420bbc1db5cdbebe2ee55e"
+    },
+    {
+      "path": "textures/tex_000256.png",
+      "bytes": 26085,
+      "sha256": "f81f4e04682a37fc5856307ae2f213613ddd012804c2a0a6cf2ca29e72046b17"
+    },
+    {
+      "path": "textures/tex_000257.png",
+      "bytes": 25367,
+      "sha256": "f45fa708e2e7bb66d27c7e244b4ec4362cb7ec11be04a67c471eaeb6b3aaebfe"
+    },
+    {
+      "path": "textures/tex_000258.png",
+      "bytes": 46774,
+      "sha256": "1ff2e109b8a1be9c41df44dd49339e44acc982bb1e48b4c33a9cf5cdb746d3b5"
+    },
+    {
+      "path": "textures/tex_000259.png",
+      "bytes": 20191,
+      "sha256": "093620c1b36469cd99e26ebfc44a5c5c51b05392889b7cf155ad97db8bf2a603"
+    },
+    {
+      "path": "textures/tex_000260.png",
+      "bytes": 21751,
+      "sha256": "8c08e3065a3cadc0d057b1b29cd6c624e7368e48685ae6d93274d565988978d6"
+    },
+    {
+      "path": "textures/tex_000261.png",
+      "bytes": 24698,
+      "sha256": "e67015b3f0c23c5fcf80f17d462a67f6738b240e16fba104085dcac0cd143337"
+    },
+    {
+      "path": "textures/tex_000262.png",
+      "bytes": 12458,
+      "sha256": "3d62d27b2d0469ba20dcf29275618a2e39889f5f083af9e999c3406e04b15ec9"
+    },
+    {
+      "path": "textures/tex_000263.png",
+      "bytes": 16490,
+      "sha256": "58a371fb895c4ef23c4df03bb26d8a26abc7f263bd8dff730acd49693bf33a69"
+    },
+    {
+      "path": "textures/tex_000264.jpg",
+      "bytes": 143679,
+      "sha256": "382032376cb33fdcbc432810010768366933e88126371b0e46e25e92bbd7605d"
+    },
+    {
+      "path": "textures/tex_000265.png",
+      "bytes": 22817,
+      "sha256": "0e2cb64f5b86256c011c35fba4be2c2049089011acba9b3cc42d3587a707c885"
+    },
+    {
+      "path": "textures/tex_000266.png",
+      "bytes": 25822,
+      "sha256": "19fa9c2a211fdc81463e53cc7a9fc1e061a9abf1a18c183fa7b9e021a0057adc"
+    },
+    {
+      "path": "textures/tex_000267.jpg",
+      "bytes": 147020,
+      "sha256": "076ab8a814972e40983c3f1d36b5be41136859ab6445a4d5fc2fec15c5aa7cfd"
+    },
+    {
+      "path": "textures/tex_000268.png",
+      "bytes": 25455,
+      "sha256": "2561bf4c10e187ac277084576949fb637780404661de98a6db0a55d6ed0673a2"
+    },
+    {
+      "path": "textures/tex_000269.png",
+      "bytes": 27787,
+      "sha256": "06d0c7b0417d9d0ecc48614ec6946b679755879acdac4104b6985968f889d58e"
+    },
+    {
+      "path": "textures/tex_000270.jpg",
+      "bytes": 107690,
+      "sha256": "56ea82a508681465b64ce3ea9fd078af02ea88d24b99580a5d44ac8b33534289"
+    },
+    {
+      "path": "textures/tex_000271.png",
+      "bytes": 26972,
+      "sha256": "becd21b6ddf0377f8e45addbecaf10bd3c56b3d0bda73676c36752da60a295b8"
+    },
+    {
+      "path": "textures/tex_000272.png",
+      "bytes": 19367,
+      "sha256": "bbba7bac6f47abc361d5c29518bc6d054dfaa2cf4d819def21671b4086e7cb6e"
+    },
+    {
+      "path": "textures/tex_000273.png",
+      "bytes": 33429,
+      "sha256": "17ff1b956b818deaca11d8becea607fe98def7e0bfb1081f0104f9650392d03d"
+    },
+    {
+      "path": "textures/tex_000274.png",
+      "bytes": 15129,
+      "sha256": "4dd23893df1de413b708729759a33ae0aa373103b9178bc94f06474893c88cef"
+    },
+    {
+      "path": "textures/tex_000275.png",
+      "bytes": 18000,
+      "sha256": "ebd9f269783a210717bba14dda42afc813627e4525fd51401ca8394a1f4b5dc1"
+    },
+    {
+      "path": "textures/tex_000276.png",
+      "bytes": 45430,
+      "sha256": "65eab089a3520f841ce406fa79a6b53528d28b222259de0015e878cf82304441"
+    },
+    {
+      "path": "textures/tex_000277.png",
+      "bytes": 18425,
+      "sha256": "5c3149dd1fa80f78b155ca8a4f8bbec09681d58c6b86e191c8eca60347968b7c"
+    },
+    {
+      "path": "textures/tex_000278.png",
+      "bytes": 20996,
+      "sha256": "b92edfa6180fc7604704c7bc98a96b69e1aa6382e68ae41e99c1bf116cf6b90e"
+    },
+    {
+      "path": "textures/tex_000279.png",
+      "bytes": 66181,
+      "sha256": "f45cbfa3b95c33277eaa24118b7c537568cfc4d53233c1bffeef97c72fe414b1"
+    },
+    {
+      "path": "textures/tex_000280.png",
+      "bytes": 22768,
+      "sha256": "37f262dc459e4125e1da1be069d1cae055f401b8f864f5dfd2c67563c487ee5f"
+    },
+    {
+      "path": "textures/tex_000281.png",
+      "bytes": 23116,
+      "sha256": "5bc9bc3718bfaccd54788f6ca84a10cbbc4f10aeef90ed49ec2686bb55ac6f35"
+    },
+    {
+      "path": "textures/tex_000282.png",
+      "bytes": 75320,
+      "sha256": "1de107058e60fa6d8c3ce77e3dc033c22dec0983f6735c90d7e3c0fc161fb83c"
+    },
+    {
+      "path": "textures/tex_000283.png",
+      "bytes": 26410,
+      "sha256": "e32e117b77e0e93b8984b8a01dd10ea94d105aac4e9b0e386092136c066015fd"
+    },
+    {
+      "path": "textures/tex_000284.png",
+      "bytes": 25976,
+      "sha256": "50e83377684d0a4ad66bc51dd04636a85fd3d8ebcc48153cf39696ecbfd00c3e"
+    },
+    {
+      "path": "textures/tex_000285.jpg",
+      "bytes": 118217,
+      "sha256": "e8be73083389dcd54397a9a886307740c48e37da1c700f72f8b715a7cdfc4570"
+    },
+    {
+      "path": "textures/tex_000286.png",
+      "bytes": 24346,
+      "sha256": "b0c5e08ac2f5dd75c1d310113acd81d7dcf750c944786ba96f2b2fda02f8b2f2"
+    },
+    {
+      "path": "textures/tex_000287.png",
+      "bytes": 26586,
+      "sha256": "feb4d8796a7885d2e56442df488562377c6ff494f3c904c03754c02ad016c5d1"
+    },
+    {
+      "path": "textures/tex_000288.jpg",
+      "bytes": 105234,
+      "sha256": "72dc1927ae5944b94977d3eb2d491fa580f0fb4bd495404b8ec1e06cec93a8b6"
+    },
+    {
+      "path": "textures/tex_000289.png",
+      "bytes": 125180,
+      "sha256": "87fe19214d930d788871d68a40abf0bbe48cc4c23f669d21e40bccf25c185e88"
+    },
+    {
+      "path": "textures/tex_000290.png",
+      "bytes": 84162,
+      "sha256": "84055c6014e59404c5efeafd6daffd659d832ca4192a25bd9665b3555acf75b8"
+    },
+    {
+      "path": "textures/tex_000291.png",
+      "bytes": 122188,
+      "sha256": "371bd9408714a79cf6d1e3d3a035607730268bad7fe3187f50e284540e51ab7d"
+    },
+    {
+      "path": "textures/tex_000292.png",
+      "bytes": 120661,
+      "sha256": "c6a31701ceb9e1dabc0292410c0114ea07b8796f100ed27bda690275a9b910f0"
+    },
+    {
+      "path": "textures/tex_000293.png",
+      "bytes": 77052,
+      "sha256": "1257e2ac8e55cb2b4153d143033dcbc1e033265adbfe39ae821ea4311cf560c1"
+    },
+    {
+      "path": "textures/tex_000294.png",
+      "bytes": 127468,
+      "sha256": "9a0bfe5d5a0f02978e32f3db4c79d99fbd4b6d9b6729d6babfe7a97a481b019e"
+    },
+    {
+      "path": "textures/tex_000295.png",
+      "bytes": 123730,
+      "sha256": "00571c8529ae765e8c9c7e61be8f2679fdb469df4985b7ad31a9d4f4c72f3431"
+    },
+    {
+      "path": "textures/tex_000296.png",
+      "bytes": 83377,
+      "sha256": "b46d1caa045be16852e2bc53e8fa25e41385b9006f4f497c0752584dea4c0192"
+    },
+    {
+      "path": "textures/tex_000297.jpg",
+      "bytes": 91791,
+      "sha256": "43b04b7fcc3f109900ed9bffd68c64f2ab94a6dd3d7193860798e6236acc1b58"
+    },
+    {
+      "path": "textures/tex_000298.png",
+      "bytes": 120401,
+      "sha256": "c1af15198ab47c19bb71d4e70f984faccecad4c9ae7a9528d55ee15337731ac3"
+    },
+    {
+      "path": "textures/tex_000299.png",
+      "bytes": 79251,
+      "sha256": "34b1a2b7aa96ccff09163d8930739a12c0995f3ac6a6b0e22eb051c8be8b2126"
+    },
+    {
+      "path": "textures/tex_000300.jpg",
+      "bytes": 109050,
+      "sha256": "be7bbf653197bc9550c64a9fde31b6531e55627dbf506babe4e09b4a61fc1968"
+    },
+    {
+      "path": "textures/tex_000301.png",
+      "bytes": 130015,
+      "sha256": "e7cb25809d4fa5167f8ac0125c2db80d0779f6861c2633455b202ff5910b7fa6"
+    },
+    {
+      "path": "textures/tex_000302.png",
+      "bytes": 88404,
+      "sha256": "7f98c4af9432acbf454e8e120f8e50984074345aacfa0f4bae3f345c004eed15"
+    },
+    {
+      "path": "textures/tex_000303.png",
+      "bytes": 118495,
+      "sha256": "9ac6e11940fbef22c03203c22ed857fa53afd6f21417b0f0dafc3347a5e570b7"
+    },
+    {
+      "path": "textures/tex_000304.png",
+      "bytes": 117616,
+      "sha256": "4dcb4a6367e7565caac252fbb55c0ed19e73a9d7d3755ffd7529078b5eaf1c1e"
+    },
+    {
+      "path": "textures/tex_000305.png",
+      "bytes": 75378,
+      "sha256": "0d7b4ff4eab109812c48122f026659762a4b43f6204147c40072bf041b0b9671"
+    },
+    {
+      "path": "textures/tex_000306.png",
+      "bytes": 41642,
+      "sha256": "bab6c6b6c94e74977c640d9376db94153ba24350bcd709b04df2090b3a76f61c"
+    },
+    {
+      "path": "textures/tex_000307.png",
+      "bytes": 19725,
+      "sha256": "b7415e2a73a1aa0f3c361445cb223cb0c459479152b03b94c63c61155cc1e4ad"
+    },
+    {
+      "path": "textures/tex_000308.png",
+      "bytes": 20609,
+      "sha256": "ba673e5a607308da767def5def6d2c1293cb8596bf0ea2cb5ac9052becdf503e"
+    },
+    {
+      "path": "textures/tex_000309.png",
+      "bytes": 208334,
+      "sha256": "79198c2f0483bb1be55ff35609d76005fce2c3d7df641f630c3f011336cbf44c"
+    },
+    {
+      "path": "textures/tex_000310.png",
+      "bytes": 898328,
+      "sha256": "0c73b380cc8ce3dd7b5249d5ae017bdd0209c78a614ec45091e6ef019b860950"
+    },
+    {
+      "path": "textures/tex_000311.jpg",
+      "bytes": 193438,
+      "sha256": "cc9918eb215ab52da32f5815d20d72babffae4b06142dddaad2f10be457b8c11"
+    },
+    {
+      "path": "textures/tex_000312.png",
+      "bytes": 121081,
+      "sha256": "c1abb0993eced3f6c52106ba31d4582b9f1846a044b919f4db314c2467f8faec"
+    },
+    {
+      "path": "textures/tex_000313.jpg",
+      "bytes": 202784,
+      "sha256": "0dd876cad710eca2c5dcc08207ff307f3cf686a33c860c4a065993b701a04a1f"
+    },
+    {
+      "path": "textures/tex_000314.png",
+      "bytes": 250980,
+      "sha256": "25472283feb04c7ee8ad139b41a59ca13dc473cb7f2dc06a2f03031709045190"
+    },
+    {
+      "path": "textures/tex_000315.png",
+      "bytes": 479933,
+      "sha256": "b7051119b52a83d92a274f169eff2e340f266e513955e9a786ae30226759eab8"
+    },
+    {
+      "path": "textures/tex_000316.png",
+      "bytes": 1091873,
+      "sha256": "fcf0f5d46990938956f2e55bbe3e3d1d9d702ec473cc9d7476ce3ad20cf9444b"
+    },
+    {
+      "path": "textures/tex_000317.jpg",
+      "bytes": 134114,
+      "sha256": "5212601be51c8a058bbf60d3e76caaeeef49700a57a628d5919f2398efbf8f55"
+    },
+    {
+      "path": "textures/tex_000318.png",
+      "bytes": 26428,
+      "sha256": "b4841c45e33bb6c6264ef3893868c8305a5e6336521e5a0720381cea219e4fc1"
+    },
+    {
+      "path": "textures/tex_000319.png",
+      "bytes": 23212,
+      "sha256": "fcbe8cec8f0ba3cda640de0ea05b2db128943a8d21c0b3b57231d81ebade729c"
+    },
+    {
+      "path": "textures/tex_000320.png",
+      "bytes": 47598,
+      "sha256": "95c79eaa65530f1c2f42da6bee987c5448418f7de9a6737966654f5d135586f7"
+    },
+    {
+      "path": "textures/tex_000321.png",
+      "bytes": 20521,
+      "sha256": "7e2da138616f23ab98dc3318a1de8b85d13ca0d0e3008dfcadea513c6b1450d4"
+    },
+    {
+      "path": "textures/tex_000322.png",
+      "bytes": 19887,
+      "sha256": "cb8aa30b7ef96ab1ed06f28c487d9b189779b511bd5b624186a4f37353a11517"
+    },
+    {
+      "path": "textures/tex_000323.png",
+      "bytes": 28865,
+      "sha256": "0ac756ca14bda1d6fb8ff8e3b58de00c2b6bbd4deeb82c8ee1d6d9d686cbe89c"
+    },
+    {
+      "path": "textures/tex_000324.png",
+      "bytes": 18968,
+      "sha256": "2ead3e762043238b7b8ac80197dd8e01f6c1c7ce8ae26c2d2aacd02500574948"
+    },
+    {
+      "path": "textures/tex_000325.png",
+      "bytes": 17424,
+      "sha256": "99af02da80baf8fa122cedecef0fd16504d5da12f7eb0895b8d261fd413913a2"
+    },
+    {
+      "path": "textures/tex_000326.png",
+      "bytes": 32392,
+      "sha256": "0f1ede744fd1e0f6801b06916ef337a160c880e5bfdebc83c4baec89d4d6197c"
+    },
+    {
+      "path": "textures/tex_000327.png",
+      "bytes": 17721,
+      "sha256": "e9728cece64d1e2a570db2a46fbd161ef5190e730de85f83fdd35c570e24ac3b"
+    },
+    {
+      "path": "textures/tex_000328.png",
+      "bytes": 15963,
+      "sha256": "b18cc023cc1a684927322f048df10edcd9cd417e0bd93c17e3d0b9a22453077f"
+    },
+    {
+      "path": "textures/tex_000329.png",
+      "bytes": 100888,
+      "sha256": "cfdec65b915372c838ca574f7e014b29c69e9d05e50d85bb9b2fd1d9554f61e1"
+    },
+    {
+      "path": "textures/tex_000330.png",
+      "bytes": 110051,
+      "sha256": "a68f6329c929ccbf56deb3ef271e2d6a166f8e88be90dbb243f9e14f5fd6e6c3"
+    },
+    {
+      "path": "textures/tex_000331.png",
+      "bytes": 69570,
+      "sha256": "eeaf0432920f3b792044243b04a31f8db7d0e83ef4d8548e57428f8f065195fe"
+    },
+    {
+      "path": "textures/tex_000332.png",
+      "bytes": 118819,
+      "sha256": "4cdca3cf728673efaedfcbb9a7c9db5f859d8d3deaf818f20fe14aa9648dd26b"
+    },
+    {
+      "path": "textures/tex_000333.png",
+      "bytes": 118487,
+      "sha256": "69d00427522b749ee424f95769a605710c3839a3146767335a8c0abae8720946"
+    },
+    {
+      "path": "textures/tex_000334.png",
+      "bytes": 77978,
+      "sha256": "e936ef444f6126c282e6dd54f5747dc0da509d951044ce0d162fae81f791ab50"
+    },
+    {
+      "path": "textures/tex_000335.jpg",
+      "bytes": 111725,
+      "sha256": "184c6947b3979c316ae68875528e273d4b91af97bfc5257dbd141330033f0488"
+    },
+    {
+      "path": "textures/tex_000336.png",
+      "bytes": 111198,
+      "sha256": "3b1cc1610faa20e2e0cd46a81b826a9293fff5c2b35a56e209da3df79439976d"
+    },
+    {
+      "path": "textures/tex_000337.png",
+      "bytes": 69182,
+      "sha256": "fb44a77726cc8491fc0be892147fd5814a7f5e7f34a7df2de12549366f139817"
+    },
+    {
+      "path": "textures/tex_000338.png",
+      "bytes": 15120,
+      "sha256": "d597febb1c4d2795c81fb0345f3a081a06fb144aa456fea223c2a77709475ae7"
+    },
+    {
+      "path": "textures/tex_000339.png",
+      "bytes": 23422,
+      "sha256": "78b93c21b86b1b62b150b2e95398122781754b07718730b6951a689b38e0c9b6"
+    },
+    {
+      "path": "textures/tex_000340.png",
+      "bytes": 17926,
+      "sha256": "0e3629ceff4f4d9bdd57f508069c40fd8f8f1afb6a171221e228141a74d562b1"
+    },
+    {
+      "path": "textures/tex_000341.png",
+      "bytes": 53090,
+      "sha256": "38dc66e2152a5223c48358630fe6a05bff60c616f790b90358057f54c61e98ab"
+    },
+    {
+      "path": "textures/tex_000342.png",
+      "bytes": 27111,
+      "sha256": "c80252740902179acb78da569a9f193e558e3da07447275b5e7f8057e51df22a"
+    },
+    {
+      "path": "textures/tex_000343.png",
+      "bytes": 21086,
+      "sha256": "c72422b1418ef82cbd08651bcd0f4acd8988d74e13caf61f258f8caa69e923f6"
+    },
+    {
+      "path": "textures/tex_000344.jpg",
+      "bytes": 173151,
+      "sha256": "09b20906f1de4c148268d043896be4c10b2f635f49fe14639adeb8577e3800d0"
+    },
+    {
+      "path": "textures/tex_000345.png",
+      "bytes": 117276,
+      "sha256": "4b0f16fa1bfed5550c5c5b13e8565c395c748cd29410b343ff8f144c768aa699"
+    },
+    {
+      "path": "textures/tex_000346.png",
+      "bytes": 76278,
+      "sha256": "fc0d6a28a6dab3da195c0434afd71025c02809b271b03d406ac722eb7d67f16a"
+    },
+    {
+      "path": "textures/tex_000347.png",
+      "bytes": 91413,
+      "sha256": "8f8f40021ad893ae996540662a4d4349cdceab3a6b0e109f2399c7d3d603dc1c"
+    },
+    {
+      "path": "textures/tex_000348.png",
+      "bytes": 108768,
+      "sha256": "80a9dc37be61de93ffaf9fc94518722efdfa5fe0eeb2c3491c702e586b2a0306"
+    },
+    {
+      "path": "textures/tex_000349.png",
+      "bytes": 65778,
+      "sha256": "8758271cbdea14d117fe53bcdcbfe7651b49ca42d859f703cec4a052dabd8073"
+    },
+    {
+      "path": "textures/tex_000350.png",
+      "bytes": 160347,
+      "sha256": "d06da0689f0902cf9865571ebc556b4605b422c72486d225ba7a83c4b8ad923d"
+    },
+    {
+      "path": "textures/tex_000351.png",
+      "bytes": 114969,
+      "sha256": "44adb149346a887d6809dcda7ed6da5eec70906950d9db1653eec7061de78ca8"
+    },
+    {
+      "path": "textures/tex_000352.png",
+      "bytes": 73398,
+      "sha256": "130ce845b40d4ff8fc2bc35c33d2771129a8f843eff3d6756331c7d5959964d5"
+    },
+    {
+      "path": "textures/tex_000353.jpg",
+      "bytes": 108625,
+      "sha256": "a29a20d745a0b33faf6a66ab47b885224417e1bc52cfe48444ba78ff76bf1058"
+    },
+    {
+      "path": "textures/tex_000354.png",
+      "bytes": 118836,
+      "sha256": "321e484c613d67c133aab1f5499a1fc351b6522489f1696291f8d2588ca5df49"
+    },
+    {
+      "path": "textures/tex_000355.png",
+      "bytes": 77273,
+      "sha256": "78c70c4e27ed16578b3c0f09a7d969fee94f8c2126fdcf9c0fa6180113663239"
+    },
+    {
+      "path": "textures/tex_000356.png",
+      "bytes": 121398,
+      "sha256": "c12d79afa4310fca817000c2073b89443085f9985516afcc3c4f387fc0746c2b"
+    },
+    {
+      "path": "textures/tex_000357.png",
+      "bytes": 114536,
+      "sha256": "6f380d9ef4bc74a82d99ee7870d7b0181af5a431f0b6553d176d362206b7dcc1"
+    },
+    {
+      "path": "textures/tex_000358.png",
+      "bytes": 74330,
+      "sha256": "b1b2d6cfcad729cbc585ddde5f94be066233a7d1c8e11b629b58b56deeb416ab"
+    },
+    {
+      "path": "textures/tex_000359.png",
+      "bytes": 48531,
+      "sha256": "793ebe2484612c085d7c12b7fb55ecfce83818058a9b67fcca5e94f9881ecfc7"
+    },
+    {
+      "path": "textures/tex_000360.png",
+      "bytes": 25121,
+      "sha256": "7d3893cabd39346b7e6206503dde9f181beff40b98fa3fad602447a88f6d98c0"
+    },
+    {
+      "path": "textures/tex_000361.png",
+      "bytes": 22611,
+      "sha256": "772d3ba2af8383648b73e03ecfd20e9362087f920076e6aad5b003a28b29bc96"
+    },
+    {
+      "path": "textures/tex_000362.png",
+      "bytes": 48373,
+      "sha256": "0a94e235425259613756989bf6bca10c29f12dc411a8c14e91c9f147ed2b21b0"
+    },
+    {
+      "path": "textures/tex_000363.png",
+      "bytes": 24842,
+      "sha256": "92d7c96667ef3075615ab9ec499267b839b27c6e73cd77a187d172622d6da49b"
+    },
+    {
+      "path": "textures/tex_000364.png",
+      "bytes": 22416,
+      "sha256": "fb183abecf0e1462f7c307a77deab599b2e60e58ffe6f17bdaec57b6940afc35"
+    },
+    {
+      "path": "textures/tex_000365.png",
+      "bytes": 25964,
+      "sha256": "60828ac6b3f470548b1da8599b80a0449d246f694152b8f1059f234a1f4e9297"
+    },
+    {
+      "path": "textures/tex_000366.png",
+      "bytes": 18968,
+      "sha256": "a11139dde440237905fd5d60b6dc496d6da7d170e6198bd5921606a4f873dfbc"
+    },
+    {
+      "path": "textures/tex_000367.png",
+      "bytes": 17864,
+      "sha256": "b45f43867c2f62ca7ab2d620a92b042031021dba03fb7f229ecde453309d9022"
+    },
+    {
+      "path": "textures/tex_000368.png",
+      "bytes": 20396,
+      "sha256": "69e44afb4904ac6e7e5d74137129217ee689ed0683dd8338b559a29b44f679e4"
+    },
+    {
+      "path": "textures/tex_000369.png",
+      "bytes": 20552,
+      "sha256": "e9f6f5f605fc9418d8975f376db315e91864bd6845e3d05b8e5dec9b25971643"
+    },
+    {
+      "path": "textures/tex_000370.png",
+      "bytes": 17102,
+      "sha256": "dee44c6b633b56bfedb7af8553ac2c7f333cd68d796161ceb4a967e388150c02"
+    },
+    {
+      "path": "textures/tex_000371.png",
+      "bytes": 46724,
+      "sha256": "f41d046a8ebb7769734a8bcfe060a4b8ab4b9af8359d9ba317f3502e26d3c571"
+    },
+    {
+      "path": "textures/tex_000372.png",
+      "bytes": 22205,
+      "sha256": "9fff5893dfa28c215785fe4513ca2804f3b183facad0a133c23555b17e5bcdf7"
+    },
+    {
+      "path": "textures/tex_000373.png",
+      "bytes": 21371,
+      "sha256": "db9e5937f542cb4f9754456723cc7c269164fee5433b7b461c4bb07e176296fa"
+    },
+    {
+      "path": "textures/tex_000374.png",
+      "bytes": 17969,
+      "sha256": "5d5946a82510436999c8d389a2aeea1452c036e7088e9a3d4ab75fe219259e9f"
+    },
+    {
+      "path": "textures/tex_000375.png",
+      "bytes": 20265,
+      "sha256": "973274e4e554a74429af4a3816c3d61af4a64583b20bfe837b691d4fa4ab7ec3"
+    },
+    {
+      "path": "textures/tex_000376.png",
+      "bytes": 16798,
+      "sha256": "735f27bee6d370bac7deec7f4d15fd86fa6cfec1705f0ab42647cc2b97b11af1"
+    },
+    {
+      "path": "textures/tex_000377.png",
+      "bytes": 26378,
+      "sha256": "697efd7bc0874b88a196e9967036bbebfa15d931494ed188cfe5b85d359fd675"
+    },
+    {
+      "path": "textures/tex_000378.png",
+      "bytes": 18183,
+      "sha256": "86b0200ff2bb2025680b4ed943c148f7184c1e723c1e08d45e92d7986adcf859"
+    },
+    {
+      "path": "textures/tex_000379.png",
+      "bytes": 15956,
+      "sha256": "95271a02756ec3a00d473d7268f0c95d4ff54bc7e209e60b8a2bcfbe6381e563"
+    },
+    {
+      "path": "textures/tex_000380.png",
+      "bytes": 20749,
+      "sha256": "5fbab520584fb771649cc51742210e3ad47f9c65547f3bded48ce3c0eee344d8"
+    },
+    {
+      "path": "textures/tex_000381.png",
+      "bytes": 20024,
+      "sha256": "c36df07b9f28464fafd95b93ab421f1fcce9966e72e278c4f770a37b27833dea"
+    },
+    {
+      "path": "textures/tex_000382.png",
+      "bytes": 17088,
+      "sha256": "d40d5792c5b508f1b39877ed422e153259d98d14956bc539e1c1902c4237d559"
+    },
+    {
+      "path": "textures/tex_000383.png",
+      "bytes": 107115,
+      "sha256": "1d0fd15aaa6673fa54ee5950e194d8e6c5cca5cee754f8b006050bf24a04ccdc"
+    },
+    {
+      "path": "textures/tex_000384.png",
+      "bytes": 297298,
+      "sha256": "feb8daf01574dd537f51f3373ccf4edfe276ead389df29cbbbe8b14833d0b691"
+    },
+    {
+      "path": "textures/tex_000385.png",
+      "bytes": 22253,
+      "sha256": "76b51e687226217cf72c1095615bac1c038f82374ef5152d14e32b4a3378dcbc"
+    },
+    {
+      "path": "textures/tex_000386.png",
+      "bytes": 249346,
+      "sha256": "0dfd95638f5d9e51fc785e8a7f6f0352e76f9e9f1a55ae5f7d8c1e9981757896"
+    },
+    {
+      "path": "textures/tex_000387.png",
+      "bytes": 77427,
+      "sha256": "b519f8500804e6ed73fc0547f1b6a16da66f71e57e7f5be7c8f4ac38a45328b4"
+    },
+    {
+      "path": "textures/tex_000388.png",
+      "bytes": 249225,
+      "sha256": "2e5335475cf6a0e44d4db3fcdd1e60875d656fd2115160525f765697794d8d72"
+    },
+    {
+      "path": "textures/tex_000389.jpg",
+      "bytes": 95573,
+      "sha256": "85c8a30549950ca2b4a055212f09b4b412637fd2089e108d978e9161f81eaec4"
+    },
+    {
+      "path": "textures/tex_000390.jpg",
+      "bytes": 10549,
+      "sha256": "96fb4ef02ce3b90d6bd8633d868f8ed02a13c0984fdbc1a3fb53462f5ca373e4"
+    },
+    {
+      "path": "textures/tex_000391.png",
+      "bytes": 69627,
+      "sha256": "1935244a3013a122d62de7ed04af54f0172a62ff5f23054d6f6f0ab583a69f3e"
+    },
+    {
+      "path": "textures/tex_000392.png",
+      "bytes": 72369,
+      "sha256": "38d9bd16edc475abddd3605cc9d74849042f3a0837312411a3fe3c76a5175cce"
+    },
+    {
+      "path": "textures/tex_000393.png",
+      "bytes": 63713,
+      "sha256": "3bad875349beca70882578d7669e94afc5a2dec89de2438ba4eb42f308ab8d3e"
+    },
+    {
+      "path": "textures/tex_000394.png",
+      "bytes": 63253,
+      "sha256": "9cca007c3bf5a232724d06024af0aca53d655ee458b23e500c9c937331206082"
+    },
+    {
+      "path": "textures/tex_000395.png",
+      "bytes": 63430,
+      "sha256": "13902d1b0217ddb00fbece51a3f70024d6931b62ca95c6727643bafccd41a7a7"
+    },
+    {
+      "path": "textures/tex_000396.jpg",
+      "bytes": 30083,
+      "sha256": "45a540614fdce846bbd4e05d6537e405ed9910c26c54dec4ae0c9f0a74928e7a"
+    },
+    {
+      "path": "textures/tex_000397.png",
+      "bytes": 71431,
+      "sha256": "01aa735f537aa678a7572dcd77e23e54af4c36551a7fc201cf1a7f3d99e385db"
+    },
+    {
+      "path": "textures/tex_000398.png",
+      "bytes": 62985,
+      "sha256": "81ad81fc4194ccc060e64c63284813a013ee5383759cd5f6533e48ef49914a6a"
+    },
+    {
+      "path": "textures/tex_000399.png",
+      "bytes": 62453,
+      "sha256": "68b31cd510e70f3d7647e264c6b18a6c4ecf42837cd173f6cf5f1f6502ccb015"
+    },
+    {
+      "path": "textures/tex_000400.png",
+      "bytes": 68046,
+      "sha256": "0c25987a0612cb3fb1e6e62caf488892cd34a5c9083cf9738c24c102cc6351cc"
+    },
+    {
+      "path": "textures/tex_000401.jpg",
+      "bytes": 14281,
+      "sha256": "6d82414bc9777f62b48173c77db72900b2c2d09fa1db11fef6b2402fbfea4f91"
+    },
+    {
+      "path": "textures/tex_000402.png",
+      "bytes": 69110,
+      "sha256": "0846270479bb02ee6bb09d1cf53822a69b9b373848d731b38a86537cd170dbac"
+    },
+    {
+      "path": "textures/tex_000403.jpg",
+      "bytes": 36498,
+      "sha256": "e146fdd1a2d522934c230bd5e08645534ff2fef8bee3500f2a823ed35aceb990"
+    },
+    {
+      "path": "textures/tex_000404.png",
+      "bytes": 73049,
+      "sha256": "37bcfbf838ef209f5939129924350f0043503d7fd7837091c0ce3c3b4d5bce5a"
+    },
+    {
+      "path": "textures/tex_000405.jpg",
+      "bytes": 40498,
+      "sha256": "ab5ea9fe260ebe6b8762769fcd09190282de915866ae92756179aa3db75cddd4"
+    },
+    {
+      "path": "textures/tex_000406.png",
+      "bytes": 71499,
+      "sha256": "1c7dafa7b28b9c7270105bf4121f8a14b402b0a8eab9c9fe85d1f17a6055b4e3"
+    },
+    {
+      "path": "textures/tex_000407.jpg",
+      "bytes": 17670,
+      "sha256": "71cccf9669382dfabd32fc26872adaacc405f42fb2395c0258ade448f78c5a79"
+    },
+    {
+      "path": "textures/tex_000408.png",
+      "bytes": 62478,
+      "sha256": "0f4da1ea4e3fbf9c238375d6aa411508d099f3a6218d93aaafe669baba4414dc"
+    },
+    {
+      "path": "textures/tex_000409.jpg",
+      "bytes": 23830,
+      "sha256": "647f717f4d2623c1a2816fc3f027c063583a334c177c1b196e9e9101a3d29446"
+    },
+    {
+      "path": "textures/tex_000410.png",
+      "bytes": 63732,
+      "sha256": "98fa5dda0d7c2ed93cf6596b42f1cbc7cbd70a3127c0d0058d5fd21e2ddc3187"
+    },
+    {
+      "path": "textures/tex_000411.jpg",
+      "bytes": 18961,
+      "sha256": "0bba9059b9aa89fe2b5cc5328316b854e57e92864b189594ee3f274a05fd40d8"
+    },
+    {
+      "path": "textures/tex_000412.png",
+      "bytes": 62859,
+      "sha256": "4d46daf8a32f0cb3dd9310e76ab6ca5f6e46845b17c101ae6fa3c6beea0d2891"
+    },
+    {
+      "path": "textures/tex_000413.jpg",
+      "bytes": 38840,
+      "sha256": "b73378cf5878a37319ca29a03a188129d4a8c3b76ce4de36b334305e8f2e8d91"
+    },
+    {
+      "path": "textures/tex_000414.png",
+      "bytes": 72370,
+      "sha256": "e3ce10f7087cf51d05ea01fa2bd54da688bf2bd8c2cbe94249b79a75ecad27df"
+    },
+    {
+      "path": "textures/tex_000415.jpg",
+      "bytes": 12697,
+      "sha256": "2df75d4f4ca95fb5b14fdf828ab48825759d24d0d0b748c38e978c7c0ef39b45"
+    },
+    {
+      "path": "textures/tex_000416.png",
+      "bytes": 63417,
+      "sha256": "14f1023c5c30075ce36e61996bca22db246189bb8eff2d28eda886e2cb510586"
+    },
+    {
+      "path": "textures/tex_000417.png",
+      "bytes": 64331,
+      "sha256": "a8c87531c12e29e9b15f5fa236c49311dff6523288a3e27e3d215d709da646bd"
+    },
+    {
+      "path": "textures/tex_000418.jpg",
+      "bytes": 12548,
+      "sha256": "8e7bb205349de3df15980fd2f540e3e499282f172d98136244de6e9c93e99415"
+    },
+    {
+      "path": "textures/tex_000419.jpg",
+      "bytes": 17566,
+      "sha256": "8df55d25a8a94e295ba7816dc7972a6f7a753f07912fb2de02931686e14b1018"
+    },
+    {
+      "path": "textures/tex_000420.png",
+      "bytes": 74086,
+      "sha256": "f04a70f650e2c6843d69e206d967e0dadaabfd17d963f2610945ed5626be20b0"
+    },
+    {
+      "path": "textures/tex_000421.jpg",
+      "bytes": 10403,
+      "sha256": "2db9b1cfddd5438a69c4ad94624b4fb38427a95a138baf62c5c9147d2d6b366a"
+    },
+    {
+      "path": "textures/tex_000422.png",
+      "bytes": 65215,
+      "sha256": "6cf2fb10b1963b56f41aeafc65fe511ef75fbccd52930de1b0f988cb151b6e5b"
+    },
+    {
+      "path": "textures/tex_000423.jpg",
+      "bytes": 9091,
+      "sha256": "e9e5bbde2d59bb6fe46c97a2834763d4b3cb1d382d286782a713f2ed62f6300d"
+    },
+    {
+      "path": "textures/tex_000424.png",
+      "bytes": 69040,
+      "sha256": "8150132ce3398fecd27b2c844878941b88ab53a3f52866ff5c8aeb8d173371ba"
+    },
+    {
+      "path": "textures/tex_000425.png",
+      "bytes": 65942,
+      "sha256": "2a58189d3064ec04dc39d132bc8ca519c80aa62f781f54aa5d0d77bcce2fb52b"
+    },
+    {
+      "path": "textures/tex_000426.png",
+      "bytes": 69491,
+      "sha256": "250b008f3b9bdca0badce4e9f2f4f5340dabd5c2df3ee0a16340f832028ff4a0"
+    },
+    {
+      "path": "textures/tex_000427.png",
+      "bytes": 68759,
+      "sha256": "fe04736ba1df948662d1569667ecbd01e2fb6611ad0e03031a6dad405188cc28"
+    },
+    {
+      "path": "textures/tex_000428.png",
+      "bytes": 66821,
+      "sha256": "c57c854a69e89b58d9629781c3f566403516a9803ab69a4d3f2dbab770586249"
+    },
+    {
+      "path": "textures/tex_000429.jpg",
+      "bytes": 11514,
+      "sha256": "355b2743a0d151176b8f44da806e8097655d71d93161c382df563348a491a678"
+    },
+    {
+      "path": "textures/tex_000430.png",
+      "bytes": 69253,
+      "sha256": "87cad3a866559f0e3c59bc50d47d453b1c014ee2fd662b7365be61c33149897e"
+    },
+    {
+      "path": "textures/tex_000431.png",
+      "bytes": 66216,
+      "sha256": "253b35f466c9eea6a242f11ef0c2e139ca638ba0eeb7b9938e95daf92adf868c"
+    },
+    {
+      "path": "textures/tex_000432.jpg",
+      "bytes": 38554,
+      "sha256": "906a9022a5baa92bb1ac98672827fe5a365442fddfe014e2e398516d3aa7b557"
+    },
+    {
+      "path": "textures/tex_000433.png",
+      "bytes": 73402,
+      "sha256": "cdc4b964a70d5b012be3fb4c95c7d82a94ab3117063862336539572a66b6130b"
+    },
+    {
+      "path": "textures/tex_000434.jpg",
+      "bytes": 12820,
+      "sha256": "3dd3ad1b84ac5a1feb3d5b91432ece70d3524f2264469e04f5c5ddac501d4815"
+    },
+    {
+      "path": "textures/tex_000435.png",
+      "bytes": 68875,
+      "sha256": "746d9e9782e38ac9e6a920e8ae3fba7f5e1e3f1d110ccad23d138da398618f04"
+    },
+    {
+      "path": "textures/tex_000436.png",
+      "bytes": 64751,
+      "sha256": "3de46059b5b0e81200e672e5e82b3422b35f9f1e6ff08ae6b512e6c0427e1877"
+    },
+    {
+      "path": "textures/tex_000437.jpg",
+      "bytes": 22611,
+      "sha256": "4d06dd69f9e88ed8372b3f9170c78f0781da54bb8b28dfcd0bcb69f6b7f146ac"
+    },
+    {
+      "path": "textures/tex_000438.png",
+      "bytes": 62586,
+      "sha256": "03654c053c6601465857b4f3778ba3925a6082dc5476c19195ac107d694941d0"
+    },
+    {
+      "path": "textures/tex_000439.jpg",
+      "bytes": 15935,
+      "sha256": "d3b5a37bf597bd602a26a830feba92074052d9146c2e9bec582ae437f9f16da5"
+    },
+    {
+      "path": "textures/tex_000440.png",
+      "bytes": 71309,
+      "sha256": "c3c210f73a4cf8a0c3f3871f501b194e431e091aedd3868d719cc2548904c921"
+    },
+    {
+      "path": "textures/tex_000441.jpg",
+      "bytes": 12765,
+      "sha256": "f64eba4c321682c3740627e078f1e76d32d9254e2c97a964c106fbbc027afb06"
+    },
+    {
+      "path": "textures/tex_000442.png",
+      "bytes": 68728,
+      "sha256": "df2749ce4e89bb287187efcb419a9ac435fbc11e3f61d384f82ed11c6e6793f0"
+    },
+    {
+      "path": "textures/tex_000443.jpg",
+      "bytes": 16045,
+      "sha256": "651cc864d35805f670493f92dd28ef3313ad3ec65d56bb0421966914b79a652e"
+    },
+    {
+      "path": "textures/tex_000444.png",
+      "bytes": 63198,
+      "sha256": "6acac3ab7102e0a20ee41eb6159f47882eb3c1e91033cb9bf3fadaeb77bb550f"
+    },
+    {
+      "path": "textures/tex_000445.jpg",
+      "bytes": 5907,
+      "sha256": "4d4e85b791986b8d2d44e5684ca3812704ddd6e477d4d957399f2e791339b78a"
+    },
+    {
+      "path": "textures/tex_000446.png",
+      "bytes": 71728,
+      "sha256": "93b69c15b07e7de34cf48e2fda50facff22c5683ada62c9222f6afb49e86a5de"
+    },
+    {
+      "path": "textures/tex_000447.jpg",
+      "bytes": 12624,
+      "sha256": "82f31bbc9736e46331b8e4609a33a3e41815c130171cdb273d8fe3790f9edce7"
+    },
+    {
+      "path": "textures/tex_000448.jpg",
+      "bytes": 10420,
+      "sha256": "229e63d7d90dc450a3c49c9d418c655d8ad8058d3fce5d6c2b7d498e65f4cdb8"
+    },
+    {
+      "path": "textures/tex_000449.png",
+      "bytes": 71244,
+      "sha256": "7795415178774b4f8c6b4997f0901587cc6fb523d7e740928317950ea5bd3bc4"
+    },
+    {
+      "path": "textures/tex_000450.jpg",
+      "bytes": 19023,
+      "sha256": "ad350f5c90eb1e69921daf077b76ecf3ea1f897e3e1440e1035327c420c99dcd"
+    },
+    {
+      "path": "textures/tex_000451.png",
+      "bytes": 73137,
+      "sha256": "6c2cfe46d617ed8dc470f6725237cd5fa7788a3b5a6eae96503c2a9df8f80b65"
+    },
+    {
+      "path": "textures/tex_000452.jpg",
+      "bytes": 11224,
+      "sha256": "278755f3077e22f386a3243bd717e4b3388f24d4ac477eac88a0db8c990ab0ac"
+    },
+    {
+      "path": "textures/tex_000453.png",
+      "bytes": 72989,
+      "sha256": "0dcbd0b8df8181bb49ef23d339f4dd076edabc38db19fdce61d7fb763f318370"
+    },
+    {
+      "path": "textures/tex_000454.jpg",
+      "bytes": 23044,
+      "sha256": "9b8fb5654b6fa54cc28d9ea2b9e3d18fba219e102bfbcb2b63a974aef65cf102"
+    },
+    {
+      "path": "textures/tex_000455.png",
+      "bytes": 72783,
+      "sha256": "9bb24572148bf5475b06b928b7153c08daac7b5c69ad58b0e4f8ffd9bad1bba3"
+    },
+    {
+      "path": "textures/tex_000456.jpg",
+      "bytes": 20740,
+      "sha256": "185147d713e54880a10dbc7e400a3119c8d0f839baafd413c10a97095a8aa8cf"
+    },
+    {
+      "path": "textures/tex_000457.png",
+      "bytes": 72194,
+      "sha256": "45a85c343acad8076bdf1af856f9a038cd06561dabeff6343247ed9f5b9f4295"
+    },
+    {
+      "path": "textures/tex_000458.jpg",
+      "bytes": 12581,
+      "sha256": "77598a313b578534fe463c2d7a8c97cdc5d10a19277e1f21e040b911aca9cfd2"
+    },
+    {
+      "path": "textures/tex_000459.png",
+      "bytes": 69089,
+      "sha256": "be88045fd80e762892322f325dad764d3c61c59000046758cde027c12d6348d9"
+    },
+    {
+      "path": "textures/tex_000460.jpg",
+      "bytes": 19958,
+      "sha256": "563b192665b24a65a6588561055562a9e2fe8436129d8d801ce22d3c0cba3e83"
+    },
+    {
+      "path": "textures/tex_000461.png",
+      "bytes": 72368,
+      "sha256": "3e237698e15e84c29b09d485a7d1db92e9ae95a543001672af168abec78af793"
+    },
+    {
+      "path": "textures/tex_000462.jpg",
+      "bytes": 7002,
+      "sha256": "482221b1438f93168402698d07cc4882b288081c922891ee86793490de80c659"
+    },
+    {
+      "path": "textures/tex_000463.png",
+      "bytes": 68982,
+      "sha256": "88be7e8683ae608803da8ea05f5a049f0d6fdfe2b811144034e019f231433cfc"
+    },
+    {
+      "path": "textures/tex_000464.jpg",
+      "bytes": 10160,
+      "sha256": "8e555212075707819474fcccf7a846381c09e93964734783fcfdda8606bcf981"
+    },
+    {
+      "path": "textures/tex_000465.png",
+      "bytes": 63519,
+      "sha256": "fab0654e294e870a487e6f5f2c7d1248550c9d59c6eae101ffff97434fa1d8f3"
+    },
+    {
+      "path": "textures/tex_000466.jpg",
+      "bytes": 16563,
+      "sha256": "37ad3ec779bd4ef4b35471555e6f326cb3eb2a27940ca4ab4525496e4c48a985"
+    },
+    {
+      "path": "textures/tex_000467.png",
+      "bytes": 63757,
+      "sha256": "a7f3a475c8d3f38ca83ebfa6318b66e35b60fa2fc857b0cb4fa0ba5d4fe78f58"
+    },
+    {
+      "path": "textures/tex_000468.jpg",
+      "bytes": 8635,
+      "sha256": "4872b17a72ee864392de5ead77c7c2ca426c99f64c30417b95986b3659f83010"
+    },
+    {
+      "path": "textures/tex_000469.png",
+      "bytes": 63412,
+      "sha256": "2c97fb5d8fa040ed603ae4ba3091feaa727eaaf48ad62ea12dc8859cc5336773"
+    },
+    {
+      "path": "textures/tex_000470.jpg",
+      "bytes": 14181,
+      "sha256": "46c7b012ee59819dd61c0910b21e97be93d848a119de39f511c4edba2e1cbf91"
+    },
+    {
+      "path": "textures/tex_000471.png",
+      "bytes": 65345,
+      "sha256": "3375a173fc9dee80cc6ec89d9338a74443f1d2316f6a461e2faa0642ff7b4435"
+    },
+    {
+      "path": "textures/tex_000472.jpg",
+      "bytes": 13771,
+      "sha256": "bbe90ba8863920d35ea315bc4773df5c014e27fa782d43ba773eb403edf5410e"
+    },
+    {
+      "path": "textures/tex_000473.png",
+      "bytes": 68501,
+      "sha256": "4d998b57539bd596215b8fc6377d93c705bb1c8e2843c73a0d4e929b2f9e2ded"
+    },
+    {
+      "path": "textures/tex_000474.jpg",
+      "bytes": 9242,
+      "sha256": "7bb23930865d5b98ca5c1f2afb740d7a80db5ac4679e983843ffd73818e73dca"
+    },
+    {
+      "path": "textures/tex_000475.png",
+      "bytes": 70523,
+      "sha256": "b506621b65c6e202fd10a2ad5b1fac154eb486014010c72f6fb83a096b80b819"
+    },
+    {
+      "path": "textures/tex_000476.jpg",
+      "bytes": 14781,
+      "sha256": "589f51c2e6cecb0dbfc79782022df6b77213153087c0f6448e3c311cd92d3d06"
+    },
+    {
+      "path": "textures/tex_000477.png",
+      "bytes": 66013,
+      "sha256": "72e4e655344252ff3efa351339b6446fcdcb797136888f675318e555ad7a1619"
+    },
+    {
+      "path": "textures/tex_000478.jpg",
+      "bytes": 12133,
+      "sha256": "40ee457d8f5428edd731cba6fa451ac3c591e734e9652499164056e038a23128"
+    },
+    {
+      "path": "textures/tex_000479.png",
+      "bytes": 62625,
+      "sha256": "e97069f5c622b71496e4b3e4d0b9b439cc699fdd83c878dee28d2eb8b64fc33c"
+    },
+    {
+      "path": "textures/tex_000480.jpg",
+      "bytes": 13347,
+      "sha256": "304011938c52c695829815318eedd96ee8519cff4dd7d1e8cecc048ec8066959"
+    },
+    {
+      "path": "textures/tex_000481.png",
+      "bytes": 68439,
+      "sha256": "daeab0fae8d715cc88c0a3e758063f8678bc4b1e81095568ff5ba42638e65173"
+    },
+    {
+      "path": "textures/tex_000482.jpg",
+      "bytes": 12936,
+      "sha256": "6e590749d8e26522b572f811dec8ada355920cb522830681a21438fdbe516e04"
+    },
+    {
+      "path": "textures/tex_000483.png",
+      "bytes": 64669,
+      "sha256": "d9db375b78df2c02c86ad9b3ac304fb5f915430d016f91c8a58f45034b0b85d2"
+    },
+    {
+      "path": "textures/tex_000484.jpg",
+      "bytes": 43933,
+      "sha256": "46692a9301d2889914e738426d67c94eef58fd97b79a8ede9595c6b1efbaf71f"
+    },
+    {
+      "path": "textures/tex_000485.png",
+      "bytes": 72743,
+      "sha256": "0b98e02bdad1e7819f760420299fb6b906bdfb5dd2e21d089989c591a0a71460"
+    },
+    {
+      "path": "textures/tex_000486.jpg",
+      "bytes": 9802,
+      "sha256": "c849d92f0e5decb273f08568532a91d0297233b19db2ef8392034a052f5e5436"
+    },
+    {
+      "path": "textures/tex_000487.png",
+      "bytes": 71879,
+      "sha256": "eeaed99b5221d6b62e65c89e1a1e8de41675137111fdd3af835c232cac25535c"
+    },
+    {
+      "path": "textures/tex_000488.jpg",
+      "bytes": 28098,
+      "sha256": "683fe2a8b6277e49beb2a0938460f423dbdfd1425ced4216dd519669b8c2b65b"
+    },
+    {
+      "path": "textures/tex_000489.png",
+      "bytes": 72940,
+      "sha256": "c7228c043a5048197d2f1b4b2399c9262d5524e692a6e633ca391c528368688b"
+    },
+    {
+      "path": "textures/tex_000490.jpg",
+      "bytes": 26369,
+      "sha256": "d8fad3f2c2e09e94d1f9b0eebe5c32221949fed253a0e18c8a8ea451fe170b98"
+    },
+    {
+      "path": "textures/tex_000491.png",
+      "bytes": 71309,
+      "sha256": "ffccc9ba427603c983b5690b3937024f704d72ea15e5746fc582201fb15ecaf3"
+    },
+    {
+      "path": "textures/tex_000492.jpg",
+      "bytes": 12703,
+      "sha256": "c45c973e22501bf65c31e8f5e62c0b8102fef6b0b9b63c5ee0605f213ad5cbd0"
+    },
+    {
+      "path": "textures/tex_000493.png",
+      "bytes": 63066,
+      "sha256": "b6fb9913dbe3e6ad827d2f3051608a277d58e5f20d1b176f42bddfdc6b25bbc1"
+    },
+    {
+      "path": "textures/tex_000494.jpg",
+      "bytes": 6270,
+      "sha256": "5113e52dabfcfbd26fde1e3b09754f9babf131cb4a81dac6bb0501a00574283d"
+    },
+    {
+      "path": "textures/tex_000495.png",
+      "bytes": 70710,
+      "sha256": "1b62732f7218d7d633216560752ee9e23798a700a6d3f7afc3a03828ce40b226"
+    },
+    {
+      "path": "textures/tex_000496.jpg",
+      "bytes": 6317,
+      "sha256": "69375f1bf1845584b8e4857394ee50543c1ecc1e91d6ba370c173c169a518314"
+    },
+    {
+      "path": "textures/tex_000497.png",
+      "bytes": 70641,
+      "sha256": "d92bc3a5816d18244f878d887269be20c41c2ce32f74d951e2416661db664575"
+    },
+    {
+      "path": "textures/tex_000498.jpg",
+      "bytes": 20197,
+      "sha256": "b111daf39bf239b2d52f0c8a72b918b7453164d911cf1f99db04498f8b1f89f7"
+    },
+    {
+      "path": "textures/tex_000499.jpg",
+      "bytes": 12443,
+      "sha256": "8b41b8639a70c39ff8adcdabce12587b89c73a1752a19ddfa266e11be3d7fd5f"
+    },
+    {
+      "path": "textures/tex_000500.png",
+      "bytes": 67740,
+      "sha256": "7d6fe0fd92386e22c077a637685bee172d761016341fc6cff296b5b3cdf71ba6"
+    },
+    {
+      "path": "textures/tex_000501.jpg",
+      "bytes": 34551,
+      "sha256": "c6434f39c229dac0ee67f9f0338266b1b5d51815efd54457f470735bab56a7a6"
+    },
+    {
+      "path": "textures/tex_000502.png",
+      "bytes": 71529,
+      "sha256": "7b276e013ad49dd1c3ab032f5c78a125474ef95b1d15228b99d4484832b7e3d5"
+    },
+    {
+      "path": "textures/tex_000503.jpg",
+      "bytes": 34997,
+      "sha256": "b5db07a948711eae4fdfa6cce117541598990708f01ab42261779a74e2e74b22"
+    },
+    {
+      "path": "textures/tex_000504.png",
+      "bytes": 74213,
+      "sha256": "b27b215ae76a26f757859915bb3d571d04c0b48cf8980942f61dfc8089fdc7fc"
+    },
+    {
+      "path": "textures/tex_000505.jpg",
+      "bytes": 11796,
+      "sha256": "69eedaf85fbdfec9c6fd73c32c06580d31733747911b3943c11905edcf896a00"
+    },
+    {
+      "path": "textures/tex_000506.png",
+      "bytes": 68948,
+      "sha256": "655d5c0c7afdd9cbf65701895cd73ba051e3e7f5871405680c599bf4dd4c6355"
+    },
+    {
+      "path": "textures/tex_000507.jpg",
+      "bytes": 20526,
+      "sha256": "7edbee4efabf97f7cb1e043fa5a4cb07e6ddbda566c8a4471f78e16668bf128e"
+    },
+    {
+      "path": "textures/tex_000508.png",
+      "bytes": 69566,
+      "sha256": "4afeef172a49c516df8840b313633dbadda4cb472be863f6fbaa1fbf7faf989d"
+    },
+    {
+      "path": "textures/tex_000509.jpg",
+      "bytes": 40750,
+      "sha256": "6a6b5143db5eaa5ce6bb876823adc058df2a6412f33ea9685d8c7024d08d6b10"
+    },
+    {
+      "path": "textures/tex_000510.png",
+      "bytes": 72364,
+      "sha256": "afedca262692d63f54d4aff0cc57a52bcc2493ed1165debf819fa50fc236b110"
+    },
+    {
+      "path": "textures/tex_000511.jpg",
+      "bytes": 11112,
+      "sha256": "9e434485d29e3d5eb961e622c95a0eb4a2f3d422c462445c098ff474e9136834"
+    },
+    {
+      "path": "textures/tex_000512.png",
+      "bytes": 69445,
+      "sha256": "e811417824be74cde922e79d7e6e6213c5c1f47a36f29f56aae411d89fbaacbc"
+    },
+    {
+      "path": "textures/tex_000513.jpg",
+      "bytes": 11297,
+      "sha256": "3195c2fb9cc3daa01e949a2ed1d579df4e5b1893bb4464f06b8814cb93263f2f"
+    },
+    {
+      "path": "textures/tex_000514.png",
+      "bytes": 65133,
+      "sha256": "effd1de620996c57e14bf1be6029e3a4ed7d330918c5265628b0502a8f804d36"
+    },
+    {
+      "path": "textures/tex_000515.jpg",
+      "bytes": 12004,
+      "sha256": "1e269b70079da4f3ef138849d7fc563830f1b781d8f88a54bcb3c7c2794ea92a"
+    },
+    {
+      "path": "textures/tex_000516.png",
+      "bytes": 64872,
+      "sha256": "7e5d73a913ba2cc8080e26583cc6345a31a44e4c100c1d61c498704dec60a490"
+    },
+    {
+      "path": "textures/tex_000517.jpg",
+      "bytes": 11887,
+      "sha256": "ee5d22ab6b73b8d7de7491da768f30dd8a03b35ca36bb8e770ff52ebc6fd7360"
+    },
+    {
+      "path": "textures/tex_000518.png",
+      "bytes": 62283,
+      "sha256": "be6339b415a342be933a1b3c9616904c72ac31f7f6f4e5f9fd45d5b0e2aa73c8"
+    },
+    {
+      "path": "textures/tex_000519.jpg",
+      "bytes": 11592,
+      "sha256": "357f93096209d0367cb995511c567ea831d1c771cceeee0697a89d61065b6705"
+    },
+    {
+      "path": "textures/tex_000520.png",
+      "bytes": 63944,
+      "sha256": "3dc8abc8492e6abf2a9f543c161651a1592c75e412703795830084e7a6e48d96"
+    },
+    {
+      "path": "textures/tex_000521.jpg",
+      "bytes": 12213,
+      "sha256": "950026027e5ae4d31224201c484a4de34709645997dfd3653a66d9ac9e68ee97"
+    },
+    {
+      "path": "textures/tex_000522.jpg",
+      "bytes": 13969,
+      "sha256": "e27f58da67046a02c7238963274c40955fec9efafe64fd050668fdf4af9b7b54"
+    },
+    {
+      "path": "textures/tex_000523.png",
+      "bytes": 63009,
+      "sha256": "ef96d27d35dbbdb3e10dc225ca062bdd97fa8bd8a977d0f408ce79c8e4febb96"
+    },
+    {
+      "path": "textures/tex_000524.jpg",
+      "bytes": 10819,
+      "sha256": "6731a99407e34d1b13bc7cebe82187c946365293792ecaac2de7ebcd946224a5"
+    },
+    {
+      "path": "textures/tex_000525.png",
+      "bytes": 68698,
+      "sha256": "440685595db199462f6e58a969c59bf3116e4d82b2118911d8e02d533a5acd54"
+    },
+    {
+      "path": "textures/tex_000526.jpg",
+      "bytes": 30389,
+      "sha256": "2ce2980ab9a2930237e49e0f800941a04b93e82d5183f5ff1c7ac6ef0d23e33c"
+    },
+    {
+      "path": "textures/tex_000527.png",
+      "bytes": 73245,
+      "sha256": "020bc598d6ec137a24284254ffd63ee93d992ba26634dff14c5c6533e4527064"
+    },
+    {
+      "path": "textures/tex_000528.jpg",
+      "bytes": 11450,
+      "sha256": "d1a6ebab95e7595c4b65fb19b997f8c7a06c03e451517a47d8b8b855fc76ec65"
+    },
+    {
+      "path": "textures/tex_000529.png",
+      "bytes": 72856,
+      "sha256": "3eff17b3c50f9721c2139b6fdfbcf598351e7faa9997c137c9acf97b6f1548e5"
+    },
+    {
+      "path": "textures/tex_000530.jpg",
+      "bytes": 11185,
+      "sha256": "d55b78186fd5f36959a125fce814f62c4159edb047e20e68fb1c07e3960ff22b"
+    },
+    {
+      "path": "textures/tex_000531.png",
+      "bytes": 72593,
+      "sha256": "c3a72f077e39a8e630fa54c0029c447d6901f7d26b88903344ebc57137d89833"
+    },
+    {
+      "path": "textures/tex_000532.jpg",
+      "bytes": 8412,
+      "sha256": "123be850e50ca6b2d89bc69a8f5e399039280462223277f62554ce84ccf53b61"
+    },
+    {
+      "path": "textures/tex_000533.png",
+      "bytes": 69631,
+      "sha256": "47e6608f8b843edbf2f87e582a0ba48c9b000e326d070671efef6b81fb0340cf"
+    },
+    {
+      "path": "textures/tex_000534.jpg",
+      "bytes": 8582,
+      "sha256": "7412f8a1ee4a36c1d73d1a5afd310012214f32ce8863f7cb71579135ec9afef8"
+    },
+    {
+      "path": "textures/tex_000535.png",
+      "bytes": 70440,
+      "sha256": "9fbe0339d619eda7c4dc30cae43808ed07c7170f3de9105a20bb7eec8de47f78"
+    },
+    {
+      "path": "textures/tex_000536.jpg",
+      "bytes": 10112,
+      "sha256": "6f6406d2d8cc8b033fc579505373c33b7d08b50d1d4c6679c821c159f09dacd9"
+    },
+    {
+      "path": "textures/tex_000537.png",
+      "bytes": 68597,
+      "sha256": "efe18dcf9c11c712450ed23464d87685264569322ce415a721e3542739a87ed7"
+    },
+    {
+      "path": "textures/tex_000538.jpg",
+      "bytes": 9792,
+      "sha256": "f8074534ccdbdc049f3aa7ef22a57011b2571386d9503d40c2c3810768f3d9fb"
+    },
+    {
+      "path": "textures/tex_000539.png",
+      "bytes": 70060,
+      "sha256": "d9695f0bacd81dcacdd3e06acd7b0f9857e3aa1c006b37d8ba9c0788ee732f25"
+    },
+    {
+      "path": "textures/tex_000540.jpg",
+      "bytes": 10896,
+      "sha256": "29090d9441c503cdd608ffa88d418fca04a90a9d50a3902cc8b9c07fbc2deea0"
+    },
+    {
+      "path": "textures/tex_000541.png",
+      "bytes": 71478,
+      "sha256": "d7e67805e8cb5f26f0d2118ec215f1cb50bcff6344d615df6ad90170dfaf3ea8"
+    },
+    {
+      "path": "textures/tex_000542.jpg",
+      "bytes": 9556,
+      "sha256": "f1d2c5f5c2cdd63d2e536265d733f21a70ad6921f1ed7d3211079620c301565d"
+    },
+    {
+      "path": "textures/tex_000543.png",
+      "bytes": 69739,
+      "sha256": "439a4a7861125122d87f7f4ecacaaf00ed7fdc21cd159eeb6454efbc6c216108"
+    },
+    {
+      "path": "textures/tex_000544.jpg",
+      "bytes": 9177,
+      "sha256": "5bf11cb0e56401c95ee3df59266225dec486629f6853de53d8e9dcde08670c50"
+    },
+    {
+      "path": "textures/tex_000545.png",
+      "bytes": 70116,
+      "sha256": "7719d6114173a703088a2b527dba036309e1aeaf9f3ca0f197529d1cec7b413f"
+    },
+    {
+      "path": "textures/tex_000546.jpg",
+      "bytes": 14407,
+      "sha256": "075b5cf4cdb80fcb8f2a389f39da29f60a63562c4619998025ad01b4f21d0136"
+    },
+    {
+      "path": "textures/tex_000547.png",
+      "bytes": 49006,
+      "sha256": "b94dbc5f54df00ae0aeb2025337d9a2950c9aadf186b3cfca72e5af101fa92c7"
+    },
+    {
+      "path": "textures/tex_000548.jpg",
+      "bytes": 13980,
+      "sha256": "2afa5d784f9dd3234cf911f2ccade6c97078cab617eb6cb251249ab75e6d24b7"
+    },
+    {
+      "path": "textures/tex_000549.png",
+      "bytes": 70181,
+      "sha256": "e9be3b2dd351dc8ec1a5ee337cadbe3d04a7dcf9553ba599e700b23d90a1448f"
+    },
+    {
+      "path": "textures/tex_000550.jpg",
+      "bytes": 19076,
+      "sha256": "d38b20660b569d2aea522657ced803146fea5a942b60d705942c92874b3df745"
+    },
+    {
+      "path": "textures/tex_000551.png",
+      "bytes": 64499,
+      "sha256": "4e3316efd26454f3bedb36df9cb5fa549c340ca4a62609f56a85a4bda86d2938"
+    },
+    {
+      "path": "textures/tex_000552.jpg",
+      "bytes": 11756,
+      "sha256": "a574fbc7903a293bf2f382710348bc5f8b72dc5b4c8f9b8919e3545f4c9b378f"
+    },
+    {
+      "path": "textures/tex_000553.png",
+      "bytes": 69631,
+      "sha256": "c6208eeaba344fc5e541098a45a2f67eafab416a74b326252f70cc047f24e976"
+    },
+    {
+      "path": "textures/tex_000554.jpg",
+      "bytes": 12352,
+      "sha256": "80a4f926a4886ab1e76f38860b6b10e12394e8dd146c62126d82a12d001e9d24"
+    },
+    {
+      "path": "textures/tex_000555.jpg",
+      "bytes": 10799,
+      "sha256": "f87695b65a12a45b2390efe279f989b1512360e2a4e14da7a2304bd9044ef3ea"
+    },
+    {
+      "path": "textures/tex_000556.jpg",
+      "bytes": 8786,
+      "sha256": "8b4870fce2db95b2dd3d90bd62f283f987c14742d0e46519c6dadfec71a707d3"
+    },
+    {
+      "path": "textures/tex_000557.jpg",
+      "bytes": 14629,
+      "sha256": "11f01a77338ac495b5d801eb8d104972d501e3323eeaf5aaa5903038d152abf5"
+    },
+    {
+      "path": "textures/tex_000558.jpg",
+      "bytes": 12186,
+      "sha256": "b650db043ec9af4fff5e2df20e9d3ca166a5a85111639976cf80830ac22dc902"
+    },
+    {
+      "path": "textures/tex_000559.jpg",
+      "bytes": 9000,
+      "sha256": "f5dee17da4bc142e42f509a73347260404638a796788631949bd8e30325e06a9"
+    },
+    {
+      "path": "textures/tex_000560.png",
+      "bytes": 49294,
+      "sha256": "54cfcf62379c9e035085997fe9547dec33e7c41bc025e3297e656f0923c4104d"
+    },
+    {
+      "path": "textures/tex_000561.jpg",
+      "bytes": 5941,
+      "sha256": "24ab368dd03d8a9bfa54b8ef9e35a59a66d8259a36d19e132d77ce7c330595c4"
+    },
+    {
+      "path": "textures/tex_000562.png",
+      "bytes": 48839,
+      "sha256": "91780b2b2e32a1f862fba211e5f026ebe6b4206377f1601a7aa4ba3220690d81"
+    },
+    {
+      "path": "textures/tex_000563.jpg",
+      "bytes": 5900,
+      "sha256": "f20411119fc05d3c0c89cd440735962fb2790fa31f47deb6cb5568e365c840d3"
+    },
+    {
+      "path": "textures/tex_000564.png",
+      "bytes": 49365,
+      "sha256": "0a8614e7b635c6ee46de187ce02ce6d104a56a0a482d3008a6ac79c5a258fb39"
+    },
+    {
+      "path": "textures/tex_000565.jpg",
+      "bytes": 10559,
+      "sha256": "a38e00a8cb0d5bba998fa4bafd0e4cd2bcd6b9c7b2ee21f67a5a9e7b00935951"
+    },
+    {
+      "path": "textures/tex_000566.png",
+      "bytes": 48577,
+      "sha256": "21846cfed2ddae7329c707f872c7173b98ce3f9008f7f467060ecf00c573a93c"
+    },
+    {
+      "path": "textures/tex_000567.png",
+      "bytes": 180998,
+      "sha256": "d8f9dbe1336facf93b41abd9cbaa75ce3466fc89c34ea82ec0d249de94cccf5c"
+    },
+    {
+      "path": "textures/tex_000568.png",
+      "bytes": 179732,
+      "sha256": "1d77700b3dfb9f63e64b957caa197dca63f61e7badee6700c8bd409a20f5579e"
+    },
+    {
+      "path": "textures/tex_000569.png",
+      "bytes": 179542,
+      "sha256": "e07efe54df2666d607318a53814a3969242e797d21ac782ddd39165c7401d695"
+    },
+    {
+      "path": "textures/tex_000570.png",
+      "bytes": 13563,
+      "sha256": "4434e4d6a6783e88b048a6ddc95ffbadd9bd37ca33db2f67ec3817545e859d67"
+    },
+    {
+      "path": "textures/tex_000571.png",
+      "bytes": 90690,
+      "sha256": "ea2e87a06b4c25dec6af925110fa3d25cb6e431e1bd4e94916615cb437864e4b"
+    },
+    {
+      "path": "textures/tex_000572.png",
+      "bytes": 190650,
+      "sha256": "52e361b648fb166f335d14eca5081a5077a8771a3163b294cc1600c8cdc23456"
+    },
+    {
+      "path": "textures/tex_000573.png",
+      "bytes": 67873,
+      "sha256": "4de448cd47a5859f186cf4134530c1421ea847af41ed67067625ed60c5c99d75"
+    },
+    {
+      "path": "textures/tex_000574.png",
+      "bytes": 59695,
+      "sha256": "0a440bab517cb65b27257b9b0a71d232497f5ebd8c9f65e1a77d8f590715f9c6"
+    },
+    {
+      "path": "textures/tex_000575.png",
+      "bytes": 170411,
+      "sha256": "a5daa2891935706f96513d8f6337ebdfc4ce690bb8d95f0087841d99ee3da806"
+    },
+    {
+      "path": "textures/tex_000576.png",
+      "bytes": 67871,
+      "sha256": "f654b19d8abb9e13a48a86094a03103a50834e786b069dc618105e422e3100f1"
+    },
+    {
+      "path": "textures/tex_000577.png",
+      "bytes": 44125,
+      "sha256": "36681cdfaf1c7b5d099302ecb4c5843bc9940b076cd0b6ba807a55e52097e1fd"
+    },
+    {
+      "path": "textures/tex_000578.png",
+      "bytes": 74117,
+      "sha256": "9941a96d156e37131ba90f9c670f3f37339718f9bd70387b84b3fbc3714569a6"
+    },
+    {
+      "path": "textures/tex_000579.png",
+      "bytes": 25845,
+      "sha256": "e9b5de9e5c3427e8d85820871a4c6b48c53793a37ac021183e43c257d920565e"
+    },
+    {
+      "path": "textures/tex_000580.png",
+      "bytes": 43786,
+      "sha256": "0558b0d5c00de17f522c456431908ae5a037d0e6700858b41e6dd09c2b600070"
+    },
+    {
+      "path": "textures/tex_000581.png",
+      "bytes": 73994,
+      "sha256": "0055ac75da72eef857e20f1e1bacde187751eb142cab928018b810a4d7c33a01"
+    },
+    {
+      "path": "textures/tex_000582.png",
+      "bytes": 25859,
+      "sha256": "56e15965a6fea5dd2a8389457f5f13ef9392a8d9cf86730d96ed4caec5e17e44"
+    },
+    {
+      "path": "textures/tex_000583.png",
+      "bytes": 101347,
+      "sha256": "7a39f7fbb4a474e1e03a17fff94a9e5e7964752cd0499f8d319f6cee0e7a0a2d"
+    },
+    {
+      "path": "textures/tex_000584.png",
+      "bytes": 166334,
+      "sha256": "8a56228db2272ec01d5ac2eb6e9f688f435dffb9b41910b5583a71f4080a692c"
+    },
+    {
+      "path": "textures/tex_000585.png",
+      "bytes": 35345,
+      "sha256": "c2a20755feb9c879b0dc57dc86e787bb75d1c650455ac70acb7789de4d413864"
+    },
+    {
+      "path": "textures/tex_000586.png",
+      "bytes": 72472,
+      "sha256": "f01fa0002e1394c6c0bb56d7b717a6e546d34612343405523131bbfaa32e3230"
+    },
+    {
+      "path": "textures/tex_000588.png",
+      "bytes": 17514,
+      "sha256": "c27615d4b1708dc5d4b951da0636fa3feb4c1be6530d2a405c6f6c79f64f576e"
+    },
+    {
+      "path": "textures/tex_000589.png",
+      "bytes": 38040,
+      "sha256": "d09bd225b1fd521bbfbe16b3e853b1efa194a9f08d050ea7be856a00c82c4376"
+    },
+    {
+      "path": "textures/tex_000590.png",
+      "bytes": 55564,
+      "sha256": "6cf0a3df7ff2cc6ad879f78e2e2beece58c8dd5eca71b220e9c8cc7dfd0c62a8"
+    },
+    {
+      "path": "textures/tex_000591.png",
+      "bytes": 16755,
+      "sha256": "6f0c06786eb4450072ff87e59ea51a701cbcb98ff19fadbf2491e7a059d017db"
+    },
+    {
+      "path": "textures/tex_000592.png",
+      "bytes": 37928,
+      "sha256": "efa8ad4fe982a821d0a70bbc245244f0a3c84abc7e6b235647f587776873b314"
+    },
+    {
+      "path": "textures/tex_000593.png",
+      "bytes": 55512,
+      "sha256": "405a35e35802f3f59756f46cffb6e0f8b67d1fc63b2550943e356899427fa9ea"
+    },
+    {
+      "path": "textures/tex_000594.png",
+      "bytes": 16609,
+      "sha256": "bc303e232b97b7b7dd9c1290ecfb0725383db41ec0a21d3a611693d68a7cf256"
+    },
+    {
+      "path": "textures/tex_000595.png",
+      "bytes": 37870,
+      "sha256": "d000680b3494d8ed44b45dc0063a0cef3df0ecfec430822fc13d2cf33d54d3bb"
+    },
+    {
+      "path": "textures/tex_000596.png",
+      "bytes": 55544,
+      "sha256": "fe171ee19d5cede3e9e223037028f49a435f961efeb9f5b8cfc3ae5d397cb214"
+    },
+    {
+      "path": "textures/tex_000597.png",
+      "bytes": 16639,
+      "sha256": "35466548a6ecd207837471097f4e6226491869f8b00491898b7b2423d1756708"
+    },
+    {
+      "path": "textures/tex_000598.png",
+      "bytes": 331737,
+      "sha256": "01dd76871860db87126af88b351e5fc5032dae1aa3d36d39d1c29bea8a1ea59b"
+    },
+    {
+      "path": "textures/tex_000599.png",
+      "bytes": 876739,
+      "sha256": "4a85ded09cbd2f9641f27b05aa24f999130ec689fcd7de885e4bbadd69f7454f"
+    },
+    {
+      "path": "textures/tex_000600.png",
+      "bytes": 236123,
+      "sha256": "6b9631dededf7b0f7b441c0bec5563c72b9caab60fb9d7ac6dd4dc96421dc1cb"
+    },
+    {
+      "path": "textures/tex_000601.png",
+      "bytes": 43988,
+      "sha256": "c695de0084f4d16b61ccaa1598abd815307791b3cc4b814fe110e48e966be304"
+    },
+    {
+      "path": "textures/tex_000602.png",
+      "bytes": 73966,
+      "sha256": "6c3d2a6ef5621f2eb1d695211c37447b75f88d55fa3e3ba32f888e3af3e5a236"
+    },
+    {
+      "path": "textures/tex_000603.png",
+      "bytes": 25796,
+      "sha256": "4464507f31691f94cf138c283e71a245d1993016de57e6dcbf1d75487dc0c8b5"
+    },
+    {
+      "path": "textures/tex_000604.png",
+      "bytes": 43782,
+      "sha256": "6421be5aed99af1178d05a66f9e79278c9ec0b9abbb8f7f5d3e3a89651c2f0ab"
+    },
+    {
+      "path": "textures/tex_000605.png",
+      "bytes": 73845,
+      "sha256": "616712a5d73381308c69f97f257e5e7999bdf72a859737356c19f76b6cbe3e41"
+    },
+    {
+      "path": "textures/tex_000606.png",
+      "bytes": 25777,
+      "sha256": "c7e29bffabde7d579dc2c94608b28ac8ffc2f13d7279a73a652c6fb6ab45012c"
+    },
+    {
+      "path": "textures/tex_000607.jpg",
+      "bytes": 221465,
+      "sha256": "74e92c1cb09a55b7adef73c620ae2f90154d24fdcfb24016b4e6b55afa6819cb"
+    },
+    {
+      "path": "textures/tex_000608.jpg",
+      "bytes": 126950,
+      "sha256": "6b3d15d1b4d3dbde9e6b6fab8ad0b067bae9ae7210590991d9922e4773e3d4c5"
+    },
+    {
+      "path": "textures/tex_000609.png",
+      "bytes": 40153,
+      "sha256": "8f1427edc10796d334acc1c35d842530d5f20d689154c1e68944a2640ba0d9af"
+    },
+    {
+      "path": "textures/tex_000610.png",
+      "bytes": 192040,
+      "sha256": "44c7ffadc295918f331f09cb616aef5ab163f420b519296b380d516d12afc660"
+    },
+    {
+      "path": "textures/tex_000611.png",
+      "bytes": 144454,
+      "sha256": "ebfd1a7c7cd2ecca45db0cedce1774cdd61685506c7217d6423cf46259ce41d1"
+    },
+    {
+      "path": "textures/tex_000612.png",
+      "bytes": 1466379,
+      "sha256": "ac62823368ee533e0144e6ac7953828fb8d342261886422297e8673f13e2fe2d"
+    },
+    {
+      "path": "textures/tex_000613.png",
+      "bytes": 1211179,
+      "sha256": "a1f9d7c252817548df1fa965b2f7677ec054cfbca8bec4ea428519688a8a20e4"
+    },
+    {
+      "path": "textures/tex_000614.png",
+      "bytes": 1187484,
+      "sha256": "2ec9b313cee7ac23e1a25f0b2f264f1e6a6c29a69c5758e7b3433c7caade1d6d"
+    },
+    {
+      "path": "textures/tex_000615.png",
+      "bytes": 214698,
+      "sha256": "28e9a6502f147cfb3a1108fa574c5c40a33854af3c324756d2d02bfa910108f2"
+    },
+    {
+      "path": "textures/tex_000616.png",
+      "bytes": 722312,
+      "sha256": "89acbc46173302f3b3c00680c71b93ab0b54940150f4b069acb99a5540438370"
+    },
+    {
+      "path": "textures/tex_000617.png",
+      "bytes": 695826,
+      "sha256": "df433dbe68b229bb5b0c2c386c54d7751aa6b2e9b6c71ccd921874cf6a4b4911"
+    },
+    {
+      "path": "textures/tex_000618.png",
+      "bytes": 177083,
+      "sha256": "44573d8700333322804b98a0da2cdf83b0947c35016fb58d35a449f441693dc3"
+    },
+    {
+      "path": "textures/tex_000619.png",
+      "bytes": 227772,
+      "sha256": "42904fe5310c156308c3527aa5f476e198f577d59c539bb035309551c71d8b30"
+    },
+    {
+      "path": "textures/tex_000620.png",
+      "bytes": 312710,
+      "sha256": "01dad7c5606fa6a292ed5824af32da82eadae3209ede484ccac81b38fb871817"
+    },
+    {
+      "path": "textures/tex_000621.png",
+      "bytes": 268942,
+      "sha256": "3eedb3d5aabfe42e156e80a5dceee6854e27b68ac2e902468e6104ae51cf19db"
+    },
+    {
+      "path": "textures/tex_000622.png",
+      "bytes": 301150,
+      "sha256": "e9eec7d8d96af2b8c8104b7cd0440f2fd557667525bd17a1817a2b4e685948e9"
+    },
+    {
+      "path": "textures/tex_000623.png",
+      "bytes": 145159,
+      "sha256": "e744bebbce54b6f27765cf570eda6a652051a819636c84d7cc2d7afdf06b4856"
+    },
+    {
+      "path": "textures/tex_000624.png",
+      "bytes": 136026,
+      "sha256": "70867421fd90876010c0ec629a354a886237af2d6ad786dfc81150315827b6a3"
+    },
+    {
+      "path": "textures/tex_000625.png",
+      "bytes": 458640,
+      "sha256": "6b937bb2d15ea512aa4aa1590e8e21f47199463b59d49884034b3d4c56284a15"
+    },
+    {
+      "path": "textures/tex_000626.png",
+      "bytes": 41762,
+      "sha256": "d58cf8e043c415aa508defdf4ba358f12f5f22288cb22fdc5937d3b5fda493b2"
+    },
+    {
+      "path": "textures/tex_000627.png",
+      "bytes": 84754,
+      "sha256": "bc768ddd6d83bd53dbd2176c04f5bbe7be80f5fda5e8b36d227261b163f90225"
+    },
+    {
+      "path": "textures/tex_000628.png",
+      "bytes": 417125,
+      "sha256": "14ae8b2dc1570bce8da152b88c7d9aefe607ee1ec9b659219d408648ee687895"
+    },
+    {
+      "path": "textures/tex_000629.png",
+      "bytes": 42867,
+      "sha256": "3bbed9cc84fb61a50ca474a19ae3c3f2078027d84e714f97754ec04b06294f07"
+    },
+    {
+      "path": "textures/tex_000630.png",
+      "bytes": 88903,
+      "sha256": "d9fbb5f159ec54dcb858c0267e6c94c687b5856c68a2fca0db28b08f4104fff5"
+    },
+    {
+      "path": "textures/tex_000631.png",
+      "bytes": 37902,
+      "sha256": "c281b120c17dd57620ad21bdacfd606af9d1ef7da90ddcedd0aeb4433df57f17"
+    },
+    {
+      "path": "textures/tex_000632.png",
+      "bytes": 117345,
+      "sha256": "49f5a4a785ee38abe41adf662b778081f601101169ea779130762eb6fe1392ea"
+    },
+    {
+      "path": "textures/tex_000633.png",
+      "bytes": 56584,
+      "sha256": "38c09572a2767811e7218514f555a59249f7cef859027572c7472ee3dc07298b"
+    },
+    {
+      "path": "textures/tex_000634.jpg",
+      "bytes": 351207,
+      "sha256": "62cad33bdcf83bf248cbfbcfd226b2e620fb3fd83eb3f426c79b7c46de9ca045"
+    }
+  ],
+  "source_archive": {
+    "path": "/home/hatch/workspace/goals/world-model-contribution/hidden_files/hifiscenes-first-look/scene_132.zip",
+    "bytes": 132880422,
+    "sha256": "91c7dddfb2e968bf383d80b86c38b468c56b4e9a4d263a0abc23523a6d060210"
+  }
+}

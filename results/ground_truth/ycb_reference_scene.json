@@ -1,0 +1,600 @@
+{
+  "scene_id": "ycb_reference_v1",
+  "source_system": "ground_truth_reference",
+  "system_version": "stage4-2026-12-22",
+  "input_hash": "ycb-ram2015-table1",
+  "output_hash": "f6c2d26e142d6f44534d1e81b4a2fd6352a972d57514255bad0c9ae0ffeb08a3",
+  "units": "m",
+  "gravity_m_s2": 9.81,
+  "floor_z_m": 0.0,
+  "objects": [
+    {
+      "object_id": "ycb_003_cracker_box",
+      "part_ids": [
+        "ycb_003_cracker_box_body"
+      ],
+      "shape": "box",
+      "dimensions_m": [
+        0.158,
+        0.06,
+        0.21
+      ],
+      "pose": {
+        "position_m": [
+          -0.45,
+          0.0,
+          0.105
+        ],
+        "quaternion_wxyz": [
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      "scale": {
+        "value": 1.0,
+        "provenance": "measured",
+        "uncertainty": null,
+        "source": "reference definition (metres)"
+      },
+      "mass_kg": {
+        "value": 0.411,
+        "provenance": "measured",
+        "uncertainty": 0.0005,
+        "source": "Calli et al. 2015, 'Benchmarking in Manipulation Research: Using the Yale-CMU-Berkeley Object and Model Set', IEEE RAM, Table 1. https://www.eng.yale.edu/grablab/pubs/Calli_RAM2015.pdf Rounding-only uncertainty; instance spread and instrument not stated."
+      },
+      "center_of_mass_m": {
+        "value": null,
+        "provenance": "unknown",
+        "uncertainty": null,
+        "source": "not published in source table"
+      },
+      "inertia_kg_m2": {
+        "value": null,
+        "provenance": "unknown",
+        "uncertainty": null,
+        "source": "not published in source table"
+      },
+      "friction_static": {
+        "value": null,
+        "provenance": "unknown",
+        "uncertainty": null,
+        "source": "YCB publishes no friction; not inferred"
+      },
+      "friction_dynamic": {
+        "value": null,
+        "provenance": "unknown",
+        "uncertainty": null,
+        "source": "YCB publishes no friction; not inferred"
+      },
+      "restitution": {
+        "value": null,
+        "provenance": "unknown",
+        "uncertainty": null,
+        "source": "not published"
+      },
+      "material": {
+        "value": null,
+        "provenance": "unknown",
+        "uncertainty": null,
+        "source": "not in source table"
+      },
+      "collision": {
+        "type": "box",
+        "dimensions_m": [
+          0.158,
+          0.06,
+          0.21
+        ]
+      },
+      "articulation": {
+        "type": "rigid"
+      },
+      "support_id": null,
+      "reference": {
+        "name": "Cracker box",
+        "ycb_id_ram2015": 3,
+        "published_dims_mm_as_printed": [
+          60,
+          158,
+          210
+        ],
+        "axis_convention": "x=width,y=depth,z=height (authored mapping; published order preserved above)",
+        "dims_uncertainty_m": 0.0005,
+        "pose_provenance": "authored layout, not measured"
+      }
+    },
+    {
+      "object_id": "ycb_004_sugar_box",
+      "part_ids": [
+        "ycb_004_sugar_box_body"
+      ],
+      "shape": "box",
+      "dimensions_m": [
+        0.089,
+        0.038,
+        0.175
+      ],
+      "pose": {
+        "position_m": [
+          -0.22,
+          0.0,
+          0.0875
+        ],
+        "quaternion_wxyz": [
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      "scale": {
+        "value": 1.0,
+        "provenance": "measured",
+        "uncertainty": null,
+        "source": "reference definition (metres)"
+      },
+      "mass_kg": {
+        "value": 0.514,
+        "provenance": "measured",
+        "uncertainty": 0.0005,
+        "source": "Calli et al. 2015, 'Benchmarking in Manipulation Research: Using the Yale-CMU-Berkeley Object and Model Set', IEEE RAM, Table 1. https://www.eng.yale.edu/grablab/pubs/Calli_RAM2015.pdf Rounding-only uncertainty; instance spread and instrument not stated."
+      },
+      "center_of_mass_m": {
+        "value": null,
+        "provenance": "unknown",
+        "uncertainty": null,
+        "source": "not published in source table"
+      },
+      "inertia_kg_m2": {
+        "value": null,
+        "provenance": "unknown",
+        "uncertainty": null,
+        "source": "not published in source table"
+      },
+      "friction_static": {
+        "value": null,
+        "provenance": "unknown",
+        "uncertainty": null,
+        "source": "YCB publishes no friction; not inferred"
+      },
+      "friction_dynamic": {
+        "value": null,
+        "provenance": "unknown",
+        "uncertainty": null,
+        "source": "YCB publishes no friction; not inferred"
+      },
+      "restitution": {
+        "value": null,
+        "provenance": "unknown",
+        "uncertainty": null,
+        "source": "not published"
+      },
+      "material": {
+        "value": null,
+        "provenance": "unknown",
+        "uncertainty": null,
+        "source": "not in source table"
+      },
+      "collision": {
+        "type": "box",
+        "dimensions_m": [
+          0.089,
+          0.038,
+          0.175
+        ]
+      },
+      "articulation": {
+        "type": "rigid"
+      },
+      "support_id": null,
+      "reference": {
+        "name": "Sugar box",
+        "ycb_id_ram2015": 4,
+        "published_dims_mm_as_printed": [
+          38,
+          89,
+          175
+        ],
+        "axis_convention": "x=width,y=depth,z=height (authored mapping; published order preserved above)",
+        "dims_uncertainty_m": 0.0005,
+        "pose_provenance": "authored layout, not measured"
+      }
+    },
+    {
+      "object_id": "ycb_005_tomato_soup_can",
+      "part_ids": [
+        "ycb_005_tomato_soup_can_body"
+      ],
+      "shape": "cylinder",
+      "dimensions_m": [
+        0.066,
+        0.066,
+        0.101
+      ],
+      "pose": {
+        "position_m": [
+          0.0,
+          0.0,
+          0.0505
+        ],
+        "quaternion_wxyz": [
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      "scale": {
+        "value": 1.0,
+        "provenance": "measured",
+        "uncertainty": null,
+        "source": "reference definition (metres)"
+      },
+      "mass_kg": {
+        "value": 0.349,
+        "provenance": "measured",
+        "uncertainty": 0.0005,
+        "source": "Calli et al. 2015, 'Benchmarking in Manipulation Research: Using the Yale-CMU-Berkeley Object and Model Set', IEEE RAM, Table 1. https://www.eng.yale.edu/grablab/pubs/Calli_RAM2015.pdf Rounding-only uncertainty; instance spread and instrument not stated."
+      },
+      "center_of_mass_m": {
+        "value": null,
+        "provenance": "unknown",
+        "uncertainty": null,
+        "source": "not published in source table"
+      },
+      "inertia_kg_m2": {
+        "value": null,
+        "provenance": "unknown",
+        "uncertainty": null,
+        "source": "not published in source table"
+      },
+      "friction_static": {
+        "value": null,
+        "provenance": "unknown",
+        "uncertainty": null,
+        "source": "YCB publishes no friction; not inferred"
+      },
+      "friction_dynamic": {
+        "value": null,
+        "provenance": "unknown",
+        "uncertainty": null,
+        "source": "YCB publishes no friction; not inferred"
+      },
+      "restitution": {
+        "value": null,
+        "provenance": "unknown",
+        "uncertainty": null,
+        "source": "not published"
+      },
+      "material": {
+        "value": null,
+        "provenance": "unknown",
+        "uncertainty": null,
+        "source": "not in source table"
+      },
+      "collision": {
+        "type": "cylinder",
+        "dimensions_m": [
+          0.066,
+          0.066,
+          0.101
+        ]
+      },
+      "articulation": {
+        "type": "rigid"
+      },
+      "support_id": null,
+      "reference": {
+        "name": "Tomato soup can",
+        "ycb_id_ram2015": 5,
+        "published_dims_mm_as_printed": [
+          66,
+          101
+        ],
+        "axis_convention": "x=width,y=depth,z=height (authored mapping; published order preserved above)",
+        "dims_uncertainty_m": 0.0005,
+        "pose_provenance": "authored layout, not measured"
+      }
+    },
+    {
+      "object_id": "ycb_006_mustard_bottle",
+      "part_ids": [
+        "ycb_006_mustard_bottle_body"
+      ],
+      "shape": "box",
+      "dimensions_m": [
+        0.095,
+        0.058,
+        0.19
+      ],
+      "pose": {
+        "position_m": [
+          0.22,
+          0.0,
+          0.095
+        ],
+        "quaternion_wxyz": [
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      "scale": {
+        "value": 1.0,
+        "provenance": "measured",
+        "uncertainty": null,
+        "source": "reference definition (metres)"
+      },
+      "mass_kg": {
+        "value": 0.603,
+        "provenance": "measured",
+        "uncertainty": 0.0005,
+        "source": "Calli et al. 2015, 'Benchmarking in Manipulation Research: Using the Yale-CMU-Berkeley Object and Model Set', IEEE RAM, Table 1. https://www.eng.yale.edu/grablab/pubs/Calli_RAM2015.pdf Rounding-only uncertainty; instance spread and instrument not stated."
+      },
+      "center_of_mass_m": {
+        "value": null,
+        "provenance": "unknown",
+        "uncertainty": null,
+        "source": "not published in source table"
+      },
+      "inertia_kg_m2": {
+        "value": null,
+        "provenance": "unknown",
+        "uncertainty": null,
+        "source": "not published in source table"
+      },
+      "friction_static": {
+        "value": null,
+        "provenance": "unknown",
+        "uncertainty": null,
+        "source": "YCB publishes no friction; not inferred"
+      },
+      "friction_dynamic": {
+        "value": null,
+        "provenance": "unknown",
+        "uncertainty": null,
+        "source": "YCB publishes no friction; not inferred"
+      },
+      "restitution": {
+        "value": null,
+        "provenance": "unknown",
+        "uncertainty": null,
+        "source": "not published"
+      },
+      "material": {
+        "value": null,
+        "provenance": "unknown",
+        "uncertainty": null,
+        "source": "not in source table"
+      },
+      "collision": {
+        "type": "box",
+        "dimensions_m": [
+          0.095,
+          0.058,
+          0.19
+        ]
+      },
+      "articulation": {
+        "type": "rigid"
+      },
+      "support_id": null,
+      "reference": {
+        "name": "Mustard bottle",
+        "ycb_id_ram2015": 6,
+        "published_dims_mm_as_printed": [
+          58,
+          95,
+          190
+        ],
+        "axis_convention": "x=width,y=depth,z=height (authored mapping; published order preserved above)",
+        "dims_uncertainty_m": 0.0005,
+        "pose_provenance": "authored layout, not measured"
+      }
+    },
+    {
+      "object_id": "ycb_008_pudding_box",
+      "part_ids": [
+        "ycb_008_pudding_box_body"
+      ],
+      "shape": "box",
+      "dimensions_m": [
+        0.11,
+        0.035,
+        0.089
+      ],
+      "pose": {
+        "position_m": [
+          0.45,
+          0.0,
+          0.0445
+        ],
+        "quaternion_wxyz": [
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      "scale": {
+        "value": 1.0,
+        "provenance": "measured",
+        "uncertainty": null,
+        "source": "reference definition (metres)"
+      },
+      "mass_kg": {
+        "value": 0.187,
+        "provenance": "measured",
+        "uncertainty": 0.0005,
+        "source": "Calli et al. 2015, 'Benchmarking in Manipulation Research: Using the Yale-CMU-Berkeley Object and Model Set', IEEE RAM, Table 1. https://www.eng.yale.edu/grablab/pubs/Calli_RAM2015.pdf Rounding-only uncertainty; instance spread and instrument not stated."
+      },
+      "center_of_mass_m": {
+        "value": null,
+        "provenance": "unknown",
+        "uncertainty": null,
+        "source": "not published in source table"
+      },
+      "inertia_kg_m2": {
+        "value": null,
+        "provenance": "unknown",
+        "uncertainty": null,
+        "source": "not published in source table"
+      },
+      "friction_static": {
+        "value": null,
+        "provenance": "unknown",
+        "uncertainty": null,
+        "source": "YCB publishes no friction; not inferred"
+      },
+      "friction_dynamic": {
+        "value": null,
+        "provenance": "unknown",
+        "uncertainty": null,
+        "source": "YCB publishes no friction; not inferred"
+      },
+      "restitution": {
+        "value": null,
+        "provenance": "unknown",
+        "uncertainty": null,
+        "source": "not published"
+      },
+      "material": {
+        "value": null,
+        "provenance": "unknown",
+        "uncertainty": null,
+        "source": "not in source table"
+      },
+      "collision": {
+        "type": "box",
+        "dimensions_m": [
+          0.11,
+          0.035,
+          0.089
+        ]
+      },
+      "articulation": {
+        "type": "rigid"
+      },
+      "support_id": null,
+      "reference": {
+        "name": "Pudding box",
+        "ycb_id_ram2015": 8,
+        "published_dims_mm_as_printed": [
+          35,
+          110,
+          89
+        ],
+        "axis_convention": "x=width,y=depth,z=height (authored mapping; published order preserved above)",
+        "dims_uncertainty_m": 0.0005,
+        "pose_provenance": "authored layout, not measured"
+      }
+    }
+  ],
+  "expected_object_ids": [
+    "ycb_003_cracker_box",
+    "ycb_004_sugar_box",
+    "ycb_005_tomato_soup_can",
+    "ycb_006_mustard_bottle",
+    "ycb_008_pudding_box"
+  ],
+  "ground_truth": {
+    "ycb_003_cracker_box": {
+      "dimensions_m": [
+        0.158,
+        0.06,
+        0.21
+      ],
+      "position_m": [
+        -0.45,
+        0.0,
+        0.105
+      ],
+      "target_position_m": [
+        -0.45,
+        0.0,
+        0.105
+      ],
+      "scale": 1.0,
+      "mass_kg": 0.411
+    },
+    "ycb_004_sugar_box": {
+      "dimensions_m": [
+        0.089,
+        0.038,
+        0.175
+      ],
+      "position_m": [
+        -0.22,
+        0.0,
+        0.0875
+      ],
+      "target_position_m": [
+        -0.22,
+        0.0,
+        0.0875
+      ],
+      "scale": 1.0,
+      "mass_kg": 0.514
+    },
+    "ycb_005_tomato_soup_can": {
+      "dimensions_m": [
+        0.066,
+        0.066,
+        0.101
+      ],
+      "position_m": [
+        0.0,
+        0.0,
+        0.0505
+      ],
+      "target_position_m": [
+        0.0,
+        0.0,
+        0.0505
+      ],
+      "scale": 1.0,
+      "mass_kg": 0.349
+    },
+    "ycb_006_mustard_bottle": {
+      "dimensions_m": [
+        0.095,
+        0.058,
+        0.19
+      ],
+      "position_m": [
+        0.22,
+        0.0,
+        0.095
+      ],
+      "target_position_m": [
+        0.22,
+        0.0,
+        0.095
+      ],
+      "scale": 1.0,
+      "mass_kg": 0.603
+    },
+    "ycb_008_pudding_box": {
+      "dimensions_m": [
+        0.11,
+        0.035,
+        0.089
+      ],
+      "position_m": [
+        0.45,
+        0.0,
+        0.0445
+      ],
+      "target_position_m": [
+        0.45,
+        0.0,
+        0.0445
+      ],
+      "scale": 1.0,
+      "mass_kg": 0.187
+    }
+  }
+}

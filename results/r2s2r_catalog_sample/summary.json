@@ -1,0 +1,272 @@
+{
+  "catalog_rows": 1218,
+  "release": "2026.12.14.1-rc5",
+  "license": "CC-BY-4.0",
+  "sample_n": 50,
+  "sample_seed": 20261222,
+  "sample_forced": [
+    "obj_000010",
+    "obj_000022"
+  ],
+  "catalog_sha256": "a6886c521593644aa923366845a4ca507232038026c9a996bf3809b2a6bfe5d6",
+  "paper_role_counts": {
+    "train_id": 22,
+    "simulation_ood": 10,
+    "(none)": 1186
+  },
+  "contact_source_counts": {
+    "asset": 945,
+    "estimated": 272,
+    "binding_repaired": 1
+  },
+  "mass_source_counts": {
+    "documented_measured_paper_train_id": 22,
+    "unknown_unstated": 1196
+  },
+  "static_friction_catalog": {
+    "unique": 24,
+    "top": [
+      {
+        "value": 0.4,
+        "count": 456,
+        "share": 0.3744
+      },
+      {
+        "value": 0.46,
+        "count": 325,
+        "share": 0.2668
+      },
+      {
+        "value": 0.48,
+        "count": 143,
+        "share": 0.1174
+      },
+      {
+        "value": 0.5,
+        "count": 129,
+        "share": 0.1059
+      },
+      {
+        "value": 0.45,
+        "count": 67,
+        "share": 0.055
+      },
+      {
+        "value": 0.43,
+        "count": 20,
+        "share": 0.0164
+      },
+      {
+        "value": 0.55,
+        "count": 17,
+        "share": 0.014
+      },
+      {
+        "value": 0.52,
+        "count": 16,
+        "share": 0.0131
+      }
+    ]
+  },
+  "dynamic_friction_catalog": {
+    "unique": 25,
+    "top": [
+      {
+        "value": 0.34,
+        "count": 547,
+        "share": 0.4491
+      },
+      {
+        "value": 0.33,
+        "count": 331,
+        "share": 0.2718
+      },
+      {
+        "value": 0.36,
+        "count": 118,
+        "share": 0.0969
+      },
+      {
+        "value": 0.37,
+        "count": 111,
+        "share": 0.0911
+      },
+      {
+        "value": 0.35,
+        "count": 19,
+        "share": 0.0156
+      },
+      {
+        "value": 0.4,
+        "count": 18,
+        "share": 0.0148
+      },
+      {
+        "value": 0.32,
+        "count": 12,
+        "share": 0.0099
+      },
+      {
+        "value": 0.38,
+        "count": 9,
+        "share": 0.0074
+      }
+    ]
+  },
+  "restitution_catalog": {
+    "unique": 12,
+    "top": [
+      {
+        "value": 0.04,
+        "count": 687,
+        "share": 0.564
+      },
+      {
+        "value": 0.035,
+        "count": 404,
+        "share": 0.3317
+      },
+      {
+        "value": 0.05,
+        "count": 63,
+        "share": 0.0517
+      },
+      {
+        "value": 0.0,
+        "count": 20,
+        "share": 0.0164
+      },
+      {
+        "value": 0.03,
+        "count": 10,
+        "share": 0.0082
+      },
+      {
+        "value": 0.025,
+        "count": 9,
+        "share": 0.0074
+      },
+      {
+        "value": 0.045,
+        "count": 8,
+        "share": 0.0066
+      },
+      {
+        "value": 0.055,
+        "count": 6,
+        "share": 0.0049
+      }
+    ]
+  },
+  "contact_triple_unique": 87,
+  "contact_triple_top": [
+    {
+      "triple": [
+        0.4,
+        0.34,
+        0.04
+      ],
+      "count": 442
+    },
+    {
+      "triple": [
+        0.46,
+        0.33,
+        0.035
+      ],
+      "count": 319
+    },
+    {
+      "triple": [
+        0.5,
+        0.37,
+        0.04
+      ],
+      "count": 102
+    },
+    {
+      "triple": [
+        0.48,
+        0.36,
+        0.04
+      ],
+      "count": 96
+    },
+    {
+      "triple": [
+        0.45,
+        0.34,
+        0.035
+      ],
+      "count": 54
+    }
+  ],
+  "sample_contact_source": {
+    "asset": 37,
+    "estimated": 13
+  },
+  "sample_mass_source": {
+    "documented_measured": 3,
+    "unknown_unstated": 47
+  },
+  "catalog_flag_counts": {
+    "suspect_bbox_density": 12,
+    "colliders": 8,
+    "friction_at": 8
+  },
+  "sample_flagged_objects": [
+    "obj_000167"
+  ],
+  "mass_kg_range": [
+    0.0018040606519207358,
+    20.67981719970703
+  ],
+  "colliders_range": [
+    1,
+    3737
+  ],
+  "null_fields_catalog": {
+    "object_id": 0,
+    "family_id": 0,
+    "paper_role": 0,
+    "paper_train_6": 0,
+    "mass_kg": 0,
+    "size_x_mm": 0,
+    "size_y_mm": 0,
+    "size_z_mm": 0,
+    "colliders": 0,
+    "texture_count": 0,
+    "engine_modules": 0,
+    "uses_omniglass": 0,
+    "optical_review_required": 0,
+    "needs_contact_priors": 0,
+    "contact_binding_conflict": 0,
+    "asset_path": 0,
+    "entry": 0,
+    "preview_path": 0,
+    "package_bytes": 0,
+    "package_sha256": 0,
+    "entry_sha256": 0,
+    "preview_sha256": 0,
+    "release": 0,
+    "license": 0,
+    "static_friction": 0,
+    "dynamic_friction": 0,
+    "restitution": 0,
+    "contact_source": 0
+  },
+  "mjcf_field_survival": {
+    "dimensions": "yes_mesh_bounds_only (no explicit dims in MJCF)",
+    "mass_kg": "yes (inertial mass, from USD MassAPI, checked vs catalog)",
+    "center_of_mass": "yes (inertial pos, from USD; not in catalog)",
+    "inertia": "yes (diaginertia+quat, from USD; not in catalog)",
+    "dynamic_friction": "yes_as_sliding (geom friction[0])",
+    "static_friction": "NO_lost_in_export",
+    "restitution": "NO_lost_in_export (fixed solref=.0045 1 instead)",
+    "contact_source": "NO_not_in_package",
+    "mass_source": "NO_not_in_package",
+    "torsional_rolling_friction": "defaulted_fixed (.00010/.00025, all objects)",
+    "floor_gravity_timestep": "NO_absent (floorless, no <option>)"
+  },
+  "com_inertia_in_catalog": false
+}

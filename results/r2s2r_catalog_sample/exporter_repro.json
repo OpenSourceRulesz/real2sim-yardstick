@@ -1,0 +1,93 @@
+{
+  "before_source": {
+    "obj_000010": {
+      "catalog": {
+        "static_friction": 0.5,
+        "dynamic_friction": 0.42,
+        "restitution": 0.035,
+        "contact_source": "asset"
+      },
+      "usd_material_api": {
+        "prim": "/Product/Materials/Contact",
+        "static_friction": 0.5,
+        "dynamic_friction": 0.41999998688697815,
+        "restitution": 0.03500000014901161
+      }
+    },
+    "obj_000022": {
+      "catalog": {
+        "static_friction": 0.46,
+        "dynamic_friction": 0.33,
+        "restitution": 0.035,
+        "contact_source": "asset"
+      },
+      "usd_material_api": {
+        "prim": "/Product/Materials/Contact",
+        "static_friction": 0.46000000834465027,
+        "dynamic_friction": 0.33000001311302185,
+        "restitution": 0.03500000014901161
+      }
+    }
+  },
+  "after_mjcf": {
+    "obj_000010": {
+      "mjcf_mass_kg": 0.0681999996304512,
+      "mjcf_com_m": [
+        -1.44251222078e-09,
+        8.77681031852e-06,
+        0.0413789376616
+      ],
+      "mjcf_diaginertia_kg_m2": [
+        2.32820548263e-05,
+        4.88714649691e-05,
+        4.88794757985e-05
+      ],
+      "mjcf_geom_friction_attrs": [
+        "0.42 .00010 .00025"
+      ],
+      "mjcf_mentions_restitution": false,
+      "mjcf_has_floor_or_option": false,
+      "model_xml_sha256": "d3da858e623c4ae50698fdcd00fff330e4c2d062c4e7f6aef23778ee55e4f940"
+    },
+    "obj_000022": {
+      "mjcf_mass_kg": 0.3684999942779541,
+      "mjcf_com_m": [
+        -6.24123203206e-13,
+        -4.76586272669e-08,
+        0.0544155538082
+      ],
+      "mjcf_diaginertia_kg_m2": [
+        0.000194167907466,
+        0.000429900072049,
+        0.000429900421295
+      ],
+      "mjcf_geom_friction_attrs": [
+        "0.33 .00010 .00025"
+      ],
+      "mjcf_mentions_restitution": false,
+      "mjcf_has_floor_or_option": false,
+      "model_xml_sha256": "da86a2e075caa86f7e248816ece0aac1e9f8eaf5eaebe1074f5f75d7cab12a50"
+    }
+  },
+  "exporter": {
+    "file": "src/r2s2r/real2sim/assembly/mujoco_object.py",
+    "function": "export_object (and _collision for geom attrs)",
+    "repo_head": "4a076bbc238db27791240d719d78ae33aec5048a",
+    "grep_hits": {
+      "friction = row\\[\"dynamic_friction\"\\]": [
+        "300: friction = row[\"dynamic_friction\"]"
+      ],
+      "friction=f\"\\{friction": [
+        "234: friction=f\"{friction:.9g} .00010 .00025\","
+      ],
+      "solref=": [
+        "235: solref=\".0045 1\","
+      ],
+      "\"dynamic_friction\": friction": [
+        "385: \"dynamic_friction\": friction,"
+      ],
+      "static_friction": [],
+      "restitution": []
+    }
+  }
+}

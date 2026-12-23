@@ -1,0 +1,311 @@
+{
+  "stage": 7,
+  "seed": 20261222,
+  "analytic_tasks": {
+    "drop": {
+      "exact_e0.40": {
+        "n": 240,
+        "success_rate": 0.9916666666666667,
+        "success_wilson95": [
+          0.9701302617499985,
+          0.9977117167335978
+        ],
+        "error_mean": 2.5340534285646297
+      },
+      "low_e0.30": {
+        "n": 240,
+        "success_rate": 0.10416666666666667,
+        "success_wilson95": [
+          0.07155701243833508,
+          0.1492481743757188
+        ],
+        "error_mean": 23.220717713477736
+      },
+      "high_e0.50": {
+        "n": 240,
+        "success_rate": 0.4791666666666667,
+        "success_wilson95": [
+          0.41679120416871573,
+          0.5421985425057083
+        ],
+        "error_mean": 10.634312875510467
+      }
+    },
+    "push": {
+      "exact_mu0.50": {
+        "n": 240,
+        "success_rate": 0.7666666666666667,
+        "success_wilson95": [
+          0.709212921257692,
+          0.8157183213096825
+        ],
+        "error_mean": 16.674479034341452
+      },
+      "low_mu0.35": {
+        "n": 240,
+        "success_rate": 0.0,
+        "success_wilson95": [
+          0.0,
+          0.015753920186173317
+        ],
+        "error_mean": 99.14593632119573
+      },
+      "high_mu0.65": {
+        "n": 240,
+        "success_rate": 0.0,
+        "success_wilson95": [
+          0.0,
+          0.015753920186173317
+        ],
+        "error_mean": 102.00878781913478
+      }
+    },
+    "stack": {
+      "exact_com": {
+        "n": 240,
+        "success_rate": 0.8791666666666667,
+        "success_wilson95": [
+          0.831850088640375,
+          0.9145365218851103
+        ],
+        "error_mean": 16.036253032897758
+      },
+      "zero_com_assumed": {
+        "n": 240,
+        "success_rate": 0.2625,
+        "success_wilson95": [
+          0.2108894131076144,
+          0.3215936989808181
+        ],
+        "error_mean": 33.7193396090404
+      },
+      "double_com_assumed": {
+        "n": 240,
+        "success_rate": 0.20416666666666666,
+        "success_wilson95": [
+          0.15801913993565442,
+          0.2596352628411648
+        ],
+        "error_mean": 34.77642364278918
+      }
+    },
+    "articulated": {
+      "exact_limit100": {
+        "n": 240,
+        "success_rate": 0.7166666666666667,
+        "success_wilson95": [
+          0.6565914079576403,
+          0.7699152266283513
+        ],
+        "error_mean": 6.439081369028824
+      },
+      "under_limit80": {
+        "n": 240,
+        "success_rate": 0.5083333333333333,
+        "success_wilson95": [
+          0.4454533195269706,
+          0.5709507818032598
+        ],
+        "error_mean": 14.746093773044652
+      },
+      "over_limit130": {
+        "n": 240,
+        "success_rate": 0.6833333333333333,
+        "success_wilson95": [
+          0.6219873085499087,
+          0.7389029207151611
+        ],
+        "error_mean": 6.439081369028824
+      }
+    },
+    "place": {
+      "assume_rigid_in_rigid": {
+        "n": 240,
+        "success_rate": 1.0,
+        "success_wilson95": [
+          0.9842460798138267,
+          1.0
+        ],
+        "error_mean": 3.839228777956071
+      },
+      "assume_rigid_in_hybrid_E5e3": {
+        "n": 240,
+        "success_rate": 0.19166666666666668,
+        "success_wilson95": [
+          0.14688181972432202,
+          0.24616643105715158
+        ],
+        "error_mean": 12.814252033949028
+      },
+      "assume_rigid_in_hybrid_E5e4": {
+        "n": 240,
+        "success_rate": 1.0,
+        "success_wilson95": [
+          0.9842460798138267,
+          1.0
+        ],
+        "error_mean": 3.8329969316302313
+      },
+      "assume_rigid_in_hybrid_E5e5": {
+        "n": 240,
+        "success_rate": 1.0,
+        "success_wilson95": [
+          0.9842460798138267,
+          1.0
+        ],
+        "error_mean": 3.8918018676303996
+      },
+      "assume_hybrid_E5e3_in_rigid": {
+        "n": 240,
+        "success_rate": 0.12916666666666668,
+        "success_wilson95": [
+          0.0925096583611208,
+          0.17750783244362445
+        ],
+        "error_mean": 13.423039629688708
+      },
+      "assume_hybrid_E5e3_in_hybrid_E5e3": {
+        "n": 240,
+        "success_rate": 1.0,
+        "success_wilson95": [
+          0.9842460798138267,
+          1.0
+        ],
+        "error_mean": 3.839228777956071
+      },
+      "assume_hybrid_E5e3_in_hybrid_E5e4": {
+        "n": 240,
+        "success_rate": 0.1625,
+        "success_wilson95": [
+          0.12120922325202671,
+          0.2144246728736403
+        ],
+        "error_mean": 13.052605296096091
+      },
+      "assume_hybrid_E5e3_in_hybrid_E5e5": {
+        "n": 240,
+        "success_rate": 0.1,
+        "success_wilson95": [
+          0.06812353018679404,
+          0.14447960596214462
+        ],
+        "error_mean": 13.839139904751983
+      },
+      "assume_hybrid_E5e4_in_rigid": {
+        "n": 240,
+        "success_rate": 1.0,
+        "success_wilson95": [
+          0.9842460798138267,
+          1.0
+        ],
+        "error_mean": 3.8838286265590045
+      },
+      "assume_hybrid_E5e4_in_hybrid_E5e3": {
+        "n": 240,
+        "success_rate": 0.25,
+        "success_wilson95": [
+          0.19944653880763613,
+          0.30843042128545056
+        ],
+        "error_mean": 12.44025858687851
+      },
+      "assume_hybrid_E5e4_in_hybrid_E5e4": {
+        "n": 240,
+        "success_rate": 1.0,
+        "success_wilson95": [
+          0.9842460798138267,
+          1.0
+        ],
+        "error_mean": 3.839228777956071
+      },
+      "assume_hybrid_E5e4_in_hybrid_E5e5": {
+        "n": 240,
+        "success_rate": 1.0,
+        "success_wilson95": [
+          0.9842460798138267,
+          1.0
+        ],
+        "error_mean": 3.960646522227034
+      },
+      "assume_hybrid_E5e5_in_rigid": {
+        "n": 240,
+        "success_rate": 1.0,
+        "success_wilson95": [
+          0.9842460798138267,
+          1.0
+        ],
+        "error_mean": 3.825261914067854
+      },
+      "assume_hybrid_E5e5_in_hybrid_E5e3": {
+        "n": 240,
+        "success_rate": 0.1375,
+        "success_wilson95": [
+          0.09961114396103835,
+          0.18681044817393735
+        ],
+        "error_mean": 13.226925574812471
+      },
+      "assume_hybrid_E5e5_in_hybrid_E5e4": {
+        "n": 240,
+        "success_rate": 1.0,
+        "success_wilson95": [
+          0.9842460798138267,
+          1.0
+        ],
+        "error_mean": 3.845338206104507
+      },
+      "assume_hybrid_E5e5_in_hybrid_E5e5": {
+        "n": 240,
+        "success_rate": 1.0,
+        "success_wilson95": [
+          0.9842460798138267,
+          1.0
+        ],
+        "error_mean": 3.839228777956071
+      }
+    }
+  },
+  "policy_objectives_heldout_both": {
+    "mean": {
+      "theta_mean": [
+        1.0002148218663565,
+        -0.314506796824901,
+        -0.2201933724038002
+      ],
+      "xy_success_rate": 0.46145833333333336,
+      "xy_mean_mm": 11.33210879300297,
+      "worst_world_xy_mean_mm": 17.83935343487446
+    },
+    "worst_case": {
+      "theta_mean": [
+        0.999700993573621,
+        1.1743991752776786,
+        5.580415817642332
+      ],
+      "xy_success_rate": 0.6197916666666666,
+      "xy_mean_mm": 9.891473086790658,
+      "worst_world_xy_mean_mm": 12.454108978970531
+    },
+    "cvar80": {
+      "theta_mean": [
+        1.0000688915152187,
+        1.04128526916173,
+        5.622297012102001
+      ],
+      "xy_success_rate": 0.61875,
+      "xy_mean_mm": 9.901220090838832,
+      "worst_world_xy_mean_mm": 12.457330350109046
+    },
+    "gate": {
+      "theta_mean": [
+        1.0008613713432206,
+        0.33112404874243917,
+        2.3625980647590175
+      ],
+      "xy_success_rate": 0.5864583333333333,
+      "xy_mean_mm": 10.406517999384317,
+      "worst_world_xy_mean_mm": 15.382661043675956
+    }
+  },
+  "label": "small CEM release controller on a measured-drift surrogate; not RL/VLA/sim2real and not an engine rerun"
+}

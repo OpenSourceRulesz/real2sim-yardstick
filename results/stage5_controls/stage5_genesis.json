@@ -1,0 +1,20 @@
+{
+  "cell": "genesis_rigid_original",
+  "engine": "Genesis 1.5.0",
+  "collider": "convex hull (convexify+decimate)",
+  "n_actors": 1,
+  "mass_kg": 36.90861129760742,
+  "genesis_rho1000_mass_kg": 320.5660095214844,
+  "undeformed_height_m": 0.7526119947433472,
+  "initial_aabb_height_m": 0.7722994983196259,
+  "final_height_m": 0.7722941637039185,
+  "settle_height_change_mm": -0.005334615707397461,
+  "z_error_mm": 9.524941444396973,
+  "final_min_y_mm": -0.37670135498046875,
+  "xy_drift_mm": 0.007219093100937735,
+  "final_v_mm_s": 0.001703962218016386,
+  "tip_angle_deg": 0.0,
+  "last1s_height_std_mm": 4.535004381542734e-05,
+  "finite": true,
+  "wall_s": 0.9637579917907715
+}

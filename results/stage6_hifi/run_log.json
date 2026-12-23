@@ -1,0 +1,26 @@
+{
+  "command": "python3 scripts/run_stage6_hifi.py",
+  "raw_dir": "/home/hatch/workspace/goals/world-model-contribution/hidden_files/hifiscenes-first-look/scene_132",
+  "runtime_s": 3.872,
+  "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+  "platform": "Linux-7.0.0-58-generic-x86_64-with-glibc2.39",
+  "usd_status": "parsed",
+  "rigid_group_scene_skipped": null,
+  "status_counts": {
+    "objects": {
+      "pass": 437,
+      "unknown": 2693,
+      "fail": 2006,
+      "warn": 1314,
+      "not_applicable": 1338
+    },
+    "rigid_groups": {
+      "pass": 7,
+      "unknown": 99,
+      "fail": 92,
+      "warn": 73,
+      "not_applicable": 57
+    }
+  },
+  "note": "released-asset evaluation only; no converter was run, no ground truth exists for this borrowed room, no combined score"
+}

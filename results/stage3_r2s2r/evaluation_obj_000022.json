@@ -1,0 +1,225 @@
+{
+  "scene_id": "mjcf:obj_000022",
+  "source_system": "InSpatio-R2S2R (MuJoCo object package)",
+  "status_counts": {
+    "pass": 6,
+    "unknown": 9,
+    "warn": 1,
+    "not_applicable": 3
+  },
+  "results": [
+    {
+      "check": "01_schema",
+      "object_id": null,
+      "status": "pass",
+      "measured": "valid",
+      "expected": null,
+      "tolerance": null,
+      "cause": "none",
+      "detail": ""
+    },
+    {
+      "check": "02_metric_scale",
+      "object_id": "obj_000022",
+      "status": "unknown",
+      "measured": 1.0,
+      "expected": null,
+      "tolerance": null,
+      "cause": "missing_data",
+      "detail": "no ground-truth scale"
+    },
+    {
+      "check": "03_separation",
+      "object_id": null,
+      "status": "pass",
+      "measured": {
+        "missing": [],
+        "extra": []
+      },
+      "expected": [
+        "obj_000022"
+      ],
+      "tolerance": null,
+      "cause": "none",
+      "detail": "missing=merged/undetected, extra=split/spurious"
+    },
+    {
+      "check": "04_dimensions_pose",
+      "object_id": "obj_000022",
+      "status": "unknown",
+      "measured": [
+        0.0655234977602,
+        0.0655234977602,
+        0.120999999344
+      ],
+      "expected": null,
+      "tolerance": null,
+      "cause": "missing_data",
+      "detail": ""
+    },
+    {
+      "check": "05_initial_penetration",
+      "object_id": "obj_000022",
+      "status": "pass",
+      "measured": -0.001,
+      "expected": "<=0.002 m below floor",
+      "tolerance": 0.002,
+      "cause": "none",
+      "detail": ""
+    },
+    {
+      "check": "06_mass",
+      "object_id": "obj_000022",
+      "status": "unknown",
+      "measured": {
+        "mass_kg": 0.3684999942779541,
+        "bbox_density": 709.3
+      },
+      "expected": null,
+      "tolerance": null,
+      "cause": "missing_data",
+      "detail": "no ground truth; plausibility only, not accuracy"
+    },
+    {
+      "check": "07_center_of_mass",
+      "object_id": "obj_000022",
+      "status": "unknown",
+      "measured": [
+        -6.24123203206e-13,
+        -4.76586272669e-08,
+        0.0554155538082
+      ],
+      "expected": null,
+      "tolerance": null,
+      "cause": "missing_data",
+      "detail": "inside bbox; accuracy unknown without ground truth"
+    },
+    {
+      "check": "08_inertia",
+      "object_id": "obj_000022",
+      "status": "unknown",
+      "measured": [
+        0.000194167907466,
+        0.000429900072049,
+        0.000429900421295
+      ],
+      "expected": null,
+      "tolerance": null,
+      "cause": "missing_data",
+      "detail": ""
+    },
+    {
+      "check": "09_friction_restitution_provenance",
+      "object_id": "obj_000022",
+      "status": "unknown",
+      "measured": null,
+      "expected": null,
+      "tolerance": null,
+      "cause": "missing_data",
+      "detail": "friction_static unknown \u2014 not inferred"
+    },
+    {
+      "check": "09_friction_restitution_provenance",
+      "object_id": "obj_000022",
+      "status": "warn",
+      "measured": 0.33,
+      "expected": "templated",
+      "tolerance": null,
+      "cause": "missing_data",
+      "detail": "friction_dynamic provenance=templated (not measured)"
+    },
+    {
+      "check": "09_friction_restitution_provenance",
+      "object_id": "obj_000022",
+      "status": "unknown",
+      "measured": null,
+      "expected": null,
+      "tolerance": null,
+      "cause": "missing_data",
+      "detail": "restitution unknown \u2014 not inferred"
+    },
+    {
+      "check": "10_collision_representation",
+      "object_id": "obj_000022",
+      "status": "pass",
+      "measured": {
+        "type": "compound",
+        "max_rel_dim_err": 0.0
+      },
+      "expected": 0.05,
+      "tolerance": 0.05,
+      "cause": "none",
+      "detail": "collider dims vs visual dims"
+    },
+    {
+      "check": "11_gravity_settling",
+      "object_id": "obj_000022",
+      "status": "pass",
+      "measured": 0.001,
+      "expected": "gap in [-0.002, 0.02] m",
+      "tolerance": 0.002,
+      "cause": "none",
+      "detail": "analytic settle onto floor; final gap 0 after drop"
+    },
+    {
+      "check": "12_contact_support",
+      "object_id": "obj_000022",
+      "status": "pass",
+      "measured": 0.001,
+      "expected": "resting on floor",
+      "tolerance": 0.02,
+      "cause": "none",
+      "detail": ""
+    },
+    {
+      "check": "13_articulation",
+      "object_id": "obj_000022",
+      "status": "not_applicable",
+      "measured": "rigid",
+      "expected": null,
+      "tolerance": null,
+      "cause": "none",
+      "detail": ""
+    },
+    {
+      "check": "14_push",
+      "object_id": "obj_000022",
+      "status": "unknown",
+      "measured": 0.1544,
+      "expected": null,
+      "tolerance": null,
+      "cause": "missing_data",
+      "detail": "predicted slide; no reference trajectory"
+    },
+    {
+      "check": "15_drop",
+      "object_id": "obj_000022",
+      "status": "unknown",
+      "measured": null,
+      "expected": null,
+      "tolerance": null,
+      "cause": "missing_data",
+      "detail": ""
+    },
+    {
+      "check": "16_stacking",
+      "object_id": "obj_000022",
+      "status": "not_applicable",
+      "measured": null,
+      "expected": null,
+      "tolerance": null,
+      "cause": "none",
+      "detail": ""
+    },
+    {
+      "check": "17_placement",
+      "object_id": "obj_000022",
+      "status": "not_applicable",
+      "measured": null,
+      "expected": null,
+      "tolerance": null,
+      "cause": "none",
+      "detail": ""
+    }
+  ]
+}

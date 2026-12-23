@@ -1,0 +1,257 @@
+{
+  "scene_id": "mjcf:obj_000010",
+  "source_system": "InSpatio-R2S2R (MuJoCo object package)",
+  "system_version": "repo HEAD 4a076bbc238db27791240d719d78ae33aec5048a",
+  "input_hash": "03d7d79b2698b63979b7b654cf0281cabb6ccbd47c04bf2afbbf9db29843a90a",
+  "output_hash": "d3da858e623c4ae50698fdcd00fff330e4c2d062c4e7f6aef23778ee55e4f940",
+  "units": "m",
+  "gravity_m_s2": 9.81,
+  "floor_z_m": 0.0,
+  "expected_object_ids": [
+    "obj_000010"
+  ],
+  "objects": [
+    {
+      "object_id": "obj_000010",
+      "part_ids": [
+        "V0",
+        "V1",
+        "V2",
+        "V3",
+        "V4",
+        "V5",
+        "Hull0",
+        "Hull1",
+        "Hull2",
+        "Hull3",
+        "Hull4",
+        "Hull5",
+        "Hull6",
+        "Hull7",
+        "Hull8",
+        "Hull9",
+        "Hull10",
+        "Hull11",
+        "Hull12",
+        "Hull13",
+        "Hull14"
+      ],
+      "shape": "mesh_compound",
+      "dimensions_m": [
+        0.0534158349038,
+        0.0534158349038,
+        0.082000002265
+      ],
+      "pose": {
+        "position_m": [
+          0.0,
+          0.0,
+          0.0420000011325
+        ],
+        "quaternion_wxyz": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "scale": {
+        "value": 1.0,
+        "provenance": "authored",
+        "uncertainty": null,
+        "source": "MJCF metres by convention; no explicit scale field"
+      },
+      "mass_kg": {
+        "value": 0.0681999996304512,
+        "provenance": "measured",
+        "uncertainty": null,
+        "source": "R2S2R docs: paper-product base mass is measured mass; object is paper train_id (prior catalog check). Not independently verified."
+      },
+      "center_of_mass_m": {
+        "value": [
+          -1.44251222078e-09,
+          8.77681031852e-06,
+          0.0423789376616
+        ],
+        "provenance": "computed",
+        "uncertainty": null,
+        "source": "MJCF inertial pos (authored in asset)"
+      },
+      "inertia_kg_m2": {
+        "value": [
+          2.32820548263e-05,
+          4.88714649691e-05,
+          4.88794757985e-05
+        ],
+        "provenance": "computed",
+        "uncertainty": null,
+        "source": "MJCF diaginertia (authored in asset)"
+      },
+      "friction_static": {
+        "value": null,
+        "provenance": "unknown",
+        "uncertainty": null,
+        "source": "not present in MJCF export"
+      },
+      "friction_dynamic": {
+        "value": 0.42,
+        "provenance": "templated",
+        "uncertainty": null,
+        "source": "catalog contact_source=asset but value from a discrete set (24 unique static values / 1218 objects); material-class prior, not a per-object measurement"
+      },
+      "restitution": {
+        "value": null,
+        "provenance": "unknown",
+        "uncertainty": null,
+        "source": "not present in MJCF export"
+      },
+      "material": {
+        "value": null,
+        "provenance": "unknown",
+        "uncertainty": null,
+        "source": "not stated in MJCF export"
+      },
+      "collision": {
+        "type": "compound",
+        "dimensions_m": [
+          0.0534158349038,
+          0.0534158349038,
+          0.082000002265
+        ],
+        "collider_count": 15,
+        "visual_count": 6
+      },
+      "articulation": {
+        "type": "rigid"
+      },
+      "support_id": null,
+      "raw": {
+        "body_name": "Product",
+        "body_pos_m": [
+          0.0,
+          0.0,
+          0.001
+        ],
+        "freejoint": true,
+        "visual_bounds_local_m": [
+          [
+            -0.0267079174519,
+            -0.0267079174519,
+            -7.98630331235e-26
+          ],
+          [
+            0.0267079174519,
+            0.0267079174519,
+            0.082000002265
+          ]
+        ],
+        "collider_bounds_local_m": [
+          [
+            -0.0267079174519,
+            -0.0267079174519,
+            -7.98630331235e-26
+          ],
+          [
+            0.0267079174519,
+            0.0267079174519,
+            0.082000002265
+          ]
+        ],
+        "geom_friction_triples": [
+          [
+            0.42,
+            0.0001,
+            0.00025
+          ],
+          [
+            0.42,
+            0.0001,
+            0.00025
+          ],
+          [
+            0.42,
+            0.0001,
+            0.00025
+          ],
+          [
+            0.42,
+            0.0001,
+            0.00025
+          ],
+          [
+            0.42,
+            0.0001,
+            0.00025
+          ],
+          [
+            0.42,
+            0.0001,
+            0.00025
+          ],
+          [
+            0.42,
+            0.0001,
+            0.00025
+          ],
+          [
+            0.42,
+            0.0001,
+            0.00025
+          ],
+          [
+            0.42,
+            0.0001,
+            0.00025
+          ],
+          [
+            0.42,
+            0.0001,
+            0.00025
+          ],
+          [
+            0.42,
+            0.0001,
+            0.00025
+          ],
+          [
+            0.42,
+            0.0001,
+            0.00025
+          ],
+          [
+            0.42,
+            0.0001,
+            0.00025
+          ],
+          [
+            0.42,
+            0.0001,
+            0.00025
+          ],
+          [
+            0.42,
+            0.0001,
+            0.00025
+          ]
+        ],
+        "inertial_quat_wxyz": [
+          -0.499921958085,
+          0.500077973246,
+          0.500218342188,
+          0.499781618946
+        ]
+      }
+    }
+  ],
+  "ground_truth": null,
+  "raw_observations": {
+    "floor_geoms_in_worldbody": [],
+    "option_element_present": false,
+    "option_attrib": null,
+    "compiler_attrib": {
+      "angle": "radian",
+      "inertiafromgeom": "false"
+    },
+    "note": "floor_z_m=0 and gravity=9.81 are evaluator assumptions; the raw MJCF states neither if floor_geoms/option are absent"
+  }
+}

@@ -1,0 +1,401 @@
+{
+  "manifest_id": "ground_truth_corner_v1",
+  "created": "2026-12-22",
+  "source": "Calli et al. 2015, 'Benchmarking in Manipulation Research: Using the Yale-CMU-Berkeley Object and Model Set', IEEE RAM, Table 1. https://www.eng.yale.edu/grablab/pubs/Calli_RAM2015.pdf",
+  "axis_convention": "x=width, y=depth, z=height (authored mapping; published order preserved per object)",
+  "provenance_labels": [
+    "measured",
+    "computed",
+    "estimated",
+    "templated",
+    "authored",
+    "unknown"
+  ],
+  "objects": [
+    {
+      "object_id": "ycb_003_cracker_box",
+      "identity": {
+        "name": "Cracker box",
+        "ycb_id_ram2015": 3,
+        "shape": "box",
+        "reference_asset": "YCB object set, RAM 2015 Table 1 entry 3 (Cracker box)",
+        "identity_rule": "Physical copy must be exactly this YCB product (same product, unopened/full state as referenced). A visually similar object is a NEW object: assign a new object_id and measure it; do not retain these reference values.",
+        "identity_verified_by_dallas": null
+      },
+      "dimensions_m": {
+        "value": [
+          0.158,
+          0.06,
+          0.21
+        ],
+        "provenance": "measured",
+        "uncertainty": [
+          0.0005,
+          0.0005,
+          0.0005
+        ],
+        "source": "Calli et al. 2015, 'Benchmarking in Manipulation Research: Using the Yale-CMU-Berkeley Object and Model Set', IEEE RAM, Table 1. https://www.eng.yale.edu/grablab/pubs/Calli_RAM2015.pdf",
+        "method": "published major dimensions; axis mapping x=width,y=depth,z=height is authored, published order preserved: [60, 158, 210] mm as printed. Uncertainty is rounding only; instrument and instance spread not stated in source."
+      },
+      "mass_kg": {
+        "value": 0.411,
+        "provenance": "measured",
+        "uncertainty": 0.0005,
+        "source": "Calli et al. 2015, 'Benchmarking in Manipulation Research: Using the Yale-CMU-Berkeley Object and Model Set', IEEE RAM, Table 1. https://www.eng.yale.edu/grablab/pubs/Calli_RAM2015.pdf",
+        "method": "published mass; uncertainty is rounding only; instrument and instance spread not stated."
+      },
+      "center_of_mass_m": {
+        "value": null,
+        "provenance": "unknown",
+        "uncertainty": null,
+        "source": "not published in source table; not computed (hollow/filled package, uniform-density would be a modelling assumption, not ground truth)",
+        "method": null
+      },
+      "inertia_kg_m2": {
+        "value": null,
+        "provenance": "unknown",
+        "uncertainty": null,
+        "source": "not published; not computed (see CoM note)",
+        "method": null
+      },
+      "friction_static": {
+        "value": null,
+        "provenance": "unknown",
+        "uncertainty": null,
+        "source": "YCB publishes no friction; surface-pair specific; never inferred from video",
+        "method": null
+      },
+      "friction_dynamic": {
+        "value": null,
+        "provenance": "unknown",
+        "uncertainty": null,
+        "source": "YCB publishes no friction; surface-pair specific; never inferred from video",
+        "method": null
+      },
+      "restitution": {
+        "value": null,
+        "provenance": "unknown",
+        "uncertainty": null,
+        "source": "not published; surface-pair/impact specific",
+        "method": null
+      },
+      "material": {
+        "value": null,
+        "provenance": "unknown",
+        "uncertainty": null,
+        "source": "not in source table",
+        "method": null
+      }
+    },
+    {
+      "object_id": "ycb_004_sugar_box",
+      "identity": {
+        "name": "Sugar box",
+        "ycb_id_ram2015": 4,
+        "shape": "box",
+        "reference_asset": "YCB object set, RAM 2015 Table 1 entry 4 (Sugar box)",
+        "identity_rule": "Physical copy must be exactly this YCB product (same product, unopened/full state as referenced). A visually similar object is a NEW object: assign a new object_id and measure it; do not retain these reference values.",
+        "identity_verified_by_dallas": null
+      },
+      "dimensions_m": {
+        "value": [
+          0.089,
+          0.038,
+          0.175
+        ],
+        "provenance": "measured",
+        "uncertainty": [
+          0.0005,
+          0.0005,
+          0.0005
+        ],
+        "source": "Calli et al. 2015, 'Benchmarking in Manipulation Research: Using the Yale-CMU-Berkeley Object and Model Set', IEEE RAM, Table 1. https://www.eng.yale.edu/grablab/pubs/Calli_RAM2015.pdf",
+        "method": "published major dimensions; axis mapping x=width,y=depth,z=height is authored, published order preserved: [38, 89, 175] mm as printed. Uncertainty is rounding only; instrument and instance spread not stated in source."
+      },
+      "mass_kg": {
+        "value": 0.514,
+        "provenance": "measured",
+        "uncertainty": 0.0005,
+        "source": "Calli et al. 2015, 'Benchmarking in Manipulation Research: Using the Yale-CMU-Berkeley Object and Model Set', IEEE RAM, Table 1. https://www.eng.yale.edu/grablab/pubs/Calli_RAM2015.pdf",
+        "method": "published mass; uncertainty is rounding only; instrument and instance spread not stated."
+      },
+      "center_of_mass_m": {
+        "value": null,
+        "provenance": "unknown",
+        "uncertainty": null,
+        "source": "not published in source table; not computed (hollow/filled package, uniform-density would be a modelling assumption, not ground truth)",
+        "method": null
+      },
+      "inertia_kg_m2": {
+        "value": null,
+        "provenance": "unknown",
+        "uncertainty": null,
+        "source": "not published; not computed (see CoM note)",
+        "method": null
+      },
+      "friction_static": {
+        "value": null,
+        "provenance": "unknown",
+        "uncertainty": null,
+        "source": "YCB publishes no friction; surface-pair specific; never inferred from video",
+        "method": null
+      },
+      "friction_dynamic": {
+        "value": null,
+        "provenance": "unknown",
+        "uncertainty": null,
+        "source": "YCB publishes no friction; surface-pair specific; never inferred from video",
+        "method": null
+      },
+      "restitution": {
+        "value": null,
+        "provenance": "unknown",
+        "uncertainty": null,
+        "source": "not published; surface-pair/impact specific",
+        "method": null
+      },
+      "material": {
+        "value": null,
+        "provenance": "unknown",
+        "uncertainty": null,
+        "source": "not in source table",
+        "method": null
+      }
+    },
+    {
+      "object_id": "ycb_005_tomato_soup_can",
+      "identity": {
+        "name": "Tomato soup can",
+        "ycb_id_ram2015": 5,
+        "shape": "cylinder",
+        "reference_asset": "YCB object set, RAM 2015 Table 1 entry 5 (Tomato soup can)",
+        "identity_rule": "Physical copy must be exactly this YCB product (same product, unopened/full state as referenced). A visually similar object is a NEW object: assign a new object_id and measure it; do not retain these reference values.",
+        "identity_verified_by_dallas": null
+      },
+      "dimensions_m": {
+        "value": [
+          0.066,
+          0.066,
+          0.101
+        ],
+        "provenance": "measured",
+        "uncertainty": [
+          0.0005,
+          0.0005,
+          0.0005
+        ],
+        "source": "Calli et al. 2015, 'Benchmarking in Manipulation Research: Using the Yale-CMU-Berkeley Object and Model Set', IEEE RAM, Table 1. https://www.eng.yale.edu/grablab/pubs/Calli_RAM2015.pdf",
+        "method": "published major dimensions; axis mapping x=width,y=depth,z=height is authored, published order preserved: [66, 101] mm as printed. Uncertainty is rounding only; instrument and instance spread not stated in source."
+      },
+      "mass_kg": {
+        "value": 0.349,
+        "provenance": "measured",
+        "uncertainty": 0.0005,
+        "source": "Calli et al. 2015, 'Benchmarking in Manipulation Research: Using the Yale-CMU-Berkeley Object and Model Set', IEEE RAM, Table 1. https://www.eng.yale.edu/grablab/pubs/Calli_RAM2015.pdf",
+        "method": "published mass; uncertainty is rounding only; instrument and instance spread not stated."
+      },
+      "center_of_mass_m": {
+        "value": null,
+        "provenance": "unknown",
+        "uncertainty": null,
+        "source": "not published in source table; not computed (hollow/filled package, uniform-density would be a modelling assumption, not ground truth)",
+        "method": null
+      },
+      "inertia_kg_m2": {
+        "value": null,
+        "provenance": "unknown",
+        "uncertainty": null,
+        "source": "not published; not computed (see CoM note)",
+        "method": null
+      },
+      "friction_static": {
+        "value": null,
+        "provenance": "unknown",
+        "uncertainty": null,
+        "source": "YCB publishes no friction; surface-pair specific; never inferred from video",
+        "method": null
+      },
+      "friction_dynamic": {
+        "value": null,
+        "provenance": "unknown",
+        "uncertainty": null,
+        "source": "YCB publishes no friction; surface-pair specific; never inferred from video",
+        "method": null
+      },
+      "restitution": {
+        "value": null,
+        "provenance": "unknown",
+        "uncertainty": null,
+        "source": "not published; surface-pair/impact specific",
+        "method": null
+      },
+      "material": {
+        "value": null,
+        "provenance": "unknown",
+        "uncertainty": null,
+        "source": "not in source table",
+        "method": null
+      }
+    },
+    {
+      "object_id": "ycb_006_mustard_bottle",
+      "identity": {
+        "name": "Mustard bottle",
+        "ycb_id_ram2015": 6,
+        "shape": "box",
+        "reference_asset": "YCB object set, RAM 2015 Table 1 entry 6 (Mustard bottle)",
+        "identity_rule": "Physical copy must be exactly this YCB product (same product, unopened/full state as referenced). A visually similar object is a NEW object: assign a new object_id and measure it; do not retain these reference values.",
+        "identity_verified_by_dallas": null
+      },
+      "dimensions_m": {
+        "value": [
+          0.095,
+          0.058,
+          0.19
+        ],
+        "provenance": "measured",
+        "uncertainty": [
+          0.0005,
+          0.0005,
+          0.0005
+        ],
+        "source": "Calli et al. 2015, 'Benchmarking in Manipulation Research: Using the Yale-CMU-Berkeley Object and Model Set', IEEE RAM, Table 1. https://www.eng.yale.edu/grablab/pubs/Calli_RAM2015.pdf",
+        "method": "published major dimensions; axis mapping x=width,y=depth,z=height is authored, published order preserved: [58, 95, 190] mm as printed. Uncertainty is rounding only; instrument and instance spread not stated in source."
+      },
+      "mass_kg": {
+        "value": 0.603,
+        "provenance": "measured",
+        "uncertainty": 0.0005,
+        "source": "Calli et al. 2015, 'Benchmarking in Manipulation Research: Using the Yale-CMU-Berkeley Object and Model Set', IEEE RAM, Table 1. https://www.eng.yale.edu/grablab/pubs/Calli_RAM2015.pdf",
+        "method": "published mass; uncertainty is rounding only; instrument and instance spread not stated."
+      },
+      "center_of_mass_m": {
+        "value": null,
+        "provenance": "unknown",
+        "uncertainty": null,
+        "source": "not published in source table; not computed (hollow/filled package, uniform-density would be a modelling assumption, not ground truth)",
+        "method": null
+      },
+      "inertia_kg_m2": {
+        "value": null,
+        "provenance": "unknown",
+        "uncertainty": null,
+        "source": "not published; not computed (see CoM note)",
+        "method": null
+      },
+      "friction_static": {
+        "value": null,
+        "provenance": "unknown",
+        "uncertainty": null,
+        "source": "YCB publishes no friction; surface-pair specific; never inferred from video",
+        "method": null
+      },
+      "friction_dynamic": {
+        "value": null,
+        "provenance": "unknown",
+        "uncertainty": null,
+        "source": "YCB publishes no friction; surface-pair specific; never inferred from video",
+        "method": null
+      },
+      "restitution": {
+        "value": null,
+        "provenance": "unknown",
+        "uncertainty": null,
+        "source": "not published; surface-pair/impact specific",
+        "method": null
+      },
+      "material": {
+        "value": null,
+        "provenance": "unknown",
+        "uncertainty": null,
+        "source": "not in source table",
+        "method": null
+      }
+    },
+    {
+      "object_id": "ycb_008_pudding_box",
+      "identity": {
+        "name": "Pudding box",
+        "ycb_id_ram2015": 8,
+        "shape": "box",
+        "reference_asset": "YCB object set, RAM 2015 Table 1 entry 8 (Pudding box)",
+        "identity_rule": "Physical copy must be exactly this YCB product (same product, unopened/full state as referenced). A visually similar object is a NEW object: assign a new object_id and measure it; do not retain these reference values.",
+        "identity_verified_by_dallas": null
+      },
+      "dimensions_m": {
+        "value": [
+          0.11,
+          0.035,
+          0.089
+        ],
+        "provenance": "measured",
+        "uncertainty": [
+          0.0005,
+          0.0005,
+          0.0005
+        ],
+        "source": "Calli et al. 2015, 'Benchmarking in Manipulation Research: Using the Yale-CMU-Berkeley Object and Model Set', IEEE RAM, Table 1. https://www.eng.yale.edu/grablab/pubs/Calli_RAM2015.pdf",
+        "method": "published major dimensions; axis mapping x=width,y=depth,z=height is authored, published order preserved: [35, 110, 89] mm as printed. Uncertainty is rounding only; instrument and instance spread not stated in source."
+      },
+      "mass_kg": {
+        "value": 0.187,
+        "provenance": "measured",
+        "uncertainty": 0.0005,
+        "source": "Calli et al. 2015, 'Benchmarking in Manipulation Research: Using the Yale-CMU-Berkeley Object and Model Set', IEEE RAM, Table 1. https://www.eng.yale.edu/grablab/pubs/Calli_RAM2015.pdf",
+        "method": "published mass; uncertainty is rounding only; instrument and instance spread not stated."
+      },
+      "center_of_mass_m": {
+        "value": null,
+        "provenance": "unknown",
+        "uncertainty": null,
+        "source": "not published in source table; not computed (hollow/filled package, uniform-density would be a modelling assumption, not ground truth)",
+        "method": null
+      },
+      "inertia_kg_m2": {
+        "value": null,
+        "provenance": "unknown",
+        "uncertainty": null,
+        "source": "not published; not computed (see CoM note)",
+        "method": null
+      },
+      "friction_static": {
+        "value": null,
+        "provenance": "unknown",
+        "uncertainty": null,
+        "source": "YCB publishes no friction; surface-pair specific; never inferred from video",
+        "method": null
+      },
+      "friction_dynamic": {
+        "value": null,
+        "provenance": "unknown",
+        "uncertainty": null,
+        "source": "YCB publishes no friction; surface-pair specific; never inferred from video",
+        "method": null
+      },
+      "restitution": {
+        "value": null,
+        "provenance": "unknown",
+        "uncertainty": null,
+        "source": "not published; surface-pair/impact specific",
+        "method": null
+      },
+      "material": {
+        "value": null,
+        "provenance": "unknown",
+        "uncertainty": null,
+        "source": "not in source table",
+        "method": null
+      }
+    }
+  ],
+  "fields_requiring_dallas_physical_measurement": [
+    "identity verification of each physical copy (exact YCB product or new object_id)",
+    "dimensions x/y/z of his copies (tape/caliper, mm)",
+    "mass of his copies (kitchen scale, g, x3 repeats)",
+    "center of mass per axis (balance-edge, optional but required before any CoM accuracy claim)",
+    "static friction on the named desk surface (incline slip angle, x5) -- only if a friction claim is wanted",
+    "dynamic friction (known-force push / drag with force gauge) -- a push video without known force does not measure it; otherwise stays unknown",
+    "restitution (controlled drop, bounce height ratio) -- only if wanted; otherwise stays unknown",
+    "inertia: not directly measurable with household tools; stays unknown unless computed from measured CoM/geometry with the assumption labelled `computed`"
+  ]
+}

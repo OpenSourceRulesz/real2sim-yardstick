@@ -1,0 +1,631 @@
+{
+  "scene_id": "real_scene_132",
+  "object_records": 446,
+  "structure_records": 163,
+  "categories": {
+    "interior_object": 117,
+    "shelf": 67,
+    "bed": 32,
+    "stand": 28,
+    "chair": 27,
+    "counter": 26,
+    "light_fixture": 25,
+    "rack": 25,
+    "cabinet": 22,
+    "table": 17,
+    "sink": 15,
+    "sofa": 12,
+    "bench": 9,
+    "car": 6,
+    "television": 4,
+    "curtain": 3,
+    "kettle": 3,
+    "lamp": 3,
+    "signboard": 2,
+    "trash_can": 2,
+    "display_screen": 1
+  },
+  "structure_categories": {
+    "door": 88,
+    "wall": 21,
+    "window": 18,
+    "baseboard": 13,
+    "ceiling": 10,
+    "room_structure": 8,
+    "floor": 5
+  },
+  "motion_types": {
+    "non_articulated": 446
+  },
+  "has_collision_true": 446,
+  "has_rigid_body_flag_true": 141,
+  "bbox_max_dim_m": {
+    "n": 446,
+    "min": 0.0033,
+    "median": 0.2049,
+    "max": 2.9044
+  },
+  "bbox_volume_m3": {
+    "n": 446,
+    "min": 1.056e-09,
+    "median": 0.000541188039,
+    "max": 2.702497881682
+  },
+  "records_max_dim_lt_0p02m": 67,
+  "floor_elevation_m_stated": -1.2144,
+  "bbox_bottom_gap_to_stated_floor_m": {
+    "n": 446,
+    "min": -0.044399999999999995,
+    "median": 0.6187499999999999,
+    "max": 2.8144
+  },
+  "records_bottom_within_0p02m_of_stated_floor": 35,
+  "records_bottom_below_stated_floor_by_gt_0p002m": 65,
+  "records_bottom_above_stated_floor_by_gt_0p02m": 361,
+  "modal_bbox_bottom_z_m": [
+    -1.2588,
+    45
+  ],
+  "aabb_iou_pairs": {
+    "gt_0.05": {
+      "unordered_pairs": 176,
+      "records_involved": 176
+    },
+    "gt_0.5": {
+      "unordered_pairs": 28,
+      "records_involved": 40
+    }
+  },
+  "top_aabb_iou_pairs": [
+    {
+      "iou": 0.9749,
+      "a": "obj_s132_0122",
+      "b": "obj_s132_0384"
+    },
+    {
+      "iou": 0.8931,
+      "a": "obj_s132_0130",
+      "b": "obj_s132_0374"
+    },
+    {
+      "iou": 0.8779,
+      "a": "obj_s132_0289",
+      "b": "obj_s132_0294"
+    },
+    {
+      "iou": 0.8728,
+      "a": "obj_s132_0123",
+      "b": "obj_s132_0383"
+    },
+    {
+      "iou": 0.8651,
+      "a": "obj_s132_0289",
+      "b": "obj_s132_0295"
+    }
+  ],
+  "evaluator_objects_scene": {
+    "status_counts": {
+      "pass": 437,
+      "unknown": 2693,
+      "fail": 2006,
+      "warn": 1314,
+      "not_applicable": 1338
+    },
+    "per_check": {
+      "01_schema": {
+        "pass": 1
+      },
+      "02_metric_scale": {
+        "unknown": 446
+      },
+      "03_separation": {
+        "fail": 28,
+        "unknown": 1
+      },
+      "04_dimensions_pose": {
+        "unknown": 446
+      },
+      "05_initial_penetration": {
+        "fail": 241,
+        "pass": 381
+      },
+      "06_mass": {
+        "unknown": 446
+      },
+      "07_center_of_mass": {
+        "fail": 446
+      },
+      "08_inertia": {
+        "fail": 446
+      },
+      "09_friction_restitution_provenance": {
+        "unknown": 462,
+        "warn": 876
+      },
+      "10_collision_representation": {
+        "fail": 8,
+        "warn": 438
+      },
+      "11_gravity_settling": {
+        "fail": 426,
+        "pass": 20
+      },
+      "12_contact_support": {
+        "fail": 411,
+        "pass": 35
+      },
+      "13_articulation": {
+        "not_applicable": 446
+      },
+      "14_push": {
+        "unknown": 446
+      },
+      "15_drop": {
+        "unknown": 446
+      },
+      "16_stacking": {
+        "not_applicable": 446
+      },
+      "17_placement": {
+        "not_applicable": 446
+      }
+    }
+  },
+  "usd_status": "parsed",
+  "usd": {
+    "meters_per_unit": 1.0,
+    "up_axis": "Z",
+    "physics_scene": {
+      "prim_path": "/node_000003/node_000016/node_000608",
+      "gravity_direction": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "gravity_magnitude": 9.8100004196167
+    },
+    "prim_type_counts": {
+      "(none)": 22,
+      "Camera": 10,
+      "DiskLight": 8,
+      "DomeLight": 1,
+      "GeomSubset": 2,
+      "Material": 613,
+      "Mesh": 616,
+      "PhysicsScene": 1,
+      "RectLight": 5,
+      "Scope": 22,
+      "Shader": 1080,
+      "Xform": 52
+    },
+    "joint_prim_count": 0,
+    "collision": {
+      "mesh_collision_api_count": 607,
+      "approximation_counts": {
+        "convexHull": 1,
+        "none": 606
+      },
+      "collision_api_count": 615,
+      "collision_enabled_counts": {
+        "True": 615
+      }
+    },
+    "physics_material_count": 1,
+    "physics_materials": [
+      {
+        "prim_path": "/node_000001/node_000009/material_000438",
+        "static_friction": 0.6499999761581421,
+        "dynamic_friction": 0.5,
+        "restitution": 0.07999999821186066,
+        "density": 0.0,
+        "bound_prim_count": 438
+      }
+    ],
+    "rigid_group_count": 19,
+    "rigid_body_enabled_true": 0,
+    "rigid_group_child_prims": 144,
+    "object_records_physics_material_bound": 292,
+    "structure_records_physics_material_bound": 141
+  },
+  "rigid_groups": {
+    "count": 19,
+    "child_records_total": 144,
+    "enabled_true": 0,
+    "mass_kg": {
+      "n": 19,
+      "min": 0.6000000238418579,
+      "median": 1.8737337589263916,
+      "max": 48.0
+    },
+    "mass_at_0p6kg_floor": 8,
+    "mass_at_48kg_cap": 3,
+    "bbox_density_kg_m3": {
+      "n": 19,
+      "min": 7.143857650315951,
+      "median": 66.12283915097466,
+      "max": 1762.555634601843
+    },
+    "uncapped_groups": 8,
+    "uncapped_bbox_densities_kg_m3": [
+      38.21,
+      42.13,
+      42.14,
+      42.35,
+      42.61,
+      42.61,
+      66.12,
+      76.37
+    ],
+    "groups": [
+      {
+        "object_id": "node_000441",
+        "categories": {
+          "bed": 25
+        },
+        "child_records": 25,
+        "mass_kg": 48.0,
+        "dimensions_m": [
+          2.1067,
+          2.4482,
+          0.888
+        ],
+        "bbox_density_kg_m3": 10.48,
+        "bbox_bottom_z_m": -1.2588,
+        "rigid_body_enabled": false
+      },
+      {
+        "object_id": "node_000448",
+        "categories": {
+          "chair": 9
+        },
+        "child_records": 9,
+        "mass_kg": 48.0,
+        "dimensions_m": [
+          0.9775,
+          0.9839,
+          1.105
+        ],
+        "bbox_density_kg_m3": 45.17,
+        "bbox_bottom_z_m": -1.2588,
+        "rigid_body_enabled": false
+      },
+      {
+        "object_id": "node_000440",
+        "categories": {
+          "bed": 7
+        },
+        "child_records": 7,
+        "mass_kg": 48.0,
+        "dimensions_m": [
+          2.3863,
+          2.6047,
+          1.081
+        ],
+        "bbox_density_kg_m3": 7.14,
+        "bbox_bottom_z_m": -1.2588,
+        "rigid_body_enabled": false
+      },
+      {
+        "object_id": "node_000446",
+        "categories": {
+          "chair": 9
+        },
+        "child_records": 9,
+        "mass_kg": 36.90861129760742,
+        "dimensions_m": [
+          1.0939,
+          1.0521,
+          0.7526
+        ],
+        "bbox_density_kg_m3": 42.61,
+        "bbox_bottom_z_m": -1.2588,
+        "rigid_body_enabled": false
+      },
+      {
+        "object_id": "node_000447",
+        "categories": {
+          "chair": 9
+        },
+        "child_records": 9,
+        "mass_kg": 35.593929290771484,
+        "dimensions_m": [
+          1.0921,
+          1.0512,
+          0.7276
+        ],
+        "bbox_density_kg_m3": 42.61,
+        "bbox_bottom_z_m": -1.2588,
+        "rigid_body_enabled": false
+      },
+      {
+        "object_id": "node_000455",
+        "categories": {
+          "bench": 9
+        },
+        "child_records": 9,
+        "mass_kg": 30.725187301635742,
+        "dimensions_m": [
+          1.3357,
+          1.1126,
+          0.4908
+        ],
+        "bbox_density_kg_m3": 42.13,
+        "bbox_bottom_z_m": -1.2588,
+        "rigid_body_enabled": false
+      },
+      {
+        "object_id": "node_000477",
+        "categories": {
+          "table": 15
+        },
+        "child_records": 15,
+        "mass_kg": 8.80562973022461,
+        "dimensions_m": [
+          0.5964,
+          0.5973,
+          0.5866
+        ],
+        "bbox_density_kg_m3": 42.14,
+        "bbox_bottom_z_m": -1.2588,
+        "rigid_body_enabled": false
+      },
+      {
+        "object_id": "node_000456",
+        "categories": {
+          "stand": 11,
+          "shelf": 1
+        },
+        "child_records": 12,
+        "mass_kg": 8.598343849182129,
+        "dimensions_m": [
+          0.4441,
+          0.4394,
+          0.577
+        ],
+        "bbox_density_kg_m3": 76.37,
+        "bbox_bottom_z_m": -1.2588,
+        "rigid_body_enabled": false
+      },
+      {
+        "object_id": "node_000449",
+        "categories": {
+          "interior_object": 3
+        },
+        "child_records": 3,
+        "mass_kg": 1.9638514518737793,
+        "dimensions_m": [
+          0.2388,
+          0.2352,
+          0.8257
+        ],
+        "bbox_density_kg_m3": 42.35,
+        "bbox_bottom_z_m": -1.2588,
+        "rigid_body_enabled": false
+      },
+      {
+        "object_id": "node_000443",
+        "categories": {
+          "room_structure": 3
+        },
+        "child_records": 3,
+        "mass_kg": 1.8737337589263916,
+        "dimensions_m": [
+          0.2134,
+          0.2473,
+          0.9293
+        ],
+        "bbox_density_kg_m3": 38.21,
+        "bbox_bottom_z_m": -1.2588,
+        "rigid_body_enabled": false
+      },
+      {
+        "object_id": "node_000478",
+        "categories": {
+          "trash_can": 1
+        },
+        "child_records": 1,
+        "mass_kg": 1.367526888847351,
+        "dimensions_m": [
+          0.2576,
+          0.2742,
+          0.2928
+        ],
+        "bbox_density_kg_m3": 66.12,
+        "bbox_bottom_z_m": -1.2588,
+        "rigid_body_enabled": false
+      },
+      {
+        "object_id": "node_000469",
+        "categories": {
+          "interior_object": 2
+        },
+        "child_records": 2,
+        "mass_kg": 0.6000000238418579,
+        "dimensions_m": [
+          0.1621,
+          0.2306,
+          0.061
+        ],
+        "bbox_density_kg_m3": 263.14,
+        "bbox_bottom_z_m": -1.2588,
+        "rigid_body_enabled": false
+      },
+      {
+        "object_id": "node_000466",
+        "categories": {
+          "interior_object": 8
+        },
+        "child_records": 8,
+        "mass_kg": 0.6000000238418579,
+        "dimensions_m": [
+          0.1626,
+          0.1459,
+          0.0196
+        ],
+        "bbox_density_kg_m3": 1290.39,
+        "bbox_bottom_z_m": -0.82,
+        "rigid_body_enabled": false
+      },
+      {
+        "object_id": "node_000465",
+        "categories": {
+          "interior_object": 8
+        },
+        "child_records": 8,
+        "mass_kg": 0.6000000238418579,
+        "dimensions_m": [
+          0.051,
+          0.0439,
+          0.164
+        ],
+        "bbox_density_kg_m3": 1634.08,
+        "bbox_bottom_z_m": -0.594,
+        "rigid_body_enabled": false
+      },
+      {
+        "object_id": "node_000470",
+        "categories": {
+          "interior_object": 2
+        },
+        "child_records": 2,
+        "mass_kg": 0.6000000238418579,
+        "dimensions_m": [
+          0.1735,
+          0.2219,
+          0.061
+        ],
+        "bbox_density_kg_m3": 255.48,
+        "bbox_bottom_z_m": -1.2588,
+        "rigid_body_enabled": false
+      },
+      {
+        "object_id": "node_000459",
+        "categories": {
+          "interior_object": 9
+        },
+        "child_records": 9,
+        "mass_kg": 0.6000000238418579,
+        "dimensions_m": [
+          0.3192,
+          0.2785,
+          0.092
+        ],
+        "bbox_density_kg_m3": 73.36,
+        "bbox_bottom_z_m": -0.598,
+        "rigid_body_enabled": false
+      },
+      {
+        "object_id": "node_000468",
+        "categories": {
+          "interior_object": 2
+        },
+        "child_records": 2,
+        "mass_kg": 0.6000000238418579,
+        "dimensions_m": [
+          0.187,
+          0.1861,
+          0.1403
+        ],
+        "bbox_density_kg_m3": 122.89,
+        "bbox_bottom_z_m": -0.82,
+        "rigid_body_enabled": false
+      },
+      {
+        "object_id": "node_000452",
+        "categories": {
+          "kettle": 3
+        },
+        "child_records": 3,
+        "mass_kg": 0.6000000238418579,
+        "dimensions_m": [
+          0.1736,
+          0.1512,
+          0.2209
+        ],
+        "bbox_density_kg_m3": 103.48,
+        "bbox_bottom_z_m": -0.444,
+        "rigid_body_enabled": false
+      },
+      {
+        "object_id": "node_000464",
+        "categories": {
+          "interior_object": 8
+        },
+        "child_records": 8,
+        "mass_kg": 0.6000000238418579,
+        "dimensions_m": [
+          0.051,
+          0.0407,
+          0.164
+        ],
+        "bbox_density_kg_m3": 1762.56,
+        "bbox_bottom_z_m": -0.594,
+        "rigid_body_enabled": false
+      }
+    ]
+  },
+  "evaluator_rigid_groups_scene": {
+    "status_counts": {
+      "pass": 7,
+      "unknown": 99,
+      "fail": 92,
+      "warn": 73,
+      "not_applicable": 57
+    },
+    "per_check": {
+      "01_schema": {
+        "pass": 1
+      },
+      "02_metric_scale": {
+        "unknown": 19
+      },
+      "03_separation": {
+        "unknown": 1
+      },
+      "04_dimensions_pose": {
+        "unknown": 19
+      },
+      "05_initial_penetration": {
+        "fail": 16,
+        "pass": 6
+      },
+      "06_mass": {
+        "unknown": 19
+      },
+      "07_center_of_mass": {
+        "fail": 19
+      },
+      "08_inertia": {
+        "fail": 19
+      },
+      "09_friction_restitution_provenance": {
+        "unknown": 3,
+        "warn": 54
+      },
+      "10_collision_representation": {
+        "warn": 19
+      },
+      "11_gravity_settling": {
+        "fail": 19
+      },
+      "12_contact_support": {
+        "fail": 19
+      },
+      "13_articulation": {
+        "not_applicable": 19
+      },
+      "14_push": {
+        "unknown": 19
+      },
+      "15_drop": {
+        "unknown": 19
+      },
+      "16_stacking": {
+        "not_applicable": 19
+      },
+      "17_placement": {
+        "not_applicable": 19
+      }
+    }
+  }
+}

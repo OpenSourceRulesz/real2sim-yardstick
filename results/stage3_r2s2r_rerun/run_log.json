@@ -1,0 +1,106 @@
+{
+  "date_unix": 1797977298.867214,
+  "repo": "/home/hatch/workspace/r2s2r-test/repo",
+  "repo_head": "4a076bbc238db27791240d719d78ae33aec5048a",
+  "data_root": "/home/hatch/workspace/r2s2r-test/data",
+  "platform": "Linux-7.0.0-58-generic-x86_64-with-glibc2.39",
+  "commands": [
+    {
+      "command": [
+        "/home/hatch/workspace/r2s2r-test/repo/.venv/bin/python",
+        "-c",
+        "import importlib.metadata as m,sys;print(sys.version);[print(n, m.version(n)) for n in ['mujoco','trimesh','usd-core','pyarrow','huggingface-hub','numpy']]"
+      ],
+      "exit_code": 0,
+      "runtime_s": 0.124,
+      "stdout": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]\nmujoco 4.1.0\ntrimesh 5.2.6\nusd-core 26.11\npyarrow 27.0.0\nhuggingface-hub 2.8.0\nnumpy 2.4.6\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "/home/hatch/workspace/r2s2r-test/repo/.venv/bin/r2s2r",
+        "assets",
+        "convert",
+        "--target",
+        "mujoco",
+        "--root",
+        "/home/hatch/workspace/r2s2r-test/data",
+        "--ids",
+        "obj_000022",
+        "obj_000010",
+        "--out",
+        "/home/hatch/workspace/real2sim-yardstick/results/stage3_r2s2r_rerun/raw"
+      ],
+      "exit_code": 0,
+      "runtime_s": 5.64,
+      "stdout": "{\n  \"root\": \"/home/hatch/workspace/real2sim-yardstick/results/stage3_r2s2r_rerun/raw\",\n  \"converted_objects\": 2,\n  \"catalog_sha256\": \"a6886c521593644aa923366845a4ca507232038026c9a996bf3809b2a6bfe5d6\",\n  \"warnings\": {}\n}\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "/home/hatch/workspace/r2s2r-test/repo/.venv/bin/r2s2r",
+        "code-policy",
+        "validate",
+        "/home/hatch/workspace/real2sim-yardstick/results/stage3_r2s2r_rerun/quickstart_task"
+      ],
+      "exit_code": 0,
+      "runtime_s": 0.56,
+      "stdout": "[VALIDATE OK] Contract bound to /home/hatch/workspace/real2sim-yardstick/results/stage3_r2s2r_rerun/quickstart_task/runs/binding.json\n  contract_sha256: 2e4ea75254475a1a...\n  backend_sha256 : 9bd8bc0245b73606...\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "/home/hatch/workspace/r2s2r-test/repo/.venv/bin/r2s2r",
+        "code-policy",
+        "eval",
+        "/home/hatch/workspace/real2sim-yardstick/results/stage3_r2s2r_rerun/quickstart_task",
+        "--policy",
+        "policies/articulated_classical.py",
+        "--split",
+        "dev",
+        "--stage",
+        "stage1"
+      ],
+      "exit_code": 1,
+      "runtime_s": 0.741,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"/home/hatch/workspace/r2s2r-test/repo/.venv/bin/r2s2r\", line 10, in <module>\n    sys.exit(main())\n             ^^^^^^\n  File \"/home/hatch/workspace/r2s2r-test/repo/src/r2s2r/cli/__main__.py\", line 73, in main\n    return int(PASSTHROUGH[argv[0]](argv[1:]) or 0)\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/hatch/workspace/r2s2r-test/repo/src/r2s2r/cli/policy.py\", line 22, in main\n    return commands.main(argv)\n           ^^^^^^^^^^^^^^^^^^^\n  File \"/home/hatch/workspace/r2s2r-test/repo/src/r2s2r/code_policy/commands.py\", line 608, in main\n    return int(args.func(args))\n               ^^^^^^^^^^^^^^^\n  File \"/home/hatch/workspace/r2s2r-test/repo/src/r2s2r/code_policy/commands.py\", line 155, in _cmd_eval\n    scorecard, sc_path, gate_report = evaluate_policy(\n                                      ^^^^^^^^^^^^^^^^\n  File \"/home/hatch/workspace/r2s2r-test/repo/src/r2s2r/code_policy/evaluate.py\", line 393, in evaluate_policy\n    backend = load_backend(task_dir, contract)\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/hatch/workspace/r2s2r-test/repo/src/r2s2r/code_policy/evaluate.py\", line 107, in load_backend\n    return cls(task_dir=task_dir.resolve(), contract=contract)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/hatch/workspace/real2sim-yardstick/results/stage3_r2s2r_rerun/quickstart_task/backend.py\", line 50, in __init__\n    self.renderer = mujoco.Renderer(self.model, height=240, width=320)\n                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/hatch/workspace/r2s2r-test/repo/.venv/lib/python3.12/site-packages/mujoco/rendering/classic/renderer.py\", line 102, in __init__\n    self._gl_context = gl_context_cls(width, height)\n                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/hatch/workspace/r2s2r-test/repo/.venv/lib/python3.12/site-packages/mujoco/rendering/classic/gl_context.py\", line 62, in __init__\n    raise ImportError(\nImportError: Failed to import OpenGL backend (MUJOCO_GL='egl'): PyOpenGL found no EGL library to bind to on this platform. EGL ships with the graphics driver: install one (libegl1 or libglvnd on Linux) to use OpenGL.EGL. Ensure that 'glfw' and 'pyopengl' are installed.\n"
+    }
+  ],
+  "versions": {
+    "command": [
+      "/home/hatch/workspace/r2s2r-test/repo/.venv/bin/python",
+      "-c",
+      "import importlib.metadata as m,sys;print(sys.version);[print(n, m.version(n)) for n in ['mujoco','trimesh','usd-core','pyarrow','huggingface-hub','numpy']]"
+    ],
+    "exit_code": 0,
+    "runtime_s": 0.124,
+    "stdout": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]\nmujoco 4.1.0\ntrimesh 5.2.6\nusd-core 26.11\npyarrow 27.0.0\nhuggingface-hub 2.8.0\nnumpy 2.4.6\n",
+    "stderr": ""
+  },
+  "comparison_summary": {
+    "stage3_files": 24,
+    "rerun_files": 24,
+    "identical": 24,
+    "differing": [],
+    "byte_identical": true
+  },
+  "eval_retry_attempts": [
+    {
+      "env": "MUJOCO_GL=osmesa",
+      "exit_code": 1,
+      "error": "OSMesa library not found"
+    },
+    {
+      "env": "MUJOCO_GL=egl LD_LIBRARY_PATH=/tmp/egl-extract/usr/lib/x86_64-linux-gnu (debs extracted, not installed)",
+      "exit_code": 1,
+      "error": "EGL device display init failed (no vendor config)"
+    },
+    {
+      "env": "MUJOCO_GL=egl LD_LIBRARY_PATH=/tmp/egl-extract/usr/lib/x86_64-linux-gnu __EGL_VENDOR_LIBRARY_FILENAMES=/tmp/egl-extract/usr/share/glvnd/egl_vendor.d/50_mesa.json",
+      "exit_code": 0,
+      "result": "eval stage1 dev 2/2 PASS seeds 101/102 steps 835/798 subgoals 4/4 safety 2/2 wall 3.9s GATE PASSED 5/5",
+      "scorecard": "quickstart_task/runs/scorecards/20261222T220846Z_dev_articulated_classical.json"
+    }
+  ]
+}

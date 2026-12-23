@@ -1,0 +1,23 @@
+# Python caches
+__pycache__/
+*.pyc
+
+# Raw upstream assets frozen locally for hash comparison (R2S2R product
+# packages: zips, textures, meshes). Manifests/hashes are committed;
+# raw packages are re-downloadable from upstream and excluded for size
+# and to avoid redistributing upstream assets in this repo.
+results/stage3_r2s2r_rerun/raw/
+# Copied upstream quickstart task code from the R2S2R clone.
+results/stage3_r2s2r_rerun/quickstart_task/
+
+# Large derived HiFi canonical/evaluation dumps (regenerable from the
+# hash-frozen scene_132 asset via scripts/; manifests/summaries kept).
+results/stage6_hifi/canonical_objects.json
+results/stage6_hifi/canonical_rigid_groups.json
+results/stage6_hifi/evaluation_objects.json
+results/stage6_hifi/evaluation_rigid_groups.json
+
+# Binary simulation assets and verbose stdout logs (regenerable).
+results/stage5_controls/assets/
+results/stage5_controls/*_stdout.log
+*.npz

@@ -1,0 +1,24 @@
+{
+  "command": "python3 scripts/run_stage3_r2s2r.py",
+  "raw_dir": "/home/hatch/workspace/r2s2r-test/mujoco-objects",
+  "runtime_s": 0.159,
+  "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+  "platform": "Linux-7.0.0-58-generic-x86_64-with-glibc2.39",
+  "evaluator": "yardstick_eval (stdlib only)",
+  "r2s2r_code_executed_in_this_stage": false,
+  "note": "Raw packages were produced in the earlier Dallas-approved run recorded in ~/workspace/r2s2r-test/REPORT.md (quickstart eval 2/2, convert warnings {}). Stage 3 hash-froze and evaluated those raw outputs; it did not re-run the converter.",
+  "status_counts": {
+    "obj_000010": {
+      "pass": 6,
+      "unknown": 9,
+      "warn": 1,
+      "not_applicable": 3
+    },
+    "obj_000022": {
+      "pass": 6,
+      "unknown": 9,
+      "warn": 1,
+      "not_applicable": 3
+    }
+  }
+}
