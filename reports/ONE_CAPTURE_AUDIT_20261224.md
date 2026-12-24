@@ -28,9 +28,10 @@ ground truth and were not scored.
 plus the robot arm separated as excluded clutter. Desk itself was not
 an object. No merges or splits among scored items.
 
-**Dimensions** — sorted bounding-box comparisons, so they show size
-mismatch, not which object axis or physical feature caused it. Every
-dimension was overestimated:
+**Dimensions** — all sorted bounding-box dimensions were too large
+for these four items. Sorted comparisons give error magnitudes under
+sorted axis matching; they show size mismatch, not that each physical
+axis was correctly matched or which feature caused it:
 
 | object | dim errors (mm, sorted) |
 |---|---|
@@ -48,10 +49,12 @@ cap 0.10 vs 0.0567 kg (+76%), box 0.22 vs 0.1673 kg (+32%), bottle
 
 **Long-axis placement.** Order correct (bottle → keyboard → cap → box);
 spacings stretched: bottle→keyboard +41 mm, keyboard→cap +56 mm,
-cap→box +28 mm; bottle→box span 754 vs 629 mm, **about 20% too large**,
-beyond the tape pair uncertainties (15–24 mm RSS; these are
-reporting-resolution uncertainties — repeats and instrument accuracy
-were not measured). The cause of the
+cap→box +28 mm; **about 20% longer bottle-to-box span in this
+capture** (754 vs 629 mm), beyond the tape pair uncertainties
+(15–24 mm RSS). Those uncertainties are reporting-resolution values
+and therefore **lower bounds** on true uncertainty — repeats and
+instrument accuracy were not measured. This is not yet evidence of
+a general scale error. The cause of the
 long-axis stretch is **undetermined** — scale, detection boxes, and
 bbox padding are hypotheses, not established mechanism. Sideways
 coordinates remain provisional in every graph and table.
@@ -87,24 +90,42 @@ long-axis centre ±19 mm.
   and not physics validation. The pyrender textured render is labelled
   the same way.
 
-## Robot use: open, not tested
+## Robot use: grasp test + ablation run after this audit (sim-only)
 
-No robot moved and no grasp was attempted. Grasping was not a missing
-conversion step; it is a separate, optional experiment that would
-connect these errors to the yardstick's error-to-task question. If run,
-the honest design is simulation-only: same robot, controller, task,
-and physics in two frozen scenes — a ground-truth layout from the
-manifest and the frozen reconstructed layout — with the same documented
-desk surface added to both as evaluation setup (not part of the frozen
-converter output). Record reachability, fixed grasp-and-place success,
-collisions, and final placement error across a small set of starting
-poses. Do not "fix" the reconstructed scene first; that hides the
-effect being measured. A changed outcome would show the layout
-difference changed the task result **in that simulator setup**; it
-would not establish real-robot behaviour or failure.
+No robot moved in the converter run and no grasp was attempted there;
+grasping was not a missing conversion step. It was run afterwards as
+a separate simulation-only experiment (`GRASP_TEST_20261224.md`,
+`GRASP_ABLATION_20261224.md`): same MuJoCo gantry, controller,
+physics, and documented desk surface added to both scenes as
+evaluation setup (not part of the frozen converter output), identical
+fixed **open-loop coordinate plan** (grasp coordinates from the
+measured box centre, no perception/feedback).
 
-Proxima and a second capture wait. A second capture is more useful
-after knowing which failure to check across scenes.
+Result, stated narrowly: **8/8 versus 0/8 in this deterministic,
+simulation-only setup** — eight starting poses of one plan, not a
+general success-rate estimate. The full reconstructed scene caused
+this fixed plan to fail; do not attribute that to layout stretch
+alone (grasp point 129 mm from the reconstructed box centre =
+126 mm long-axis + 29 mm sideways, sideways reference provisional,
+plus collision with the oversized cap). The cause-isolation ablation
+(geometry source × pose source, same robot/controller/physics/desk/
+starting poses, exact success rule and trial outcomes in the ablation
+report) separates layout from contact: measured geometry at
+reconstructed poses fails 0/8, reconstructed geometry at measured
+poses succeeds 8/8 (placement error 4.0 mm), and reconstructed scene
+with the cap removed still fails 0/8 — failure follows placement in
+this setup, and cap collision accompanies rather than causes the
+miss. No real-robot behaviour, closed-loop recovery, or general
+reliability is established.
+
+Next-experiment ordering was disputed by external reviewers and both
+views are recorded: ChatGPT ranked the cause-isolation ablation
+before a second capture (ablation now done; a second capture chosen
+to test the suspected stretch next), while Gemini ranked a second
+capture ahead of the ablation. A second converter on this same
+capture (e.g. Proxima) answers a different question — whether another
+system makes different errors on this one scene — and remains
+unapproved. Proxima and a second capture wait for Dallas's go.
 
 ## Frozen artifacts (hash-verified locally, 2026-12-24)
 
@@ -118,7 +139,12 @@ after knowing which failure to check across scenes.
 
 Raw bundles, orbit videos, and personal capture media are excluded from
 git by `.gitignore` (hashes and derived visuals committed); they remain
-on local disk. Logs: `results/simfoundry_retry/logs/` (121 files).
+on local disk. **Reproducibility gap, explicit:** the public repo alone
+cannot rerun the converter or re-derive the score from raw output —
+that needs the local frozen bundles above (hashes let a holder verify
+identity, not reconstruct contents), cloud compute, paid model calls,
+and the modified/patched configuration. The evaluator and its checks
+are reproducible from the repo; the full SimFoundry run is not. Logs: `results/simfoundry_retry/logs/` (121 files).
 Visuals: `results/simfoundry_retry/visual_record/` incl. `textured/`
 and `rtx62/` stills.
 

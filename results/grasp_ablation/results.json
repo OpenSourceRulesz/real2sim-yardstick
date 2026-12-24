@@ -1,0 +1,1178 @@
+[
+ {
+  "start": [
+   0.2,
+   0.25
+  ],
+  "final_box_mm": [
+   180.0,
+   400.0,
+   41.2
+  ],
+  "placement_err_mm": 0.0,
+  "success": true,
+  "gripper_contacts": [
+   [
+    "box_geom",
+    "fl"
+   ],
+   [
+    "box_geom",
+    "fr"
+   ]
+  ],
+  "cap_collision": false,
+  "condition": "gt_geom_gt_pose",
+  "label": "GT geometry + GT poses",
+  "trial": 0
+ },
+ {
+  "start": [
+   0.5,
+   0.1
+  ],
+  "final_box_mm": [
+   180.0,
+   400.0,
+   41.2
+  ],
+  "placement_err_mm": 0.0,
+  "success": true,
+  "gripper_contacts": [
+   [
+    "box_geom",
+    "fl"
+   ],
+   [
+    "box_geom",
+    "fr"
+   ]
+  ],
+  "cap_collision": false,
+  "condition": "gt_geom_gt_pose",
+  "label": "GT geometry + GT poses",
+  "trial": 1
+ },
+ {
+  "start": [
+   0.5,
+   0.4
+  ],
+  "final_box_mm": [
+   180.0,
+   400.0,
+   41.2
+  ],
+  "placement_err_mm": 0.0,
+  "success": true,
+  "gripper_contacts": [
+   [
+    "box_geom",
+    "fl"
+   ],
+   [
+    "box_geom",
+    "fr"
+   ]
+  ],
+  "cap_collision": false,
+  "condition": "gt_geom_gt_pose",
+  "label": "GT geometry + GT poses",
+  "trial": 2
+ },
+ {
+  "start": [
+   0.8,
+   0.25
+  ],
+  "final_box_mm": [
+   180.0,
+   400.0,
+   41.2
+  ],
+  "placement_err_mm": 0.0,
+  "success": true,
+  "gripper_contacts": [
+   [
+    "box_geom",
+    "fl"
+   ],
+   [
+    "box_geom",
+    "fr"
+   ]
+  ],
+  "cap_collision": false,
+  "condition": "gt_geom_gt_pose",
+  "label": "GT geometry + GT poses",
+  "trial": 3
+ },
+ {
+  "start": [
+   0.35,
+   0.15
+  ],
+  "final_box_mm": [
+   180.0,
+   400.0,
+   41.2
+  ],
+  "placement_err_mm": 0.0,
+  "success": true,
+  "gripper_contacts": [
+   [
+    "box_geom",
+    "fl"
+   ],
+   [
+    "box_geom",
+    "fr"
+   ]
+  ],
+  "cap_collision": false,
+  "condition": "gt_geom_gt_pose",
+  "label": "GT geometry + GT poses",
+  "trial": 4
+ },
+ {
+  "start": [
+   0.65,
+   0.35
+  ],
+  "final_box_mm": [
+   180.0,
+   400.0,
+   41.2
+  ],
+  "placement_err_mm": 0.0,
+  "success": true,
+  "gripper_contacts": [
+   [
+    "box_geom",
+    "fl"
+   ],
+   [
+    "box_geom",
+    "fr"
+   ]
+  ],
+  "cap_collision": false,
+  "condition": "gt_geom_gt_pose",
+  "label": "GT geometry + GT poses",
+  "trial": 5
+ },
+ {
+  "start": [
+   0.25,
+   0.4
+  ],
+  "final_box_mm": [
+   180.0,
+   400.0,
+   41.2
+  ],
+  "placement_err_mm": 0.0,
+  "success": true,
+  "gripper_contacts": [
+   [
+    "box_geom",
+    "fl"
+   ],
+   [
+    "box_geom",
+    "fr"
+   ]
+  ],
+  "cap_collision": false,
+  "condition": "gt_geom_gt_pose",
+  "label": "GT geometry + GT poses",
+  "trial": 6
+ },
+ {
+  "start": [
+   0.75,
+   0.1
+  ],
+  "final_box_mm": [
+   180.0,
+   400.0,
+   41.2
+  ],
+  "placement_err_mm": 0.0,
+  "success": true,
+  "gripper_contacts": [
+   [
+    "box_geom",
+    "fl"
+   ],
+   [
+    "box_geom",
+    "fr"
+   ]
+  ],
+  "cap_collision": false,
+  "condition": "gt_geom_gt_pose",
+  "label": "GT geometry + GT poses",
+  "trial": 7
+ },
+ {
+  "start": [
+   0.2,
+   0.25
+  ],
+  "final_box_mm": [
+   979.6,
+   131.4,
+   42.4
+  ],
+  "placement_err_mm": 843.5,
+  "success": false,
+  "gripper_contacts": [
+   [
+    "cap_geom",
+    "fl"
+   ],
+   [
+    "cap_geom",
+    "fr"
+   ],
+   [
+    "cap_geom",
+    "palm"
+   ]
+  ],
+  "cap_collision": true,
+  "condition": "rec_geom_rec_pose",
+  "label": "Reconstructed geometry + reconstructed poses",
+  "trial": 0
+ },
+ {
+  "start": [
+   0.5,
+   0.1
+  ],
+  "final_box_mm": [
+   979.6,
+   131.4,
+   42.4
+  ],
+  "placement_err_mm": 843.5,
+  "success": false,
+  "gripper_contacts": [
+   [
+    "cap_geom",
+    "fl"
+   ],
+   [
+    "cap_geom",
+    "fr"
+   ],
+   [
+    "cap_geom",
+    "palm"
+   ]
+  ],
+  "cap_collision": true,
+  "condition": "rec_geom_rec_pose",
+  "label": "Reconstructed geometry + reconstructed poses",
+  "trial": 1
+ },
+ {
+  "start": [
+   0.5,
+   0.4
+  ],
+  "final_box_mm": [
+   979.6,
+   131.4,
+   42.4
+  ],
+  "placement_err_mm": 843.5,
+  "success": false,
+  "gripper_contacts": [
+   [
+    "cap_geom",
+    "fl"
+   ],
+   [
+    "cap_geom",
+    "fr"
+   ],
+   [
+    "cap_geom",
+    "palm"
+   ]
+  ],
+  "cap_collision": true,
+  "condition": "rec_geom_rec_pose",
+  "label": "Reconstructed geometry + reconstructed poses",
+  "trial": 2
+ },
+ {
+  "start": [
+   0.8,
+   0.25
+  ],
+  "final_box_mm": [
+   979.6,
+   131.4,
+   42.4
+  ],
+  "placement_err_mm": 843.5,
+  "success": false,
+  "gripper_contacts": [
+   [
+    "cap_geom",
+    "fl"
+   ],
+   [
+    "cap_geom",
+    "fr"
+   ],
+   [
+    "cap_geom",
+    "palm"
+   ]
+  ],
+  "cap_collision": true,
+  "condition": "rec_geom_rec_pose",
+  "label": "Reconstructed geometry + reconstructed poses",
+  "trial": 3
+ },
+ {
+  "start": [
+   0.35,
+   0.15
+  ],
+  "final_box_mm": [
+   979.6,
+   131.4,
+   42.4
+  ],
+  "placement_err_mm": 843.5,
+  "success": false,
+  "gripper_contacts": [
+   [
+    "cap_geom",
+    "fl"
+   ],
+   [
+    "cap_geom",
+    "fr"
+   ],
+   [
+    "cap_geom",
+    "palm"
+   ]
+  ],
+  "cap_collision": true,
+  "condition": "rec_geom_rec_pose",
+  "label": "Reconstructed geometry + reconstructed poses",
+  "trial": 4
+ },
+ {
+  "start": [
+   0.65,
+   0.35
+  ],
+  "final_box_mm": [
+   979.6,
+   131.4,
+   42.4
+  ],
+  "placement_err_mm": 843.5,
+  "success": false,
+  "gripper_contacts": [
+   [
+    "cap_geom",
+    "fl"
+   ],
+   [
+    "cap_geom",
+    "fr"
+   ],
+   [
+    "cap_geom",
+    "palm"
+   ]
+  ],
+  "cap_collision": true,
+  "condition": "rec_geom_rec_pose",
+  "label": "Reconstructed geometry + reconstructed poses",
+  "trial": 5
+ },
+ {
+  "start": [
+   0.25,
+   0.4
+  ],
+  "final_box_mm": [
+   979.6,
+   131.4,
+   42.4
+  ],
+  "placement_err_mm": 843.5,
+  "success": false,
+  "gripper_contacts": [
+   [
+    "cap_geom",
+    "fl"
+   ],
+   [
+    "cap_geom",
+    "fr"
+   ],
+   [
+    "cap_geom",
+    "palm"
+   ]
+  ],
+  "cap_collision": true,
+  "condition": "rec_geom_rec_pose",
+  "label": "Reconstructed geometry + reconstructed poses",
+  "trial": 6
+ },
+ {
+  "start": [
+   0.75,
+   0.1
+  ],
+  "final_box_mm": [
+   979.6,
+   131.4,
+   42.4
+  ],
+  "placement_err_mm": 843.5,
+  "success": false,
+  "gripper_contacts": [
+   [
+    "cap_geom",
+    "fl"
+   ],
+   [
+    "cap_geom",
+    "fr"
+   ],
+   [
+    "cap_geom",
+    "palm"
+   ]
+  ],
+  "cap_collision": true,
+  "condition": "rec_geom_rec_pose",
+  "label": "Reconstructed geometry + reconstructed poses",
+  "trial": 7
+ },
+ {
+  "start": [
+   0.2,
+   0.25
+  ],
+  "final_box_mm": [
+   983.3,
+   135.5,
+   41.2
+  ],
+  "placement_err_mm": 845.8,
+  "success": false,
+  "gripper_contacts": [
+   [
+    "box_geom",
+    "fr"
+   ],
+   [
+    "cap_geom",
+    "fl"
+   ],
+   [
+    "cap_geom",
+    "fr"
+   ]
+  ],
+  "cap_collision": true,
+  "condition": "gt_geom_rec_pose",
+  "label": "GT geometry + reconstructed poses",
+  "trial": 0
+ },
+ {
+  "start": [
+   0.5,
+   0.1
+  ],
+  "final_box_mm": [
+   983.3,
+   135.5,
+   41.2
+  ],
+  "placement_err_mm": 845.8,
+  "success": false,
+  "gripper_contacts": [
+   [
+    "box_geom",
+    "fr"
+   ],
+   [
+    "cap_geom",
+    "fl"
+   ],
+   [
+    "cap_geom",
+    "fr"
+   ]
+  ],
+  "cap_collision": true,
+  "condition": "gt_geom_rec_pose",
+  "label": "GT geometry + reconstructed poses",
+  "trial": 1
+ },
+ {
+  "start": [
+   0.5,
+   0.4
+  ],
+  "final_box_mm": [
+   983.3,
+   135.5,
+   41.2
+  ],
+  "placement_err_mm": 845.8,
+  "success": false,
+  "gripper_contacts": [
+   [
+    "box_geom",
+    "fr"
+   ],
+   [
+    "cap_geom",
+    "fl"
+   ],
+   [
+    "cap_geom",
+    "fr"
+   ]
+  ],
+  "cap_collision": true,
+  "condition": "gt_geom_rec_pose",
+  "label": "GT geometry + reconstructed poses",
+  "trial": 2
+ },
+ {
+  "start": [
+   0.8,
+   0.25
+  ],
+  "final_box_mm": [
+   983.3,
+   135.5,
+   41.2
+  ],
+  "placement_err_mm": 845.8,
+  "success": false,
+  "gripper_contacts": [
+   [
+    "box_geom",
+    "fr"
+   ],
+   [
+    "cap_geom",
+    "fl"
+   ],
+   [
+    "cap_geom",
+    "fr"
+   ]
+  ],
+  "cap_collision": true,
+  "condition": "gt_geom_rec_pose",
+  "label": "GT geometry + reconstructed poses",
+  "trial": 3
+ },
+ {
+  "start": [
+   0.35,
+   0.15
+  ],
+  "final_box_mm": [
+   983.3,
+   135.5,
+   41.2
+  ],
+  "placement_err_mm": 845.8,
+  "success": false,
+  "gripper_contacts": [
+   [
+    "box_geom",
+    "fr"
+   ],
+   [
+    "cap_geom",
+    "fl"
+   ],
+   [
+    "cap_geom",
+    "fr"
+   ]
+  ],
+  "cap_collision": true,
+  "condition": "gt_geom_rec_pose",
+  "label": "GT geometry + reconstructed poses",
+  "trial": 4
+ },
+ {
+  "start": [
+   0.65,
+   0.35
+  ],
+  "final_box_mm": [
+   983.3,
+   135.5,
+   41.2
+  ],
+  "placement_err_mm": 845.8,
+  "success": false,
+  "gripper_contacts": [
+   [
+    "box_geom",
+    "fr"
+   ],
+   [
+    "cap_geom",
+    "fl"
+   ],
+   [
+    "cap_geom",
+    "fr"
+   ]
+  ],
+  "cap_collision": true,
+  "condition": "gt_geom_rec_pose",
+  "label": "GT geometry + reconstructed poses",
+  "trial": 5
+ },
+ {
+  "start": [
+   0.25,
+   0.4
+  ],
+  "final_box_mm": [
+   983.3,
+   135.5,
+   41.2
+  ],
+  "placement_err_mm": 845.8,
+  "success": false,
+  "gripper_contacts": [
+   [
+    "box_geom",
+    "fr"
+   ],
+   [
+    "cap_geom",
+    "fl"
+   ],
+   [
+    "cap_geom",
+    "fr"
+   ]
+  ],
+  "cap_collision": true,
+  "condition": "gt_geom_rec_pose",
+  "label": "GT geometry + reconstructed poses",
+  "trial": 6
+ },
+ {
+  "start": [
+   0.75,
+   0.1
+  ],
+  "final_box_mm": [
+   983.3,
+   135.5,
+   41.2
+  ],
+  "placement_err_mm": 845.8,
+  "success": false,
+  "gripper_contacts": [
+   [
+    "box_geom",
+    "fr"
+   ],
+   [
+    "cap_geom",
+    "fl"
+   ],
+   [
+    "cap_geom",
+    "fr"
+   ]
+  ],
+  "cap_collision": true,
+  "condition": "gt_geom_rec_pose",
+  "label": "GT geometry + reconstructed poses",
+  "trial": 7
+ },
+ {
+  "start": [
+   0.2,
+   0.25
+  ],
+  "final_box_mm": [
+   184.0,
+   399.7,
+   42.4
+  ],
+  "placement_err_mm": 4.0,
+  "success": true,
+  "gripper_contacts": [
+   [
+    "box_geom",
+    "fl"
+   ],
+   [
+    "box_geom",
+    "fr"
+   ],
+   [
+    "box_geom",
+    "palm"
+   ]
+  ],
+  "cap_collision": false,
+  "condition": "rec_geom_gt_pose",
+  "label": "Reconstructed geometry + GT poses",
+  "trial": 0
+ },
+ {
+  "start": [
+   0.5,
+   0.1
+  ],
+  "final_box_mm": [
+   184.0,
+   399.7,
+   42.4
+  ],
+  "placement_err_mm": 4.0,
+  "success": true,
+  "gripper_contacts": [
+   [
+    "box_geom",
+    "fl"
+   ],
+   [
+    "box_geom",
+    "fr"
+   ],
+   [
+    "box_geom",
+    "palm"
+   ]
+  ],
+  "cap_collision": false,
+  "condition": "rec_geom_gt_pose",
+  "label": "Reconstructed geometry + GT poses",
+  "trial": 1
+ },
+ {
+  "start": [
+   0.5,
+   0.4
+  ],
+  "final_box_mm": [
+   184.0,
+   399.7,
+   42.4
+  ],
+  "placement_err_mm": 4.0,
+  "success": true,
+  "gripper_contacts": [
+   [
+    "box_geom",
+    "fl"
+   ],
+   [
+    "box_geom",
+    "fr"
+   ],
+   [
+    "box_geom",
+    "palm"
+   ]
+  ],
+  "cap_collision": false,
+  "condition": "rec_geom_gt_pose",
+  "label": "Reconstructed geometry + GT poses",
+  "trial": 2
+ },
+ {
+  "start": [
+   0.8,
+   0.25
+  ],
+  "final_box_mm": [
+   184.0,
+   399.7,
+   42.4
+  ],
+  "placement_err_mm": 4.0,
+  "success": true,
+  "gripper_contacts": [
+   [
+    "box_geom",
+    "fl"
+   ],
+   [
+    "box_geom",
+    "fr"
+   ],
+   [
+    "box_geom",
+    "palm"
+   ]
+  ],
+  "cap_collision": false,
+  "condition": "rec_geom_gt_pose",
+  "label": "Reconstructed geometry + GT poses",
+  "trial": 3
+ },
+ {
+  "start": [
+   0.35,
+   0.15
+  ],
+  "final_box_mm": [
+   184.0,
+   399.7,
+   42.4
+  ],
+  "placement_err_mm": 4.0,
+  "success": true,
+  "gripper_contacts": [
+   [
+    "box_geom",
+    "fl"
+   ],
+   [
+    "box_geom",
+    "fr"
+   ],
+   [
+    "box_geom",
+    "palm"
+   ]
+  ],
+  "cap_collision": false,
+  "condition": "rec_geom_gt_pose",
+  "label": "Reconstructed geometry + GT poses",
+  "trial": 4
+ },
+ {
+  "start": [
+   0.65,
+   0.35
+  ],
+  "final_box_mm": [
+   184.0,
+   399.7,
+   42.4
+  ],
+  "placement_err_mm": 4.0,
+  "success": true,
+  "gripper_contacts": [
+   [
+    "box_geom",
+    "fl"
+   ],
+   [
+    "box_geom",
+    "fr"
+   ],
+   [
+    "box_geom",
+    "palm"
+   ]
+  ],
+  "cap_collision": false,
+  "condition": "rec_geom_gt_pose",
+  "label": "Reconstructed geometry + GT poses",
+  "trial": 5
+ },
+ {
+  "start": [
+   0.25,
+   0.4
+  ],
+  "final_box_mm": [
+   184.0,
+   399.7,
+   42.4
+  ],
+  "placement_err_mm": 4.0,
+  "success": true,
+  "gripper_contacts": [
+   [
+    "box_geom",
+    "fl"
+   ],
+   [
+    "box_geom",
+    "fr"
+   ],
+   [
+    "box_geom",
+    "palm"
+   ]
+  ],
+  "cap_collision": false,
+  "condition": "rec_geom_gt_pose",
+  "label": "Reconstructed geometry + GT poses",
+  "trial": 6
+ },
+ {
+  "start": [
+   0.75,
+   0.1
+  ],
+  "final_box_mm": [
+   184.0,
+   399.7,
+   42.4
+  ],
+  "placement_err_mm": 4.0,
+  "success": true,
+  "gripper_contacts": [
+   [
+    "box_geom",
+    "fl"
+   ],
+   [
+    "box_geom",
+    "fr"
+   ],
+   [
+    "box_geom",
+    "palm"
+   ]
+  ],
+  "cap_collision": false,
+  "condition": "rec_geom_gt_pose",
+  "label": "Reconstructed geometry + GT poses",
+  "trial": 7
+ },
+ {
+  "start": [
+   0.2,
+   0.25
+  ],
+  "final_box_mm": [
+   1006.1,
+   180.2,
+   42.4
+  ],
+  "placement_err_mm": 854.9,
+  "success": false,
+  "gripper_contacts": [
+   [
+    "box_geom",
+    "fl"
+   ],
+   [
+    "box_geom",
+    "fr"
+   ]
+  ],
+  "cap_collision": false,
+  "condition": "rec_geom_rec_pose_no_cap",
+  "label": "DIAGNOSTIC: reconstructed geometry + poses, cap removed",
+  "trial": 0
+ },
+ {
+  "start": [
+   0.5,
+   0.1
+  ],
+  "final_box_mm": [
+   1006.1,
+   180.2,
+   42.4
+  ],
+  "placement_err_mm": 854.9,
+  "success": false,
+  "gripper_contacts": [
+   [
+    "box_geom",
+    "fl"
+   ],
+   [
+    "box_geom",
+    "fr"
+   ]
+  ],
+  "cap_collision": false,
+  "condition": "rec_geom_rec_pose_no_cap",
+  "label": "DIAGNOSTIC: reconstructed geometry + poses, cap removed",
+  "trial": 1
+ },
+ {
+  "start": [
+   0.5,
+   0.4
+  ],
+  "final_box_mm": [
+   1006.1,
+   180.2,
+   42.4
+  ],
+  "placement_err_mm": 854.9,
+  "success": false,
+  "gripper_contacts": [
+   [
+    "box_geom",
+    "fl"
+   ],
+   [
+    "box_geom",
+    "fr"
+   ]
+  ],
+  "cap_collision": false,
+  "condition": "rec_geom_rec_pose_no_cap",
+  "label": "DIAGNOSTIC: reconstructed geometry + poses, cap removed",
+  "trial": 2
+ },
+ {
+  "start": [
+   0.8,
+   0.25
+  ],
+  "final_box_mm": [
+   1006.1,
+   180.2,
+   42.4
+  ],
+  "placement_err_mm": 854.9,
+  "success": false,
+  "gripper_contacts": [
+   [
+    "box_geom",
+    "fl"
+   ],
+   [
+    "box_geom",
+    "fr"
+   ]
+  ],
+  "cap_collision": false,
+  "condition": "rec_geom_rec_pose_no_cap",
+  "label": "DIAGNOSTIC: reconstructed geometry + poses, cap removed",
+  "trial": 3
+ },
+ {
+  "start": [
+   0.35,
+   0.15
+  ],
+  "final_box_mm": [
+   1006.1,
+   180.2,
+   42.4
+  ],
+  "placement_err_mm": 854.9,
+  "success": false,
+  "gripper_contacts": [
+   [
+    "box_geom",
+    "fl"
+   ],
+   [
+    "box_geom",
+    "fr"
+   ]
+  ],
+  "cap_collision": false,
+  "condition": "rec_geom_rec_pose_no_cap",
+  "label": "DIAGNOSTIC: reconstructed geometry + poses, cap removed",
+  "trial": 4
+ },
+ {
+  "start": [
+   0.65,
+   0.35
+  ],
+  "final_box_mm": [
+   1006.1,
+   180.2,
+   42.4
+  ],
+  "placement_err_mm": 854.9,
+  "success": false,
+  "gripper_contacts": [
+   [
+    "box_geom",
+    "fl"
+   ],
+   [
+    "box_geom",
+    "fr"
+   ]
+  ],
+  "cap_collision": false,
+  "condition": "rec_geom_rec_pose_no_cap",
+  "label": "DIAGNOSTIC: reconstructed geometry + poses, cap removed",
+  "trial": 5
+ },
+ {
+  "start": [
+   0.25,
+   0.4
+  ],
+  "final_box_mm": [
+   1006.1,
+   180.2,
+   42.4
+  ],
+  "placement_err_mm": 854.9,
+  "success": false,
+  "gripper_contacts": [
+   [
+    "box_geom",
+    "fl"
+   ],
+   [
+    "box_geom",
+    "fr"
+   ]
+  ],
+  "cap_collision": false,
+  "condition": "rec_geom_rec_pose_no_cap",
+  "label": "DIAGNOSTIC: reconstructed geometry + poses, cap removed",
+  "trial": 6
+ },
+ {
+  "start": [
+   0.75,
+   0.1
+  ],
+  "final_box_mm": [
+   1006.1,
+   180.2,
+   42.4
+  ],
+  "placement_err_mm": 854.9,
+  "success": false,
+  "gripper_contacts": [
+   [
+    "box_geom",
+    "fl"
+   ],
+   [
+    "box_geom",
+    "fr"
+   ]
+  ],
+  "cap_collision": false,
+  "condition": "rec_geom_rec_pose_no_cap",
+  "label": "DIAGNOSTIC: reconstructed geometry + poses, cap removed",
+  "trial": 7
+ }
+]

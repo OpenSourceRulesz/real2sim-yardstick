@@ -8,27 +8,41 @@ Not another converter. No novelty claims.
 
 We measured a real desk setup by hand (tape dimensions, scale masses,
 long-axis positions), captured one orbit video, ran the open SimFoundry
-converter on it (modified Gemini configuration, labelled in the audit),
+converter on it — **modified/patched configuration**: VLM overridden
+to `gemini-3.5-flash` with a whitelist patch, shipped image model on
+paid billing; label the numbers that way wherever cited —
 froze the output, and scored it against the measurements.
 
 - **Separation:** all 4 scored items found (keyboard, cap, box, bottle),
   no merges or splits. The desk itself was not an object.
-- **Dimensions:** every sorted bounding-box dimension overestimated.
+- **Dimensions:** all sorted bounding-box dimensions were too large
+  for these four items (sorted matching: size mismatch, not proof
+  each physical axis was matched).
   Worst case: a deformable cap reconstructed as a rigid solid,
   172 mm tall vs 57 mm measured — a labelled hard case, not evidence
   about deformable objects generally.
 - **Mass:** keyboard −15%, cap +76%, box +32%, bottle −4% vs measured.
-- **Layout:** object order correct, but long-axis spacings stretched —
-  bottle-to-box span 754 vs 629 mm, about 20% too large, beyond the
-  tape uncertainties. Cause undetermined.
-- **Robot task (sim-only):** the identical open-loop grasp plan succeeds
-  8/8 on the measured layout and fails 0/8 on the reconstructed layout —
-  the grasp point lands 129 mm from the reconstructed box centre and the
-  gripper collides with the oversized cap. One plan, primitive geometry,
+- **Layout:** object order correct, but the bottle-to-box span was
+  about 20% longer in this capture (754 vs 629 mm), beyond the tape
+  reporting-resolution uncertainties (lower bounds on true
+  uncertainty; repeats/instrument accuracy not measured). Cause
+  undetermined; not yet evidence of a general scale error.
+- **Robot task (sim-only):** 8/8 versus 0/8 in this deterministic,
+  simulation-only setup — eight starting poses of one fixed open-loop
+  coordinate plan, not a general success-rate estimate. The full
+  reconstructed scene made the fixed plan fail (grasp point 129 mm
+  from the reconstructed box centre = 126 mm long-axis + 29 mm
+  sideways, sideways reference provisional; gripper collides with the
+  oversized cap). A cause-isolation ablation shows failure follows
+  reconstructed placement, not geometry: measured geometry at
+  reconstructed poses fails 0/8, reconstructed geometry at measured
+  poses succeeds 8/8, and removing the cap still fails — cap
+  collision accompanies, not causes, the miss. Primitive geometry,
   no real-robot claim; closed-loop control could recover.
 
 Full audit: [`reports/ONE_CAPTURE_AUDIT_20261224.md`](reports/ONE_CAPTURE_AUDIT_20261224.md)
 Grasp test: [`reports/GRASP_TEST_20261224.md`](reports/GRASP_TEST_20261224.md)
+Ablation: [`reports/GRASP_ABLATION_20261224.md`](reports/GRASP_ABLATION_20261224.md)
 
 | Measured layout — grasp succeeds | Reconstructed layout — grasp misses, hits cap |
 |---|---|

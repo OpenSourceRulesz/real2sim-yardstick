@@ -1,7 +1,10 @@
 # Local grasp placement test — 2026-12-24 (sim-only)
 
 Question: does the measured reconstruction error change a fixed robot task
-outcome in simulation? No real-robot claim.
+outcome in simulation? No real-robot claim. This is an **open-loop
+coordinate grasp** — grasp coordinates from the measured box centre,
+no perception, no feedback — so the failure wording is: a fixed
+coordinate plan fails in a world that differs from its planning world.
 
 ## Setup (evaluation setup, not frozen converter output)
 - MuJoCo 4.1.0 CPU local, no pod. Same Cartesian gantry gripper, same
@@ -30,11 +33,19 @@ outcome in simulation? No real-robot claim.
   success-rate estimate.
 
 ## Interpretation
-In this simulator setup, the layout stretch + cap height error changed the
-task outcome: identical plan succeeds on measured layout, fails (miss +
-collision) on reconstructed layout. This does not establish real-robot
-behaviour, other controllers (closed-loop/visual servoing could recover),
-or general converter reliability. One capture, one task, primitive geometry.
+**8/8 versus 0/8 in this deterministic, simulation-only setup** — eight
+starting poses of one fixed plan, not a general success-rate estimate.
+The full reconstructed scene caused this fixed plan to fail; do not
+attribute the failure to layout stretch alone: the 129 mm grasp offset
+includes a 29 mm sideways error against a provisional reference, and
+the gripper collides with the oversized cap. Cause isolation
+(`GRASP_ABLATION_20261224.md`, geometry × pose crossed, cap-removed
+diagnostic) separates layout from contact: failure follows
+reconstructed placement, reconstructed geometry at measured poses
+succeeds, and removing the cap still fails. This does not establish
+real-robot behaviour, other controllers (closed-loop/visual servoing
+could recover), or general converter reliability. One capture, one
+task, primitive geometry.
 
 Files: scripts/grasp_test.py, results/grasp_test/results.json,
 grasp_ground_truth.mp4/.gif, grasp_reconstructed.mp4/.gif, *_mid/final.png
