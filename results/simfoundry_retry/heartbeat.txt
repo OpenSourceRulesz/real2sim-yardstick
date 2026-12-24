@@ -233,3 +233,4 @@ install_started pod=q7gg62uvglkmb5 volume=83dob8euon
 2026-12-24T16:35:48Z isaac62_objects_white_mdl_missing_color_override_rerun
 2026-12-24T16:36:33Z poll_isaac62_rerun3_done
 2026-12-24T16:37:10Z isaac62_RTX_render_DONE_orbit52_stills4 pod_1yaljknn627rnw_stopped est_cumulative_7.39
+2026-12-24 cleanup: audit written, 5 exited pods + volume 83dob8euon deleted, API 0 pods/0 volumes billing stopped

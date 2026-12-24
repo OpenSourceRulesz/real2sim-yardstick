@@ -188,3 +188,6 @@ still_front camera framing misses objects; orbit frames show all 5 objects.
 Frames bundle on pod sha256 56633297... (9.4MB, not pulled; subset local).
 Pod stopped EXITED. Est. this pod ~0.42h x $0.59 ~ $0.25; cumulative ~$7.39.
 Visuals: results/simfoundry_retry/visual_record/rtx62/
+
+## Cleanup 2026-12-24 — audit written, volume + exited pods deleted
+One-capture audit reports/ONE_CAPTURE_AUDIT_20261224.md. Local hashes verified (raw c75b0a1c, s13 7a4861dd, s14 fa6b639f), logs/visuals intact, tests 32/32. Deleted 5 exited pods + volume 83dob8euon; API verify 0 pods / 0 volumes, billing stopped. Est cumulative ~$7.39.
