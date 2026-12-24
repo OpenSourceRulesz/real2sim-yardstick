@@ -95,3 +95,46 @@ evaluation setup, not validation of the converter's collision meshes.
 
 Files: `scripts/grasp_ablation.py`, `results/grasp_ablation/`
 (results.json, contact sheet, per-condition png/gif).
+
+## Verification appendix — exact swap, frame, trial evidence
+
+**Narrow conclusion:** In this simulation and fixed open-loop task,
+the reconstructed poses caused failure; reconstructed geometry alone
+did not. This does not establish real-robot impact or generalize
+beyond these objects, starts, and controller.
+
+**Coordinate frame:** desk frame, X = long axis (bottle end → box
+end), Y = across desk, Z = up, desk top z=0, units metres in script /
+mm in tables. GT centres: measured long-axis tape centres, sideways
+photo-estimated provisional. Reconstructed centres: frozen Stage 14
+settled poses, bottle anchored to GT bottle centre, scene-Y mirrored
+into desk frame. Plan grasp point = GT box centre (854, 160 mm);
+place target (180, 400 mm).
+
+**Geometry stayed fixed per comparison (code-verified):**
+`world(geom_src, pose_src)` in `scripts/grasp_ablation.py` builds each
+object as `(pose_src centre, geom_src dims, geom_src mass, geom_src
+shape)` — the pose factor changes centres only, the geometry factor
+changes dims/mass/shape only, nothing else. Exact values (centre mm;
+dims mm; mass kg):
+
+| object | GT centre | rec centre | GT dims / mass | rec dims / mass |
+|---|---|---|---|---|
+| bottle | (225, 110) | (225, 110) anchored | 70×70×203 / 0.5625 | 76×76×222 / 0.54 |
+| keyboard | (457, 410) | (499, 478) | 318×175×48 / 0.8845 | 363×193×73 / 0.75 |
+| cap | (610, 110) | (707, 145) | 254×178×57 / 0.0567 | 325×202×172 / 0.10 |
+| box | (854, 160) | (980, 131) | 172×102×83 / 0.1673 | 202×132×85 / 0.22 |
+
+**Success rule (exact):** final box centre within 25 mm XY of
+(180, 400 mm) **and** final box centre z > 20 mm. Trial-level
+records (40 rows: 5 conditions × 8 starts, each with start, final box
+centre, placement error, success, gripper contacts, cap-collision
+flag): `results/grasp_ablation/results.json`. All 8 starts per
+condition gave identical outcomes (deterministic plan).
+
+**Miss/collision visuals:** mid-task and final PNG + GIF per
+condition in `results/grasp_ablation/` (`ablation_*_mid.png`,
+`ablation_*_final.png`, `ablation_*.gif`), contact sheet above.
+Failed conditions show gripper descending at the planned (854, 160)
+point onto/near the cap while the box sits at ~(980, 131) — a
+129 mm miss (126 long-axis + 29 sideways vs provisional reference).
