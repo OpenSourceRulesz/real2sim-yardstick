@@ -153,3 +153,38 @@ mp4 there locally, gitignored (*.mp4) excluded from push.
 Pod stopped EXITED 16:00Z, volume preserved. H100 ~7.5min ~$0.55; est
 cumulative ~$7.10 under $8.50 cap. No move/repair/rescore; original frozen
 bundle/score untouched.
+
+## RTX driver check 2026-12-24T16:09-16:12Z — BLOCKED host driver 595
+ChatGPT lead: Isaac Sim 5.1 validated driver 580.65.06; R590/595 crashes RTX
+renderer startup; A40 (RTX-capable) preferred over H100 (compute).
+Catalog live: NVIDIA A40 CA-MTL-1 (volume datacenter) LOW, secure $0.59/h,
+cudaVersions only 13.2 available — no 580/CUDA<13.2 host selectable there.
+Existing A40 pod ti2fycmv4v7axj start 400 (host GPU gone). Created A40 pod
+2nlzilb78juo38 on volume 83dob8euon solely to check host driver:
+nvidia-smi = NVIDIA A40, driver 595.112.13, CUDA 13.2. No Xid lines returned
+(container dmesg may be restricted). Per instruction, NO RTX render attempted
+on incompatible driver. Pod stopped EXITED, runtime null, volume preserved.
+Cost ~3min A40 ~$0.03; est cumulative ~$7.13 under $8.50 cap.
+Exact blocker: volume pinned to CA-MTL-1 where A40 hosts run driver 595;
+Isaac 5.1 RTX needs 580-class host. Options: wait/retry for 580 host in
+CA-MTL-1 (catalog CUDA<13.2), copy scene assets to another datacenter with
+580 A40/RTX host (new volume/upload, cost), or accept pyrender textured
+fallback already pushed (da18332). No new visuals this check.
+
+## Update 2026-12-24 — Isaac RTX render via Isaac Sim 6.2 (580-host pivot)
+No RunPod RTX host with CUDA<13.2/driver580 was actually in stock: catalog showed
+RTX 5080 (CUDA 13.0) and RTX 4000 Ada (CUDA 12.8) LOW with no datacenters, all
+create attempts 400 no instances. Pivot (Dallas approved extra cost, allow-all):
+Isaac Sim 6.2.0 is tested on Linux driver 595.58, so rendered on A40 driver
+595.112.13 (pod 1yaljknn627rnw, CA-MTL-1, $0.59/h, no volume) with minimal
+pip install isaacsim[all,extscache]==6.2.0.0 in Python 3.12 venv, frozen
+stage13 USDs + stage14 settled poses copied in (sha-verified bundle).
+Assemble fixes: ClearXformOpOrder + quatd orient precision. OmniGibson MDL
+module missing in Isaac 6.2 -> objects rendered white; render-only per-object
+diffuse color override applied (keyboard black, cap beige, box blue, bottle
+cyan, arm white), floor/light render-only, Franka excluded, no move/repair/
+rescore. Result: 48 orbit frames + 4 stills RTX rendered, orbit mp4 made.
+still_front camera framing misses objects; orbit frames show all 5 objects.
+Frames bundle on pod sha256 56633297... (9.4MB, not pulled; subset local).
+Pod stopped EXITED. Est. this pod ~0.42h x $0.59 ~ $0.25; cumulative ~$7.39.
+Visuals: results/simfoundry_retry/visual_record/rtx62/

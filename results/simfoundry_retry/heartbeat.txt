@@ -200,3 +200,36 @@ install_started pod=q7gg62uvglkmb5 volume=83dob8euon
 2026-12-24T15:59:45Z poll_rtx 7
 2026-12-24T16:00:27Z poll_rtx 8
 2026-12-24T16:00:52Z rtx_render_DONE_textured_fallback 52_frames mp4 pod_stopped est_cumulative_7.10 cap850
+2026-12-24T16:09:29Z rtx_driver_check_start est_cumulative_7.10 cap850 A40_catalog_CA-MTL-1_LOW_cuda13.2_only
+2026-12-24T16:10:46Z rtx_driver_check pod=2nlzilb78juo38 A40 created 0.59h polling_ssh
+2026-12-24T16:11:23Z rtx_driver_check A40 pod=2nlzilb78juo38 driver=595.112.13 cuda13.2 INCOMPATIBLE_isaac5.1_validated_580 no_rtx_attempt pod_stopped_EXITED est_cumulative_7.13 cap850
+2026-12-24T16:12:42Z rtx580_search_start RTX5080_cuda13.0_avail secure0.59 comm0.39 RTX4000Ada_cuda12.8
+2026-12-24T16:12:53Z rtx580_pod_create_attempt RTX5080_secure0.59h est_total_under_1usd
+2026-12-24T16:12:59Z rtx580_5080_no_stock_trying_RTX4000Ada_cuda12.8
+2026-12-24T16:15:10Z rtx580_catalog_recheck_after_2min
+2026-12-24T16:15:20Z rtx580_no_stock_5080_4000ada_create400 pivot_isaac62_on_595_A40_volume est_under_1usd
+2026-12-24T16:15:31Z isaac62_pod_1yaljknn627rnw_A40_CA-MTL-1_0.59h_created
+2026-12-24T16:19:24Z isaac62_install_started_pod_1yaljknn627rnw assets_uploaded
+2026-12-24T16:22:05Z isaac62_bundle_sha_verified_install_running Dallas_allow_all
+2026-12-24T16:22:57Z poll_isaac62 1
+2026-12-24T16:23:50Z poll_isaac62 2
+2026-12-24T16:24:42Z poll_isaac62 3
+2026-12-24T16:25:35Z poll_isaac62 4
+2026-12-24T16:26:28Z poll_isaac62 5
+2026-12-24T16:27:21Z poll_isaac62 6
+2026-12-24T16:27:26Z poll_isaac62_direct
+2026-12-24T16:28:13Z poll_isaac62_install 1
+2026-12-24T16:28:59Z poll_isaac62_install 2
+2026-12-24T16:29:46Z poll_isaac62_install 3
+2026-12-24T16:30:32Z poll_isaac62_install 4
+2026-12-24T16:31:18Z poll_isaac62_install 5
+2026-12-24T16:32:05Z poll_isaac62_install 6
+2026-12-24T16:32:51Z poll_isaac62_install 7
+2026-12-24T16:33:37Z poll_isaac62_install 8
+2026-12-24T16:33:49Z isaac62_black_frames_assemble_xformop_fix_rerun
+2026-12-24T16:34:36Z poll_isaac62_rerun 1
+2026-12-24T16:34:44Z isaac62_quatd_precision_fix_rerun2
+2026-12-24T16:35:30Z poll_isaac62_rerun2 1
+2026-12-24T16:35:48Z isaac62_objects_white_mdl_missing_color_override_rerun
+2026-12-24T16:36:33Z poll_isaac62_rerun3_done
+2026-12-24T16:37:10Z isaac62_RTX_render_DONE_orbit52_stills4 pod_1yaljknn627rnw_stopped est_cumulative_7.39
