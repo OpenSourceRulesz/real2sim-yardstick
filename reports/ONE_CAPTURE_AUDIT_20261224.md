@@ -49,14 +49,19 @@ cap 0.10 vs 0.0567 kg (+76%), box 0.22 vs 0.1673 kg (+32%), bottle
 **Long-axis placement.** Order correct (bottle → keyboard → cap → box);
 spacings stretched: bottle→keyboard +41 mm, keyboard→cap +56 mm,
 cap→box +28 mm; bottle→box span 754 vs 629 mm, **about 20% too large**,
-beyond the tape pair uncertainties (15–24 mm RSS). The cause of the
+beyond the tape pair uncertainties (15–24 mm RSS; these are
+reporting-resolution uncertainties — repeats and instrument accuracy
+were not measured). The cause of the
 long-axis stretch is **undetermined** — scale, detection boxes, and
 bbox padding are hypotheses, not established mechanism. Sideways
 coordinates remain provisional in every graph and table.
 
 There is no ~13 mm dimension error in this score; ±12.7 mm is a
-ground-truth uncertainty (bottle height, hat footprint, keyboard
-centre). The bottle height error (+5.8 mm) sits inside it.
+ground-truth uncertainty applying to the keyboard's long-axis centre
+and to the bottle's height measurement. The bottle height error
+(+5.8 mm) sits inside it. The hat's uncertainties are separate, per
+the manifest: footprint dimensions ±12.7 mm each, height ±3.2 mm,
+long-axis centre ±19 mm.
 
 ## What stages 13/14 and the render do and do not establish
 
