@@ -1,0 +1,434 @@
+[
+ {
+  "world": "ground_truth",
+  "start": [
+   0.2,
+   0.25
+  ],
+  "final_box_mm": [
+   180.0,
+   400.0,
+   41.2
+  ],
+  "placement_err_mm": 0.0,
+  "success": true,
+  "gripper_contacts": [
+   [
+    "",
+    "fl"
+   ],
+   [
+    "",
+    "fr"
+   ]
+  ],
+  "trial": 0
+ },
+ {
+  "world": "ground_truth",
+  "start": [
+   0.5,
+   0.1
+  ],
+  "final_box_mm": [
+   180.0,
+   400.0,
+   41.2
+  ],
+  "placement_err_mm": 0.0,
+  "success": true,
+  "gripper_contacts": [
+   [
+    "",
+    "fl"
+   ],
+   [
+    "",
+    "fr"
+   ]
+  ],
+  "trial": 1
+ },
+ {
+  "world": "ground_truth",
+  "start": [
+   0.5,
+   0.4
+  ],
+  "final_box_mm": [
+   180.0,
+   400.0,
+   41.2
+  ],
+  "placement_err_mm": 0.0,
+  "success": true,
+  "gripper_contacts": [
+   [
+    "",
+    "fl"
+   ],
+   [
+    "",
+    "fr"
+   ]
+  ],
+  "trial": 2
+ },
+ {
+  "world": "ground_truth",
+  "start": [
+   0.8,
+   0.25
+  ],
+  "final_box_mm": [
+   180.0,
+   400.0,
+   41.2
+  ],
+  "placement_err_mm": 0.0,
+  "success": true,
+  "gripper_contacts": [
+   [
+    "",
+    "fl"
+   ],
+   [
+    "",
+    "fr"
+   ]
+  ],
+  "trial": 3
+ },
+ {
+  "world": "ground_truth",
+  "start": [
+   0.35,
+   0.15
+  ],
+  "final_box_mm": [
+   180.0,
+   400.0,
+   41.2
+  ],
+  "placement_err_mm": 0.0,
+  "success": true,
+  "gripper_contacts": [
+   [
+    "",
+    "fl"
+   ],
+   [
+    "",
+    "fr"
+   ]
+  ],
+  "trial": 4
+ },
+ {
+  "world": "ground_truth",
+  "start": [
+   0.65,
+   0.35
+  ],
+  "final_box_mm": [
+   180.0,
+   400.0,
+   41.2
+  ],
+  "placement_err_mm": 0.0,
+  "success": true,
+  "gripper_contacts": [
+   [
+    "",
+    "fl"
+   ],
+   [
+    "",
+    "fr"
+   ]
+  ],
+  "trial": 5
+ },
+ {
+  "world": "ground_truth",
+  "start": [
+   0.25,
+   0.4
+  ],
+  "final_box_mm": [
+   180.0,
+   400.0,
+   41.2
+  ],
+  "placement_err_mm": 0.0,
+  "success": true,
+  "gripper_contacts": [
+   [
+    "",
+    "fl"
+   ],
+   [
+    "",
+    "fr"
+   ]
+  ],
+  "trial": 6
+ },
+ {
+  "world": "ground_truth",
+  "start": [
+   0.75,
+   0.1
+  ],
+  "final_box_mm": [
+   180.0,
+   400.0,
+   41.2
+  ],
+  "placement_err_mm": 0.0,
+  "success": true,
+  "gripper_contacts": [
+   [
+    "",
+    "fl"
+   ],
+   [
+    "",
+    "fr"
+   ]
+  ],
+  "trial": 7
+ },
+ {
+  "world": "reconstructed",
+  "start": [
+   0.2,
+   0.25
+  ],
+  "final_box_mm": [
+   979.6,
+   131.4,
+   42.4
+  ],
+  "placement_err_mm": 843.5,
+  "success": false,
+  "gripper_contacts": [
+   [
+    "",
+    "fl"
+   ],
+   [
+    "",
+    "fr"
+   ],
+   [
+    "",
+    "palm"
+   ]
+  ],
+  "trial": 0
+ },
+ {
+  "world": "reconstructed",
+  "start": [
+   0.5,
+   0.1
+  ],
+  "final_box_mm": [
+   979.6,
+   131.4,
+   42.4
+  ],
+  "placement_err_mm": 843.5,
+  "success": false,
+  "gripper_contacts": [
+   [
+    "",
+    "fl"
+   ],
+   [
+    "",
+    "fr"
+   ],
+   [
+    "",
+    "palm"
+   ]
+  ],
+  "trial": 1
+ },
+ {
+  "world": "reconstructed",
+  "start": [
+   0.5,
+   0.4
+  ],
+  "final_box_mm": [
+   979.6,
+   131.4,
+   42.4
+  ],
+  "placement_err_mm": 843.5,
+  "success": false,
+  "gripper_contacts": [
+   [
+    "",
+    "fl"
+   ],
+   [
+    "",
+    "fr"
+   ],
+   [
+    "",
+    "palm"
+   ]
+  ],
+  "trial": 2
+ },
+ {
+  "world": "reconstructed",
+  "start": [
+   0.8,
+   0.25
+  ],
+  "final_box_mm": [
+   979.6,
+   131.4,
+   42.4
+  ],
+  "placement_err_mm": 843.5,
+  "success": false,
+  "gripper_contacts": [
+   [
+    "",
+    "fl"
+   ],
+   [
+    "",
+    "fr"
+   ],
+   [
+    "",
+    "palm"
+   ]
+  ],
+  "trial": 3
+ },
+ {
+  "world": "reconstructed",
+  "start": [
+   0.35,
+   0.15
+  ],
+  "final_box_mm": [
+   979.6,
+   131.4,
+   42.4
+  ],
+  "placement_err_mm": 843.5,
+  "success": false,
+  "gripper_contacts": [
+   [
+    "",
+    "fl"
+   ],
+   [
+    "",
+    "fr"
+   ],
+   [
+    "",
+    "palm"
+   ]
+  ],
+  "trial": 4
+ },
+ {
+  "world": "reconstructed",
+  "start": [
+   0.65,
+   0.35
+  ],
+  "final_box_mm": [
+   979.6,
+   131.4,
+   42.4
+  ],
+  "placement_err_mm": 843.5,
+  "success": false,
+  "gripper_contacts": [
+   [
+    "",
+    "fl"
+   ],
+   [
+    "",
+    "fr"
+   ],
+   [
+    "",
+    "palm"
+   ]
+  ],
+  "trial": 5
+ },
+ {
+  "world": "reconstructed",
+  "start": [
+   0.25,
+   0.4
+  ],
+  "final_box_mm": [
+   979.6,
+   131.4,
+   42.4
+  ],
+  "placement_err_mm": 843.5,
+  "success": false,
+  "gripper_contacts": [
+   [
+    "",
+    "fl"
+   ],
+   [
+    "",
+    "fr"
+   ],
+   [
+    "",
+    "palm"
+   ]
+  ],
+  "trial": 6
+ },
+ {
+  "world": "reconstructed",
+  "start": [
+   0.75,
+   0.1
+  ],
+  "final_box_mm": [
+   979.6,
+   131.4,
+   42.4
+  ],
+  "placement_err_mm": 843.5,
+  "success": false,
+  "gripper_contacts": [
+   [
+    "",
+    "fl"
+   ],
+   [
+    "",
+    "fr"
+   ],
+   [
+    "",
+    "palm"
+   ]
+  ],
+  "trial": 7
+ }
+]
