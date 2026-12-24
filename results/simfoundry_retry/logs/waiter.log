@@ -1,0 +1,17 @@
+22:54:33Z envs=[2026-12-23T22:22:01Z INSTALL_START] stage=[>>> [simfoundry] install_simfoundry.sh (env: simfoundry)] ca-mtl-1-vast.runpod.net:/runpodfs/networkvolumes/83dob8euon  261G   25G  236G  10% /workspace
+22:58:33Z envs=[2026-12-23T22:22:01Z INSTALL_START] stage=[>>> [simfoundry] install_simfoundry.sh (env: simfoundry)] ca-mtl-1-vast.runpod.net:/runpodfs/networkvolumes/83dob8euon  261G   26G  235G  10% /workspace
+23:02:34Z envs=[2026-12-23T22:22:01Z INSTALL_START] stage=[>>> [simfoundry] install_simfoundry.sh (env: simfoundry)] ca-mtl-1-vast.runpod.net:/runpodfs/networkvolumes/83dob8euon  261G   27G  235G  10% /workspace
+23:06:34Z envs=[2026-12-23T22:22:01Z INSTALL_START] stage=[>>> [simfoundry] install_simfoundry.sh (env: simfoundry)] ca-mtl-1-vast.runpod.net:/runpodfs/networkvolumes/83dob8euon  261G   27G  235G  10% /workspace
+23:10:34Z envs=[2026-12-23T22:22:01Z INSTALL_START] stage=[>>> [simfoundry] install_simfoundry.sh (env: simfoundry)] ca-mtl-1-vast.runpod.net:/runpodfs/networkvolumes/83dob8euon  261G   28G  234G  11% /workspace
+23:14:34Z envs=[2026-12-23T22:22:01Z INSTALL_START] stage=[>>> [simfoundry] install_simfoundry.sh (env: simfoundry)] ca-mtl-1-vast.runpod.net:/runpodfs/networkvolumes/83dob8euon  261G   29G  233G  12% /workspace
+23:18:34Z envs=[2026-12-23T22:22:01Z INSTALL_START] stage=[>>> [simfoundry] install_simfoundry.sh (env: simfoundry)] ca-mtl-1-vast.runpod.net:/runpodfs/networkvolumes/83dob8euon  261G   30G  232G  12% /workspace
+23:22:34Z envs=[2026-12-23T22:22:01Z INSTALL_START] stage=[>>> [simfoundry] install_simfoundry.sh (env: simfoundry)] ca-mtl-1-vast.runpod.net:/runpodfs/networkvolumes/83dob8euon  261G   36G  225G  14% /workspace
+23:26:34Z envs=[2026-12-23T22:22:01Z INSTALL_START] stage=[>>> [simfoundry] install_simfoundry.sh (env: simfoundry)] ca-mtl-1-vast.runpod.net:/runpodfs/networkvolumes/83dob8euon  261G   39G  223G  15% /workspace
+23:30:34Z envs=[2026-12-23T22:22:01Z INSTALL_START] stage=[>>> [simfoundry] install_simfoundry.sh (env: simfoundry)] ca-mtl-1-vast.runpod.net:/runpodfs/networkvolumes/83dob8euon  261G   39G  223G  15% /workspace
+23:34:34Z envs=[2026-12-23T22:22:01Z INSTALL_START] stage=[>>> [simfoundry] install_simfoundry.sh (env: simfoundry)] ca-mtl-1-vast.runpod.net:/runpodfs/networkvolumes/83dob8euon  261G   40G  222G  16% /workspace
+23:38:34Z envs=[2026-12-23T22:22:01Z INSTALL_START] stage=[>>> [simfoundry] install_simfoundry.sh (env: simfoundry)] ca-mtl-1-vast.runpod.net:/runpodfs/networkvolumes/83dob8euon  261G   40G  222G  16% /workspace
+23:42:34Z envs=[2026-12-23T22:22:01Z INSTALL_START] stage=[>>> [simfoundry] install_simfoundry.sh (env: simfoundry)] ca-mtl-1-vast.runpod.net:/runpodfs/networkvolumes/83dob8euon  261G   40G  222G  16% /workspace
+23:46:34Z envs=[2026-12-23T22:22:01Z INSTALL_START] stage=[>>> [simfoundry] install_simfoundry.sh (env: simfoundry)] ca-mtl-1-vast.runpod.net:/runpodfs/networkvolumes/83dob8euon  261G   43G  218G  17% /workspace
+23:50:34Z envs=[AttributeError: 'UnixFileLock' object has no attribute '_context'] stage=[>>> [simfoundry] install_simfoundry.sh (env: simfoundry)] ca-mtl-1-vast.runpod.net:/runpodfs/networkvolumes/83dob8euon  261G   77G  185G  30% /workspace
+ca-mtl-1-vast.runpod.net:/runpodfs/networkvolumes/83dob8euon  261G   87G  175G  34% /workspace
+DONE

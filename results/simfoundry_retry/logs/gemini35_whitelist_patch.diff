@@ -1,0 +1,31 @@
+patched
+ scripts/pipeline/A_reconstruction/stages/5_decompose_scene.py | 1 +
+ simfoundry/models/vlm.py                                      | 4 ++++
+ 2 files changed, 5 insertions(+)
+diff --git a/scripts/pipeline/A_reconstruction/stages/5_decompose_scene.py b/scripts/pipeline/A_reconstruction/stages/5_decompose_scene.py
+index 2bc5167..9d6f079 100644
+--- a/scripts/pipeline/A_reconstruction/stages/5_decompose_scene.py
++++ b/scripts/pipeline/A_reconstruction/stages/5_decompose_scene.py
+@@ -519,6 +519,7 @@ DETECTION_MODELS = {
+     "gemini-3-pro-preview",
+     "gemini-3.1-pro-preview",
+     "gemini-3-flash-preview",
++    "gemini-3.5-flash",
+ }
+ 
+ PDA_GEOMETRIC_BACKENDS = {
+diff --git a/simfoundry/models/vlm.py b/simfoundry/models/vlm.py
+index 1d4c082..a8a123c 100644
+--- a/simfoundry/models/vlm.py
++++ b/simfoundry/models/vlm.py
+@@ -599,6 +599,10 @@ class Gemini(VLM_API):
+             "modalities": ["TEXT"],
+             "max_tokens": 65535,
+         },
++        "gemini-3.5-flash": {
++            "modalities": ["TEXT"],
++            "max_tokens": 65535,
++        },
+         "gemini-3-pro-image": {
+             "modalities": ["TEXT", "IMAGE"],
+             "max_tokens": 32768,

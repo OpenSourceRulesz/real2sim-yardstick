@@ -1,0 +1,86 @@
+{
+ "condition": "a",
+ "desk_dims_m": [
+  0.52,
+  1.02,
+  0.74
+ ],
+ "items": [
+  {
+   "name": "Akai MPK mini keyboard",
+   "dims": [
+    0.181,
+    0.318,
+    0.044
+   ],
+   "mass": 0.75,
+   "x_across": 0.39,
+   "y_along": 0.44,
+   "settled_rss_position": [
+    -0.07000000029802322,
+    0.12999999523162842,
+    0.0219977218657732
+   ],
+   "settled_y_along": 0.4399999997019768,
+   "settled_x_across": 0.3899999952316284,
+   "settled_z_centre": 0.0219977218657732
+  },
+  {
+   "name": "water bottle",
+   "dims": [
+    0.066,
+    0.066,
+    0.203
+   ],
+   "mass": 0.45,
+   "x_across": 0.12,
+   "y_along": 0.22,
+   "settled_rss_position": [
+    -0.28999990224838257,
+    -0.1400015652179718,
+    0.10149763524532318
+   ],
+   "settled_y_along": 0.22000009775161744,
+   "settled_x_across": 0.11999843478202821,
+   "settled_z_centre": 0.10149763524532318
+  },
+  {
+   "name": "hat/cap",
+   "dims": [
+    0.2,
+    0.28,
+    0.09
+   ],
+   "mass": 0.08,
+   "x_across": 0.13,
+   "y_along": 0.6,
+   "settled_rss_position": [
+    0.09000000357627869,
+    -0.12999999523162842,
+    0.04499772563576698
+   ],
+   "settled_y_along": 0.6000000035762787,
+   "settled_x_across": 0.1300000047683716,
+   "settled_z_centre": 0.04499772563576698
+  },
+  {
+   "name": "translucent box",
+   "dims": [
+    0.14,
+    0.2,
+    0.085
+   ],
+   "mass": 0.18,
+   "x_across": 0.12,
+   "y_along": 0.88,
+   "settled_rss_position": [
+    0.3700000047683716,
+    -0.14000000059604645,
+    0.042497724294662476
+   ],
+   "settled_y_along": 0.8800000047683716,
+   "settled_x_across": 0.11999999940395356,
+   "settled_z_centre": 0.042497724294662476
+  }
+ ]
+}

@@ -1,0 +1,109 @@
+Thu Dec 24 05:05:49 UTC 2026
+root         226  0.0  0.0   4752  1972 ?        S    04:41   0:00 bash /workspace/run_pipeline_resume_gemini_paid.sh
+root         512  0.0  0.0 152876 11484 ?        Sl   04:41   0:00 mamba run -n simfoundry python scripts/pipeline/A_reconstruction/run_reconstruction.py --input-mode video --exec-mode mamba --python-bin python --env-simfoundry simfoundry --env-nerfstudio nerfstudio_simfoundry --env-da3 da3 --env-mesh hunyuan --env-b1k simfoundry --stream-5-8 --stream-start-stage 5 --stream-end-stage 8 --skip-successful root_dir=/workspace/SimFoundry/Data scene_name=desk_yardstick_retry s1_video.video_fpath=/workspace/input/desk_yardstick_retry.mp4 -- s3_ground.detection_model=gemini-3.5-flash s3_ground.frame_selection.vlm_model=gemini-3.5-flash s5_scene.detection_model=gemini-3.5-flash s8_pose.front_pick_model=gemini-3.5-flash s11_sim.vlm_model=gemini-3.5-flash s7_mesh.low_vram=false s5_scene.removal_model=gemini-3-pro-image s6_upsample.model=gemini-3-pro-image
+root         517  0.0  0.0  35800 23248 ?        S    04:41   0:00 python scripts/pipeline/A_reconstruction/run_reconstruction.py --input-mode video --exec-mode mamba --python-bin python --env-simfoundry simfoundry --env-nerfstudio nerfstudio_simfoundry --env-da3 da3 --env-mesh hunyuan --env-b1k simfoundry --stream-5-8 --stream-start-stage 5 --stream-end-stage 8 --skip-successful root_dir=/workspace/SimFoundry/Data scene_name=desk_yardstick_retry s1_video.video_fpath=/workspace/input/desk_yardstick_retry.mp4 -- s3_ground.detection_model=gemini-3.5-flash s3_ground.frame_selection.vlm_model=gemini-3.5-flash s5_scene.detection_model=gemini-3.5-flash s8_pose.front_pick_model=gemini-3.5-flash s11_sim.vlm_model=gemini-3.5-flash s7_mesh.low_vram=false s5_scene.removal_model=gemini-3-pro-image s6_upsample.model=gemini-3-pro-image
+root         552  0.0  0.0 152896 11568 ?        Sl   04:41   0:00 mamba run -n simfoundry python scripts/pipeline/A_reconstruction/stages/58_stream_subsequence.py root_dir=/workspace/SimFoundry/Data scene_name=desk_yardstick_retry s1_video.video_fpath=/workspace/input/desk_yardstick_retry.mp4 s3_ground.detection_model=gemini-3.5-flash s3_ground.frame_selection.vlm_model=gemini-3.5-flash s5_scene.detection_model=gemini-3.5-flash s8_pose.front_pick_model=gemini-3.5-flash s11_sim.vlm_model=gemini-3.5-flash s7_mesh.low_vram=false s5_scene.removal_model=gemini-3-pro-image s6_upsample.model=gemini-3-pro-image stream_subseq.start_stage=5 stream_subseq.end_stage=8 stream_subseq.s5_cmd="mamba run -n simfoundry python scripts/pipeline/A_reconstruction/stages/5_decompose_scene.py root_dir=/workspace/SimFoundry/Data scene_name=desk_yardstick_retry s1_video.video_fpath=/workspace/input/desk_yardstick_retry.mp4 s3_ground.detection_model=gemini-3.5-flash s3_ground.frame_selection.vlm_model=gemini-3.5-flash s5_scene.detection_model=gemini-3.5-flash s8_pose.front_pick_model=gemini-3.5-flash s11_sim.vlm_model=gemini-3.5-flash s7_mesh.low_vram=false s5_scene.removal_model=gemini-3-pro-image s6_upsample.model=gemini-3-pro-image" stream_subseq.s6_cmd="mamba run -n simfoundry python scripts/pipeline/A_reconstruction/stages/6_upsample_object_images.py root_dir=/workspace/SimFoundry/Data scene_name=desk_yardstick_retry s1_video.video_fpath=/workspace/input/desk_yardstick_retry.mp4 s3_ground.detection_model=gemini-3.5-flash s3_ground.frame_selection.vlm_model=gemini-3.5-flash s5_scene.detection_model=gemini-3.5-flash s8_pose.front_pick_model=gemini-3.5-flash s11_sim.vlm_model=gemini-3.5-flash s7_mesh.low_vram=false s5_scene.removal_model=gemini-3-pro-image s6_upsample.model=gemini-3-pro-image" stream_subseq.s7_cmd="mamba run -n hunyuan python scripts/pipeline/A_reconstruction/stages/7_generate_object_meshes.py root_dir=/workspace/SimFoundry/Data scene_name=desk_yardstick_retry s1_video.video_fpath=/workspace/input/desk_yardstick_retry.mp4 s3_ground.detection_model=gemini-3.5-flash s3_ground.frame_selection.vlm_model=gemini-3.5-flash s5_scene.detection_model=gemini-3.5-flash s8_pose.front_pick_model=gemini-3.5-flash s11_sim.vlm_model=gemini-3.5-flash s7_mesh.low_vram=false s5_scene.removal_model=gemini-3-pro-image s6_upsample.model=gemini-3-pro-image" stream_subseq.s8_cmd="mamba run -n simfoundry python scripts/pipeline/A_reconstruction/stages/8_match_object_poses.py root_dir=/workspace/SimFoundry/Data scene_name=desk_yardstick_retry s1_video.video_fpath=/workspace/input/desk_yardstick_retry.mp4 s3_ground.detection_model=gemini-3.5-flash s3_ground.frame_selection.vlm_model=gemini-3.5-flash s5_scene.detection_model=gemini-3.5-flash s8_pose.front_pick_model=gemini-3.5-flash s11_sim.vlm_model=gemini-3.5-flash s7_mesh.low_vram=false s5_scene.removal_model=gemini-3-pro-image s6_upsample.model=gemini-3-pro-image"
+root         563  1.2  0.1 15815636 770712 ?     Sl   04:41   0:18 python scripts/pipeline/A_reconstruction/stages/58_stream_subsequence.py root_dir=/workspace/SimFoundry/Data scene_name=desk_yardstick_retry s1_video.video_fpath=/workspace/input/desk_yardstick_retry.mp4 s3_ground.detection_model=gemini-3.5-flash s3_ground.frame_selection.vlm_model=gemini-3.5-flash s5_scene.detection_model=gemini-3.5-flash s8_pose.front_pick_model=gemini-3.5-flash s11_sim.vlm_model=gemini-3.5-flash s7_mesh.low_vram=false s5_scene.removal_model=gemini-3-pro-image s6_upsample.model=gemini-3-pro-image stream_subseq.start_stage=5 stream_subseq.end_stage=8 stream_subseq.s5_cmd="mamba run -n simfoundry python scripts/pipeline/A_reconstruction/stages/5_decompose_scene.py root_dir=/workspace/SimFoundry/Data scene_name=desk_yardstick_retry s1_video.video_fpath=/workspace/input/desk_yardstick_retry.mp4 s3_ground.detection_model=gemini-3.5-flash s3_ground.frame_selection.vlm_model=gemini-3.5-flash s5_scene.detection_model=gemini-3.5-flash s8_pose.front_pick_model=gemini-3.5-flash s11_sim.vlm_model=gemini-3.5-flash s7_mesh.low_vram=false s5_scene.removal_model=gemini-3-pro-image s6_upsample.model=gemini-3-pro-image" stream_subseq.s6_cmd="mamba run -n simfoundry python scripts/pipeline/A_reconstruction/stages/6_upsample_object_images.py root_dir=/workspace/SimFoundry/Data scene_name=desk_yardstick_retry s1_video.video_fpath=/workspace/input/desk_yardstick_retry.mp4 s3_ground.detection_model=gemini-3.5-flash s3_ground.frame_selection.vlm_model=gemini-3.5-flash s5_scene.detection_model=gemini-3.5-flash s8_pose.front_pick_model=gemini-3.5-flash s11_sim.vlm_model=gemini-3.5-flash s7_mesh.low_vram=false s5_scene.removal_model=gemini-3-pro-image s6_upsample.model=gemini-3-pro-image" stream_subseq.s7_cmd="mamba run -n hunyuan python scripts/pipeline/A_reconstruction/stages/7_generate_object_meshes.py root_dir=/workspace/SimFoundry/Data scene_name=desk_yardstick_retry s1_video.video_fpath=/workspace/input/desk_yardstick_retry.mp4 s3_ground.detection_model=gemini-3.5-flash s3_ground.frame_selection.vlm_model=gemini-3.5-flash s5_scene.detection_model=gemini-3.5-flash s8_pose.front_pick_model=gemini-3.5-flash s11_sim.vlm_model=gemini-3.5-flash s7_mesh.low_vram=false s5_scene.removal_model=gemini-3-pro-image s6_upsample.model=gemini-3-pro-image" stream_subseq.s8_cmd="mamba run -n simfoundry python scripts/pipeline/A_reconstruction/stages/8_match_object_poses.py root_dir=/workspace/SimFoundry/Data scene_name=desk_yardstick_retry s1_video.video_fpath=/workspace/input/desk_yardstick_retry.mp4 s3_ground.detection_model=gemini-3.5-flash s3_ground.frame_selection.vlm_model=gemini-3.5-flash s5_scene.detection_model=gemini-3.5-flash s8_pose.front_pick_model=gemini-3.5-flash s11_sim.vlm_model=gemini-3.5-flash s7_mesh.low_vram=false s5_scene.removal_model=gemini-3-pro-image s6_upsample.model=gemini-3-pro-image"
+root        4185  0.0  0.0 152864 11556 ?        Sl   05:02   0:00 mamba run -n hunyuan python scripts/pipeline/A_reconstruction/stages/7_generate_object_meshes.py root_dir=/workspace/SimFoundry/Data scene_name=desk_yardstick_retry s1_video.video_fpath=/workspace/input/desk_yardstick_retry.mp4 s3_ground.detection_model=gemini-3.5-flash s3_ground.frame_selection.vlm_model=gemini-3.5-flash s5_scene.detection_model=gemini-3.5-flash s8_pose.front_pick_model=gemini-3.5-flash s11_sim.vlm_model=gemini-3.5-flash s7_mesh.low_vram=false s5_scene.removal_model=gemini-3-pro-image s6_upsample.model=gemini-3-pro-image s7_mesh.object_indices=[2]
+root        4187  252  1.3 135254456 6918000 ?   Rl   05:02   7:54 python scripts/pipeline/A_reconstruction/stages/7_generate_object_meshes.py root_dir=/workspace/SimFoundry/Data scene_name=desk_yardstick_retry s1_video.video_fpath=/workspace/input/desk_yardstick_retry.mp4 s3_ground.detection_model=gemini-3.5-flash s3_ground.frame_selection.vlm_model=gemini-3.5-flash s5_scene.detection_model=gemini-3.5-flash s8_pose.front_pick_model=gemini-3.5-flash s11_sim.vlm_model=gemini-3.5-flash s7_mesh.low_vram=false s5_scene.removal_model=gemini-3-pro-image s6_upsample.model=gemini-3-pro-image s7_mesh.object_indices=[2]
+---TAIL---
+        234, 240,  40, 152, 238,  96, 139,  23, 116, 181, 162, 239,   9,  37,
+        123,  66,  42,  86, 121, 210,  12,  46,  80,  95, 174,  14, 117, 171,
+        185,  81,  84, 147, 227, 243,  35, 101, 231, 110, 178, 186, 205, 109,
+        142, 112, 188,  79, 114, 132,   6,  29, 107, 165, 179,  15,  57, 130,
+        134, 151, 204, 214, 230, 245, 246,  97, 102, 220, 138,  31,  38,  39,
+        176,  83, 221,  44,  56, 232, 143, 209, 235, 244, 251,  17,  18,  21,
+         89, 180, 206, 169,  34,  47, 194, 213,  24,  33, 175,   5,  26,  65,
+        113, 118,  27,  92, 111,  90,  25,  54,  60, 145,  19,  20,  70,  77,
+        183, 195, 202, 207,  85, 140, 182, 215, 237,  91, 170, 233, 187, 250,
+         72,  64,  76, 208, 189, 177,   7,  93, 133,   8,  51, 216, 100, 212,
+         48, 131,   4, 203,  74, 146, 192,  67, 103, 127,  73, 104, 120, 150,
+         88, 217, 229, 126, 144,   1,  87,  99,  32, 156,  98, 105, 226, 106])
+[register()] sorted scores:tensor([112.6016, 112.6016, 112.5781, 112.5781, 112.5781, 112.5781, 112.5781,
+        112.5703, 112.5625, 112.5625, 112.5625, 112.5625, 112.5625, 112.5625,
+        112.5625, 112.5625, 112.5625, 112.5547, 112.5547, 112.5547, 112.3359,
+        112.2500, 112.2188, 112.2188, 112.2109, 112.1953, 112.1875, 112.1797,
+        112.1641, 112.1641, 112.1562, 112.1484, 112.1406, 112.1094, 112.1094,
+        112.0938, 112.0938, 112.0859, 112.0859, 112.0859, 112.0781, 112.0781,
+        112.0703, 112.0625, 112.0625, 112.0469, 112.0391, 112.0391, 112.0312,
+        112.0234, 112.0234, 112.0078, 112.0078, 111.9766, 111.9609, 111.9609,
+        111.9609, 111.9531, 111.9453, 111.9375, 111.9375, 111.9297, 111.9219,
+        111.9062, 111.8750, 111.8672, 111.8672, 111.8594, 111.8438, 111.8359,
+        111.8203, 111.8203, 111.8125, 111.8125, 111.8125, 111.8125, 111.8047,
+        111.8047, 111.7969, 111.7969, 111.7891, 111.7891, 111.7812, 111.7812,
+        111.7812, 111.7812, 111.7734, 111.7734, 111.7656, 111.7578, 111.7578,
+        111.7500, 111.7500, 111.7422, 111.7344, 111.7344, 111.7266, 111.7266,
+        111.7266, 111.7188, 111.7109, 111.7031, 111.7031, 111.7031, 111.6953,
+        111.6953, 111.6953, 111.6953, 111.6875, 111.6797, 111.6797, 111.6797,
+        111.6719, 111.6641, 111.6641, 111.6641, 111.6641, 111.6641, 111.6562,
+        111.6562, 111.6484, 111.6406, 111.6406, 111.6406, 111.6406, 111.6172,
+        111.6172, 111.6094, 111.6094, 111.6016, 111.6016, 111.6016, 111.5938,
+        111.5938, 111.5938, 111.5938, 111.5938, 111.5859, 111.5859, 111.5859,
+        111.5859, 111.5859, 111.5859, 111.5859, 111.5859, 111.5859, 111.5859,
+        111.5781, 111.5781, 111.5781, 111.5703, 111.5625, 111.5625, 111.5547,
+        111.5547, 111.5469, 111.5469, 111.5391, 111.5391, 111.5391, 111.5312,
+        111.5312, 111.5312, 111.5312, 111.5312, 111.5234, 111.5234, 111.5234,
+        111.5234, 111.5234, 111.5234, 111.5156, 111.5078, 111.5078, 111.5078,
+        111.5078, 111.5000, 111.5000, 111.5000, 111.4922, 111.4922, 111.4922,
+        111.4922, 111.4922, 111.4844, 111.4844, 111.4844, 111.4766, 111.4688,
+        111.4609, 111.4609, 111.4609, 111.4531, 111.4531, 111.4531, 111.4531,
+        111.4531, 111.4531, 111.4531, 111.4531, 111.4453, 111.4375, 111.4375,
+        111.4375, 111.4375, 111.4297, 111.4297, 111.4297, 111.4219, 111.4219,
+        111.4141, 111.4062, 111.4062, 111.4062, 111.3984, 111.3828, 111.3750,
+        111.3750, 111.3672, 111.3594, 111.3594, 111.3594, 111.3516, 111.3516,
+        111.3438, 111.3438, 111.3281, 111.3203, 111.3125, 111.3125, 111.3047,
+        111.2891, 111.2891, 111.2891, 111.2812, 111.2812, 111.2812, 111.2812,
+        111.2734, 111.2734, 111.2734, 111.2656, 111.2656, 111.2578, 111.2578,
+        111.2578, 111.2344, 111.2344, 111.2266, 111.2188, 111.2031, 111.1719])
+Module Utils a0a2b74 load on device 'cuda:0' took 8.62 ms  (cached)
+[2026-12-24 05:05:02][8_match_object_poses.py:893][INFO] - ============================================================
+[2026-12-24 05:05:02][8_match_object_poses.py:894][INFO] - Object pose matching complete!
+[2026-12-24 05:05:02][8_match_object_poses.py:895][INFO] - ============================================================
+num original candidates = 252
+num of pose after clustering: 252
+[2026-12-24 05:05:04][58_stream_subsequence.py:115][INFO] - Stage 8 invocation completed in 2m 27.49s
+Loading pipeline components...:  17%|█▋        | 1/6 [00:27<02:18, 27.60s/it]Loading pipeline components...:  33%|███▎      | 2/6 [00:28<00:48, 12.05s/it]Loading pipeline components...:  83%|████████▎ | 5/6 [00:28<00:03,  3.45s/it]Loading pipeline components...: 100%|██████████| 6/6 [00:29<00:00,  4.95s/it]
+Models Loaded.
+[2026-12-24 05:05:37][7_generate_object_meshes.py:255][INFO] - Discovered 1 mesh jobs
+WARNING: Hunyuan accepts neither shape nor texture argument(s) ['seed'] - dropped from generation_kwargs
+Diffusion Sampling::   0%|          | 0/50 [00:00<?, ?it/s]Diffusion Sampling::   2%|▏         | 1/50 [00:00<00:28,  1.73it/s]Diffusion Sampling::   4%|▍         | 2/50 [00:01<00:25,  1.86it/s]Diffusion Sampling::   6%|▌         | 3/50 [00:01<00:24,  1.90it/s]Diffusion Sampling::   8%|▊         | 4/50 [00:02<00:23,  1.92it/s]Diffusion Sampling::  10%|█         | 5/50 [00:02<00:23,  1.93it/s]Diffusion Sampling::  12%|█▏        | 6/50 [00:03<00:22,  1.94it/s]Diffusion Sampling::  14%|█▍        | 7/50 [00:03<00:22,  1.95it/s]Diffusion Sampling::  16%|█▌        | 8/50 [00:04<00:21,  1.95it/s]Diffusion Sampling::  18%|█▊        | 9/50 [00:04<00:21,  1.95it/s]Diffusion Sampling::  20%|██        | 10/50 [00:05<00:20,  1.95it/s]Diffusion Sampling::  22%|██▏       | 11/50 [00:05<00:19,  1.95it/s]Diffusion Sampling::  24%|██▍       | 12/50 [00:06<00:19,  1.95it/s]Diffusion Sampling::  26%|██▌       | 13/50 [00:06<00:18,  1.95it/s]Diffusion Sampling::  28%|██▊       | 14/50 [00:07<00:18,  1.95it/s]Diffusion Sampling::  30%|███       | 15/50 [00:07<00:17,  1.95it/s]Diffusion Sampling::  32%|███▏      | 16/50 [00:08<00:17,  1.95it/s]Diffusion Sampling::  34%|███▍      | 17/50 [00:08<00:16,  1.95it/s]Diffusion Sampling::  36%|███▌      | 18/50 [00:09<00:16,  1.95it/s]Diffusion Sampling::  38%|███▊      | 19/50 [00:09<00:15,  1.95it/s]Diffusion Sampling::  40%|████      | 20/50 [00:10<00:15,  1.95it/s]Diffusion Sampling::  42%|████▏     | 21/50 [00:10<00:14,  1.95it/s]Diffusion Sampling::  44%|████▍     | 22/50 [00:11<00:14,  1.95it/s]Diffusion Sampling::  46%|████▌     | 23/50 [00:11<00:13,  1.95it/s]---DF---
+ca-mtl-1-vast.runpod.net:/runpodfs/networkvolumes/83dob8euon  261G  173G   89G  67% /workspace
+pipeline_timing.log
+s1_video
+s2_da
+s3_ground
+s4_frame
+s5_scene
+s6_upsample
+s7_mesh
+s8_pose
+streaming_resource_report.json
+2026-12-24 02:57:15 | stage=1b | status=completed | elapsed_s=221.823951 | elapsed=3m 41.82s | Process raw video
+2026-12-24 03:02:24 | stage=1b | status=completed | elapsed_s=216.462227 | elapsed=3m 36.46s | Process raw video
+2026-12-24 03:04:09 | stage=2 | status=completed | elapsed_s=104.886898 | elapsed=1m 44.89s | Run depth backend
+2026-12-24 03:06:15 | stage=3 | status=completed | elapsed_s=125.476892 | elapsed=2m 5.48s | Segment ground plane
+2026-12-24 03:06:41 | stage=4 | status=completed | elapsed_s=25.836912 | elapsed=25.84s | Unify world frame
+2026-12-24 03:08:36 | stage=5 | status=completed | elapsed_s=0.000000 | elapsed=0.00s | Streaming stage 5 cumulative runtime across 0 call(s)
+2026-12-24 03:08:36 | stage=6 | status=completed | elapsed_s=0.000000 | elapsed=0.00s | Streaming stage 6 cumulative runtime across 0 call(s)
+2026-12-24 03:08:36 | stage=7 | status=completed | elapsed_s=0.000000 | elapsed=0.00s | Streaming stage 7 cumulative runtime across 0 call(s)
+2026-12-24 03:08:36 | stage=8 | status=completed | elapsed_s=0.000000 | elapsed=0.00s | Streaming stage 8 cumulative runtime across 0 call(s)
+2026-12-24 03:08:37 | stage=58_WALL | status=completed | elapsed_s=93.330598 | elapsed=1m 33.33s | Streaming stages 5->8 wall time
+2026-12-24 03:14:58 | stage=1b | status=completed | elapsed_s=205.306779 | elapsed=3m 25.31s | Process raw video
+2026-12-24 03:15:46 | stage=2 | status=completed | elapsed_s=47.099759 | elapsed=47.10s | Run depth backend
+2026-12-24 03:17:38 | stage=3 | status=completed | elapsed_s=112.048356 | elapsed=1m 52.05s | Segment ground plane
+2026-12-24 03:18:03 | stage=4 | status=completed | elapsed_s=25.625356 | elapsed=25.63s | Unify world frame
+2026-12-24 03:19:34 | stage=5 | status=completed | elapsed_s=0.000000 | elapsed=0.00s | Streaming stage 5 cumulative runtime across 0 call(s)
+2026-12-24 03:19:34 | stage=6 | status=completed | elapsed_s=0.000000 | elapsed=0.00s | Streaming stage 6 cumulative runtime across 0 call(s)
+2026-12-24 03:19:34 | stage=7 | status=completed | elapsed_s=0.000000 | elapsed=0.00s | Streaming stage 7 cumulative runtime across 0 call(s)
+2026-12-24 03:19:34 | stage=8 | status=completed | elapsed_s=0.000000 | elapsed=0.00s | Streaming stage 8 cumulative runtime across 0 call(s)
+2026-12-24 03:19:34 | stage=58_WALL | status=completed | elapsed_s=69.169565 | elapsed=1m 9.17s | Streaming stages 5->8 wall time
+2026-12-24 03:30:02 | stage=5 | status=completed | elapsed_s=0.000000 | elapsed=0.00s | Streaming stage 5 cumulative runtime across 0 call(s)
+2026-12-24 03:30:02 | stage=6 | status=completed | elapsed_s=0.000000 | elapsed=0.00s | Streaming stage 6 cumulative runtime across 0 call(s)
+2026-12-24 03:30:02 | stage=7 | status=completed | elapsed_s=0.000000 | elapsed=0.00s | Streaming stage 7 cumulative runtime across 0 call(s)
+2026-12-24 03:30:02 | stage=8 | status=completed | elapsed_s=0.000000 | elapsed=0.00s | Streaming stage 8 cumulative runtime across 0 call(s)
+2026-12-24 03:30:02 | stage=58_WALL | status=completed | elapsed_s=573.827913 | elapsed=9m 33.83s | Streaming stages 5->8 wall time
+2026-12-24 03:43:04 | stage=5 | status=completed | elapsed_s=0.000000 | elapsed=0.00s | Streaming stage 5 cumulative runtime across 0 call(s)
+2026-12-24 03:43:04 | stage=6 | status=completed | elapsed_s=0.000000 | elapsed=0.00s | Streaming stage 6 cumulative runtime across 0 call(s)
+2026-12-24 03:43:04 | stage=7 | status=completed | elapsed_s=0.000000 | elapsed=0.00s | Streaming stage 7 cumulative runtime across 0 call(s)
+2026-12-24 03:43:04 | stage=8 | status=completed | elapsed_s=0.000000 | elapsed=0.00s | Streaming stage 8 cumulative runtime across 0 call(s)
+2026-12-24 03:43:04 | stage=58_WALL | status=completed | elapsed_s=588.981646 | elapsed=9m 48.98s | Streaming stages 5->8 wall time

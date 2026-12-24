@@ -1,0 +1,49 @@
+Wed Dec 23 23:56:35 UTC 2026
+root        8035  0.0  0.0   4752  1992 ?        S    23:48   0:00 bash /workspace/fix_install.sh
+root        9358  0.0  0.0   4884  2120 ?        S    23:50   0:00 bash scripts/installation/install_everything.sh --only hunyuan any6d da3
+root        9371  0.0  0.0   5016  2320 ?        S    23:50   0:00 bash /workspace/SimFoundry/scripts/installation/install_hunyuan.sh --project-root /workspace/SimFoundry --env-name hunyuan --default
+---TAIL---
+Linking libnpp-dev-12.3.3.100-0
+Linking libnvfatbin-dev-12.8.90-0
+Linking libcublas-12.8.5.5-h2bcd275_0
+Linking cuda-nvrtc-dev-12.8.93-0
+Linking libcusparse-12.5.8.93-0
+Linking libnvjitlink-dev-12.8.93-1
+Linking cuda-nvvp-12.8.93-0
+warning  libmamba [cuda-nvvp-12.8.93-0] The following files were already present in the environment:
+    - LICENSE
+Linking cuda-command-line-tools-12.8.2-0
+Linking libcublas-dev-12.8.5.5-h2bcd275_0
+Linking libcusolver-11.7.3.90-0
+Linking libcusparse-dev-12.5.8.93-0
+Linking libcusolver-dev-11.7.3.90-0
+Linking ocl-icd-2.3.4-h7cc23a3_2
+Linking binutils_impl_linux-64-2.46.1-default_hfdba357_103
+Linking gcc_impl_linux-64-13.4.0-h649a46b_20
+Linking binutils_linux-64-2.46.1-default_h4852527_103
+Linking gxx_impl_linux-64-13.4.0-h5415f34_20
+Linking gcc_linux-64-13.4.0-h5174b15_28
+Linking gxx_linux-64-13.4.0-hb11295d_28
+Linking cuda-cudart-dev_linux-64-12.8.90-0
+Linking cuda-opencl-12.8.90-0
+Linking cuda-cudart-dev-12.8.90-0
+Linking cuda-opencl-dev-12.8.90-0
+Linking cuda-libraries-12.8.2-0
+Linking cuda-nvcc-impl-12.8.93-0
+Linking libnvjpeg-dev-12.3.5.92-0
+Linking cuda-profiler-api-12.8.90-0
+Linking cuda-nvcc_linux-64-12.8.93-0
+Linking cuda-libraries-dev-12.8.2-0
+Linking cuda-nvcc-12.8.93-0
+Linking cuda-visual-tools-12.8.2-0
+Linking cuda-compiler-12.8.2-0
+Linking cuda-tools-12.8.2-0
+Linking cuda-toolkit-12.8.2-0
+
+Transaction finished
+
+CUDA_HOME=/workspace/miniforge3/envs/hunyuan (nvcc: /workspace/miniforge3/envs/hunyuan/bin/nvcc)
+---DF---
+ca-mtl-1-vast.runpod.net:/runpodfs/networkvolumes/83dob8euon  261G   99G  162G  38% /workspace
+hunyuan
+simfoundry

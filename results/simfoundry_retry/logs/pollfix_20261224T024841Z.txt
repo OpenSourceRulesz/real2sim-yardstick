@@ -1,0 +1,51 @@
+Thu Dec 24 02:48:44 UTC 2026
+root        8035  0.0  0.0   4752  1992 ?        S    Dec23   0:00 bash /workspace/fix_install.sh
+root        9358  0.0  0.0   4884  2120 ?        S    Dec23   0:00 bash scripts/installation/install_everything.sh --only hunyuan any6d da3
+root       12913  0.0  0.0   5016  2312 ?        S    01:26   0:00 bash /workspace/SimFoundry/scripts/installation/install_da3.sh --project-root /workspace/SimFoundry --env-name da3 --default
+---TAIL---
+  adding 'xformers/sparse/utils.py'
+  adding 'xformers/triton/__init__.py'
+  adding 'xformers/triton/importing.py'
+  adding 'xformers/triton/vararg_kernel.py'
+  adding 'xformers-0.0.30+4cf69f0.d20261224.dist-info/licenses/LICENSE'
+  adding 'xformers-0.0.30+4cf69f0.d20261224.dist-info/METADATA'
+  adding 'xformers-0.0.30+4cf69f0.d20261224.dist-info/WHEEL'
+  adding 'xformers-0.0.30+4cf69f0.d20261224.dist-info/top_level.txt'
+  adding 'xformers-0.0.30+4cf69f0.d20261224.dist-info/RECORD'
+  removing build/bdist.linux-x86_64/wheel
+  Building wheel for xformers (setup.py): finished with status 'done'
+  Created wheel for xformers: filename=xformers-0.0.30+4cf69f0.d20261224-cp311-cp311-linux_x86_64.whl size=4384579 sha256=e25d354a478fc665329e545924c38330ffa07ab1146038018741add9b1564beb
+  Stored in directory: /workspace/home/.cache/pip/wheels/ef/d8/b3/72ac1acf2bbbf959bfe4ad6a7ab6a1aeb11a2895d78ef8ab14
+Successfully built xformers
+Installing collected packages: xformers
+  Attempting uninstall: xformers
+    Found existing installation: xformers 0.0.30
+    Uninstalling xformers-0.0.30:
+      Removing file or directory /workspace/miniforge3/envs/da3/lib/python3.11/site-packages/xformers-0.0.30.dist-info/
+      Removing file or directory /workspace/miniforge3/envs/da3/lib/python3.11/site-packages/xformers/
+      Successfully uninstalled xformers-0.0.30
+Successfully installed xformers-0.0.30+4cf69f0.d20261224
+WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+Installed PyTorch, xformers, and CUDA toolkit 12.8 for DA3
+  Running command git clone --filter=blob:none --quiet https://github.com/nerfstudio-project/gsplat.git /tmp/pip-req-build-rfkiqxjh
+  Running command git rev-parse -q --verify 'sha^0b4dddf04cb687367602c01196913cde6a743d70'
+  Running command git fetch -q https://github.com/nerfstudio-project/gsplat.git 0b4dddf04cb687367602c01196913cde6a743d70
+  Running command git checkout -q 0b4dddf04cb687367602c01196913cde6a743d70
+  Running command git submodule update --init --recursive -q
+  DEPRECATION: Building 'gsplat' using the legacy setup.py bdist_wheel mechanism, which will be removed in a future version. pip 25.3 will enforce this behaviour change. A possible replacement is to use the standardized build interface by setting the `--use-pep517` option, (possibly combined with `--no-build-isolation`), or adding a `pyproject.toml` file to the source tree of 'gsplat'. Discussion can be found at https://github.com/pypa/pip/issues/6334
+WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+Installed gsplat for DA3
+WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+Installed pycolmap for DA3
+WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+Installed pybullet for DA3
+  DEPRECATION: Building 'torch_cluster' using the legacy setup.py bdist_wheel mechanism, which will be removed in a future version. pip 25.3 will enforce this behaviour change. A possible replacement is to use the standardized build interface by setting the `--use-pep517` option, (possibly combined with `--no-build-isolation`), or adding a `pyproject.toml` file to the source tree of 'torch_cluster'. Discussion can be found at https://github.com/pypa/pip/issues/6334
+WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+  DEPRECATION: Legacy editable install of simfoundry==0.1.0 from file:///workspace/SimFoundry (setup.py develop) is deprecated. pip 25.3 will enforce this behaviour change. A possible replacement is to add a pyproject.toml or enable --use-pep517, and use setuptools >= 64. If the resulting installation is not behaving as expected, try using --config-settings editable_mode=compat. Please consult the setuptools documentation for more information. Discussion can be found at https://github.com/pypa/pip/issues/11457
+WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+---DF---
+ca-mtl-1-vast.runpod.net:/runpodfs/networkvolumes/83dob8euon  261G  131G  131G  51% /workspace
+any6d
+da3
+hunyuan
+simfoundry

@@ -13,7 +13,7 @@
   ],
   "scene": {
     "support": "desk_001",
-    "capture": "top-down still with tape in frame, then slow orbit video 30-60s, low angles, items unmoved between measuring and video",
+    "capture": "top-down still with tape in frame, then slow orbit video 30-60s, low angles; bottle state differs between still (lying on side) and video (upright, full) - see bottle_pose_for_scoring; tape gaps measured against the video state, nothing moved after video capture",
     "excluded_clutter_declared_before_capture": [
       "robot arms at far end of desk",
       "tape measure (keep for top-down still, remove for orbit or declare excluded)"
@@ -22,48 +22,59 @@
       "desk against wall: no full 360 orbit, wall side occluded",
       "bottle and box are translucent: hard reconstruction cases, labelled as such, not hidden",
       "hat is deformable: dims are as-sits, mass is the firm number",
-      "object positions on desk to be read from top-down photo with tape, provenance estimated-from-photo unless Dallas tapes them"
+      "sideways (x) positions provisional (estimated-from-photo): unavailable for 3D pose-accuracy scoring unless explicitly labelled provisional; long-axis (y) positions measured with stated tape uncertainty",
+      "bottle state mismatch: lying on side in top-down still, upright and full in orbit video; converter scoring uses the video pose, not the still (state change, not measurement noise)"
     ],
     "positions_on_desk_m": {
       "value": {
         "desk_002_akai_mpk_mini": [
           0.41,
-          0.46
+          0.4572
         ],
         "desk_003_water_bottle": [
           0.11,
-          0.19
+          0.2254
         ],
         "desk_004_hat": [
           0.11,
-          0.61
+          0.6096
         ],
         "desk_005_translucent_box": [
           0.16,
-          0.9
+          0.8541
         ]
       },
       "uncertainty": {
         "desk_002_akai_mpk_mini": [
           0.04,
-          0.03
+          0.0127
         ],
         "desk_003_water_bottle": [
           0.03,
-          0.05
+          0.0079
         ],
         "desk_004_hat": [
           0.04,
-          0.05
+          0.019
         ],
         "desk_005_translucent_box": [
           0.03,
-          0.03
+          0.0143
         ]
       },
-      "provenance": "estimated",
+      "provenance": "y measured/computed from Dallas tape nearest-edge gaps; x provisional estimated-from-photo",
       "frame": "origin at desk corner, tape-zero end, left edge in top-down photo; x across width toward keyboard side, y along length toward box end, item centres, metres",
-      "source": "top-down still: y from tape readings, x from centre fraction across desk width; perspective uncertainty included; bottle y covers lying-centre to upright spot"
+      "source": "y: Dallas tape gaps from desk edge to closest item side, centres computed with measured along-desk extents (tape primary); x: provisional centre fraction across desk width from top-down still, QC/cross-check only, not averaged into y",
+      "x_status": "provisional (estimated-from-photo); unavailable for 3D pose-accuracy scoring unless explicitly labelled provisional",
+      "y_status": "measured (nearest-edge tape gaps) / computed centres, tape-only uncertainty",
+      "tape_vs_photo": "tape primary, photo QC only: photo estimates are not averaged into tape centres and photo/tape discrepancies do not widen tape uncertainties",
+      "bottle_pose_for_scoring": "video pose: upright and full, cap on (orbit video). The bottle lies on its side in the top-down still: that is a state mismatch between still and video, not measurement noise. Converter scoring uses the video pose; do not score a video-fed converter against the lying-still pose and do not widen the tape uncertainty to cover the still.",
+      "per_object_provenance": {
+        "desk_002_akai_mpk_mini": "x provisional estimated-from-photo (unavailable for 3D pose-accuracy scoring unless labelled provisional); y measured/computed from tape nearest-edge gap",
+        "desk_005_translucent_box": "x provisional estimated-from-photo (unavailable for 3D pose-accuracy scoring unless labelled provisional); y measured/computed from tape nearest-edge gap",
+        "desk_004_hat": "x provisional estimated-from-photo (unavailable for 3D pose-accuracy scoring unless labelled provisional); y measured/computed from tape nearest-edge gap",
+        "desk_003_water_bottle": "x provisional estimated-from-photo (unavailable for 3D pose-accuracy scoring unless labelled provisional); y measured/computed from tape nearest-edge gap; bottle pose for converter scoring is the upright full video pose, not the lying-still pose (state mismatch, not measurement noise)"
+      }
     },
     "photo_references": {
       "top_down_still_with_tape": "workspace/user/files/EB293B59-BBD8-44F4-9863-1B9C2964E5E1-photo-7531CBCF-EEA5-4233-840C-10EC70241CC5.jpg",
@@ -78,7 +89,12 @@
       "desk mass not measured by design",
       "bottle full and upright in orbit video (Dallas 2026-12-23); cap on in frames; mass as-weighed full",
       "orbit video received 2026-12-23, 101.9 s 1280x720 30fps HEVC, sha256 recorded in scene.capture_video; capture PASS, no reshoot",
-      "positions_on_desk_m estimated from top-down still with stated uncertainties, provenance estimated not measured"
+      "pose uncertainty: Dimensions and masses are measured. Long-axis positions are measured with uncertainty. Sideways positions and some object poses remain provisional.",
+      "along-desk positions resolved 2026-12-23: nearest-edge tape gaps, nothing moved after video capture; centres y keyboard 457.2 mm, bottle 225.4 mm, hat 609.6 mm, box 854.1 mm from left/tape-zero end; see scene.position_measurements_along_desk",
+      "keyboard centre 18.0 in from left = average of 17.75 in (left-gap-derived) and 18.25 in (right-gap-derived centre expressed from the left, not from the right), uncertainty +-0.5 in",
+      "tape primary, photo QC only: photo estimates not averaged into tape centres; photo/tape discrepancies (box ~46 mm) do not widen tape y uncertainties",
+      "bottle state mismatch: lying on side in top-down still, upright and full in orbit video; use the video pose for converter scoring - this is a state change, not measurement noise, and the tape uncertainty is not widened to cover the still",
+      "sideways (x) positions provisional estimated-from-photo: unavailable for 3D pose-accuracy scoring unless explicitly labelled provisional"
     ],
     "capture_video": {
       "path": "workspace/user/media_library/video/2b/2bd97eeae69c213b0f2d824aa67fd4ace680f0fb1f2e7e748e440141685def3f.mp4",
@@ -90,7 +106,80 @@
       "verdict": "PASS - usable capture, no reshoot needed",
       "contact_sheet": "results/desk_capture_20261223/frames/contact_sheet.jpg",
       "assessment": "results/desk_capture_20261223/capture_assessment.json"
-    }
+    },
+    "position_measurements_along_desk": {
+      "date": "2026-12-23",
+      "source": "Dallas chat measurements, inches, along desk length",
+      "provenance": "measured (gaps) / computed (centres)",
+      "axis": "along desk length (manifest y); x across width not measured, provisional",
+      "frame": "left end = tape-zero/robot/bottle end (y=0), right end = box end (y=39.5 in); verified against top-down photo tape readings",
+      "convention": "RESOLVED 2026-12-23: Dallas confirmed nothing moved after the orbit-video capture and each distance is from the desk edge to the item side closest to that edge (nearest-edge gap, not centre)",
+      "tape_vs_photo": "tape primary, photo QC only: photo estimates are not averaged into tape centres and photo/tape discrepancies do not widen tape uncertainties",
+      "raw_in": {
+        "desk_002_akai_mpk_mini": {
+          "from_right_end_in": 15.0,
+          "from_left_end_in": 11.5,
+          "along_desk_extent_in": 12.5
+        },
+        "desk_005_translucent_box": {
+          "from_right_end_in": 2.5,
+          "along_desk_extent_in": 6.75
+        },
+        "desk_004_hat": {
+          "from_right_end_in": 10.5,
+          "along_desk_extent_in": 10.0
+        },
+        "desk_003_water_bottle": {
+          "from_left_end_in": 7.5,
+          "along_desk_extent_in": 2.75
+        }
+      },
+      "consistency_checks": {
+        "keyboard_edge_sum_in": 39.0,
+        "keyboard_desk_length_in": 39.5,
+        "keyboard_discrepancy_in": 0.5,
+        "keyboard_centre_from_left_gap_in": 17.75,
+        "keyboard_centre_from_left_derived_from_right_gap_in": 18.25,
+        "keyboard_centre_averaged_from_left_in": 18.0,
+        "keyboard_centre_uncertainty_in": 0.5,
+        "note": "18.25 in is the right-gap-derived centre expressed from the left end, not a distance from the right end; 17.75 in is the left-gap-derived centre; reported centre is their average, 18.0 in from the left, +-0.5 in. The 0.5 in edge-sum discrepancy (39.0 vs 39.5 in desk) is rounding and/or desk-length rounding.",
+        "photo_qc_only": "keyboard/hat tape centres match photo estimates; box tape 0.854 m vs photo 0.90 m (~46 mm) - photo-estimate discrepancy, tape stands; bottle tape 0.225 m vs photo 0.19 m (~35 mm) - state mismatch (lying in still vs upright full in video), not measurement noise. Photo is QC only: not averaged into tape centres, discrepancies do not widen tape uncertainties."
+      },
+      "uncertainty_basis": "tape-only worst-case linear sums of reporting rounding: gap +-0.25 in (nearest 0.5 in), desk length +-0.25 in for right-gap-derived centres, plus a quarter of the extent reporting increment; keyboard +-0.5 in covers the two-ended 17.75/18.25 in spread. Photo discrepancies excluded by design.",
+      "derived_centre_y_in": {
+        "desk_002_akai_mpk_mini": 18.0,
+        "desk_005_translucent_box": 33.625,
+        "desk_004_hat": 24.0,
+        "desk_003_water_bottle": 8.875
+      },
+      "derived_centre_y_m": {
+        "desk_002_akai_mpk_mini": 0.4572,
+        "desk_005_translucent_box": 0.8541,
+        "desk_004_hat": 0.6096,
+        "desk_003_water_bottle": 0.2254
+      },
+      "derived_centre_y_mm": {
+        "desk_002_akai_mpk_mini": 457.2,
+        "desk_005_translucent_box": 854.1,
+        "desk_004_hat": 609.6,
+        "desk_003_water_bottle": 225.4
+      },
+      "derived_centre_y_uncertainty_in": {
+        "desk_002_akai_mpk_mini": 0.5,
+        "desk_005_translucent_box": 0.5625,
+        "desk_004_hat": 0.75,
+        "desk_003_water_bottle": 0.3125
+      },
+      "derived_centre_y_uncertainty_m": {
+        "desk_002_akai_mpk_mini": 0.0127,
+        "desk_005_translucent_box": 0.0143,
+        "desk_004_hat": 0.019,
+        "desk_003_water_bottle": 0.0079
+      },
+      "applied": "all four centre y values and tape-only y uncertainties updated in positions_on_desk_m; x remains provisional estimated-from-photo"
+    },
+    "pose_uncertainty_summary": "Dimensions and masses are measured. Long-axis positions are measured with uncertainty. Sideways positions and some object poses remain provisional.",
+    "bottle_pose_for_scoring": "video pose: upright and full, cap on (orbit video). The bottle lies on its side in the top-down still: that is a state mismatch between still and video, not measurement noise. Converter scoring uses the video pose; do not score a video-fed converter against the lying-still pose and do not widen the tape uncertainty to cover the still."
   },
   "objects": [
     {

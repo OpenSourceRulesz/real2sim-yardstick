@@ -1,0 +1,72 @@
+Wed Dec 23 23:06:51 UTC 2026
+root         505  0.0  0.0   4752  1948 ?        S    22:22   0:00 bash /workspace/retry_install.sh
+root         518  0.0  0.0   4884  2120 ?        S    22:22   0:00 bash scripts/installation/install_everything.sh --only simfoundry hunyuan any6d da3
+root         531  0.0  0.0   5140  2432 ?        S    22:22   0:00 bash /workspace/SimFoundry/scripts/installation/install_simfoundry.sh --project-root /workspace/SimFoundry --env-name simfoundry --default
+---TAIL---
+changes and commit them, and you can discard any commits you make in this
+state without impacting any branches by switching back to a branch.
+
+If you want to create a new branch to retain commits you create, you may
+do so (now or later) by using -c with the switch command. Example:
+
+  git switch -c <new-branch-name>
+
+Or undo this operation with:
+
+  git switch -
+
+Turn off this advice by setting config variable advice.detachedHead to false
+
+HEAD is now at 9efe5c1 Update README.md
+ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.
+cmeel-boost 1.90.0 requires numpy>=2.0, but you have numpy 1.26.4 which is incompatible.
+opencv-contrib-python 5.1.0.95 requires numpy>=2; python_version >= "3.9", but you have numpy 1.26.4 which is incompatible.
+opencv-python 5.1.0.95 requires numpy>=2; python_version >= "3.9", but you have numpy 1.26.4 which is incompatible.
+opencv-python-headless 5.1.0.95 requires numpy>=2; python_version >= "3.9", but you have numpy 1.26.4 which is incompatible.
+pandas 3.1.2 requires numpy>=2.0.2; python_version < "3.14", but you have numpy 1.26.4 which is incompatible.
+WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+Installed ml-depth-pro
+Cloning into 'Prior-Depth-Anything'...
+Note: switching to '8c029cbca669443fe0bbf8dcefb5f91ad531084d'.
+
+You are in 'detached HEAD' state. You can look around, make experimental
+changes and commit them, and you can discard any commits you make in this
+state without impacting any branches by switching back to a branch.
+
+If you want to create a new branch to retain commits you create, you may
+do so (now or later) by using -c with the switch command. Example:
+
+  git switch -c <new-branch-name>
+
+Or undo this operation with:
+
+  git switch -
+
+Turn off this advice by setting config variable advice.detachedHead to false
+
+HEAD is now at 8c029cb v-1.1
+  DEPRECATION: Legacy editable install of prior_depth_anything==1.0 from file:///workspace/SimFoundry/deps/Prior-Depth-Anything (setup.py develop) is deprecated. pip 25.3 will enforce this behaviour change. A possible replacement is to add a pyproject.toml or enable --use-pep517, and use setuptools >= 64. If the resulting installation is not behaving as expected, try using --config-settings editable_mode=compat. Please consult the setuptools documentation for more information. Discussion can be found at https://github.com/pypa/pip/issues/11457
+ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.
+depth-pro 0.1 requires numpy<2, but you have numpy 2.4.6 which is incompatible.
+WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+Installed Prior Depth Anything
+Cloning into 'Depth-Anything-3'...
+HEAD is now at 3d835ec Update backend dashboard rendering
+  DEPRECATION: Building 'moviepy' using the legacy setup.py bdist_wheel mechanism, which will be removed in a future version. pip 25.3 will enforce this behaviour change. A possible replacement is to use the standardized build interface by setting the `--use-pep517` option, (possibly combined with `--no-build-isolation`), or adding a `pyproject.toml` file to the source tree of 'moviepy'. Discussion can be found at https://github.com/pypa/pip/issues/6334
+ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.
+cmeel-boost 1.90.0 requires numpy>=2.0, but you have numpy 1.26.4 which is incompatible.
+opencv-contrib-python 5.1.0.95 requires numpy>=2; python_version >= "3.9", but you have numpy 1.26.4 which is incompatible.
+opencv-python 5.1.0.95 requires numpy>=2; python_version >= "3.9", but you have numpy 1.26.4 which is incompatible.
+opencv-python-headless 5.1.0.95 requires numpy>=2; python_version >= "3.9", but you have numpy 1.26.4 which is incompatible.
+WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+Installed Depth Anything 3 runtime
+Cloning into 'BEHAVIOR-1K'...
+Updating files:   4% (171/4219)Updating files:   5% (211/4219)Updating files:   6% (254/4219)Updating files:   7% (296/4219)Updating files:   7% (306/4219)Updating files:   8% (338/4219)Updating files:   9% (380/4219)Updating files:  10% (422/4219)Updating files:  11% (465/4219)Updating files:  11% (480/4219)Updating files:  12% (507/4219)Updating files:  13% (549/4219)Updating files:  14% (591/4219)Updating files:  15% (633/4219)Updating files:  15% (670/4219)Updating files:  16% (676/4219)Updating files:  17% (718/4219)Updating files:  18% (760/4219)Updating files:  18% (797/4219)Updating files:  19% (802/4219)Updating files:  20% (844/4219)Updating files:  21% (886/4219)Updating files:  22% (929/4219)Updating files:  23% (971/4219)Updating files:  24% (1013/4219)Updating files:  24% (1033/4219)Updating files:  25% (1055/4219)Updating files:  26% (1097/4219)Updating files:  27% (1140/4219)Updating files:  28% (1182/4219)Updating files:  29% (1224/4219)Updating files:  29% (1265/4219)Updating files:  30% (1266/4219)Updating files:  31% (1308/4219)Updating files:  32% (1351/4219)Updating files:  33% (1393/4219)Updating files:  34% (1435/4219)Updating files:  35% (1477/4219)Updating files:  35% (1496/4219)Updating files:  36% (1519/4219)Updating files:  37% (1562/4219)Updating files:  38% (1604/4219)Updating files:  38% (1639/4219)Updating files:  39% (1646/4219)Updating files:  40% (1688/4219)Updating files:  41% (1730/4219)Updating files:  42% (1772/4219)Updating files:  43% (1815/4219)Updating files:  43% (1844/4219)Updating files:  44% (1857/4219)Updating files:  45% (1899/4219)Updating files:  46% (1941/4219)Updating files:  47% (1983/4219)Updating files:  48% (2026/4219)Updating files:  49% (2068/4219)Updating files:  49% (2077/4219)Updating files:  50% (2110/4219)Updating files:  51% (2152/4219)Updating files:  52% (2194/4219)Updating files:  53% (2237/4219)Updating files:  54% (2279/4219)Updating files:  54% (2296/4219)Updating files:  55% (2321/4219)Updating files:  56% (2363/4219)Updating files:  57% (2405/4219)Updating files:  58% (2448/4219)Updating files:  58% (2461/4219)Updating files:  59% (2490/4219)Updating files:  60% (2532/4219)Updating files:  61% (2574/4219)Updating files:  61% (2614/4219)Updating files:  62% (2616/4219)Updating files:  63% (2658/4219)Updating files:  64% (2701/4219)Updating files:  65% (2743/4219)Updating files:  65% (2761/4219)---DF---
+ca-mtl-1-vast.runpod.net:/runpodfs/networkvolumes/83dob8euon  261G   28G  234G  11% /workspace
+simfoundry
+2026-12-23T22:22:01Z INSTALL_START
+2026-12-23T22:22:02Z INSTALL_ENVS_START core
+ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.
+ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.
+ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.

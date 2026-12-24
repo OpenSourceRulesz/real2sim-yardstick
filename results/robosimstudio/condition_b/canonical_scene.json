@@ -1,0 +1,49 @@
+{
+ "objects": [
+  {
+   "object_id": "desk_001",
+   "dimensions_m": [
+    0.4953,
+    1.0033,
+    0.7493
+   ],
+   "mass_kg": null
+  },
+  {
+   "object_id": "desk_002_akai_mpk_mini",
+   "dimensions_m": [
+    0.174625,
+    0.3175,
+    0.04826
+   ],
+   "mass_kg": 0.884505
+  },
+  {
+   "object_id": "desk_003_water_bottle",
+   "dimensions_m": [
+    0.06985,
+    0.06985,
+    0.2032
+   ],
+   "mass_kg": 0.562455
+  },
+  {
+   "object_id": "desk_004_hat",
+   "dimensions_m": [
+    0.1778,
+    0.254,
+    0.05715
+   ],
+   "mass_kg": 0.056699
+  },
+  {
+   "object_id": "desk_005_translucent_box",
+   "dimensions_m": [
+    0.1016,
+    0.17145,
+    0.08255
+   ],
+   "mass_kg": 0.167262
+  }
+ ]
+}

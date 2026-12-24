@@ -1,0 +1,67 @@
+Thu Dec 24 02:57:49 UTC 2026
+---TAIL---
+frame_0132.png
+frame_0133.png
+frame_0134.png
+frame_0135.png
+frame_0136.png
+frame_0137.png
+frame_0138.png
+frame_0139.png
+frame_0140.png
+frame_0141.png
+frame_0142.png
+frame_0143.png
+frame_0144.png
+frame_0145.png
+frame_0146.png
+frame_0147.png
+frame_0148.png
+frame_0149.png
+frame_0150.png
+frame_0151.png
+frame_0152.png
+frame_0153.png
+frame_0154.png
+frame_0155.png
+frame_0156.png
+frame_0157.png
+frame_0158.png
+frame_0159.png
+frame_0160.png
+frame_0161.png
+frame_0162.png
+frame_0163.png
+frame_0164.png
+frame_0165.png
+frame_0166.png
+frame_0167.png
+frame_0168.png
+frame_0169.png
+frame_0170.png
+frame_0171.png
+frame_0172.png
+frame_0173.png
+frame_0174.png
+frame_0175.png
+frame_0176.png
+frame_0177.png
+frame_0178.png
+frame_0179.png
+frame_0180.png
+frame_0181.png
+frame_0182.png
+frame_0183.png
+frame_0184.png
+frame_0185.png
+frame_0186.png
+frame_0187.png
+frame_0188.png
+frame_0189.png
+ca-mtl-1-vast.runpod.net:/runpodfs/networkvolumes/83dob8euon  261G  143G  119G  55% /workspace
+2026-12-24T02:57:26Z PIPELINE_DONE rc=1
+---DF---
+ca-mtl-1-vast.runpod.net:/runpodfs/networkvolumes/83dob8euon  261G  143G  119G  55% /workspace
+pipeline_timing.log
+s1_video
+2026-12-24 02:57:15 | stage=1b | status=completed | elapsed_s=221.823951 | elapsed=3m 41.82s | Process raw video

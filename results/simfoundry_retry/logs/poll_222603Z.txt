@@ -1,0 +1,7 @@
+LOG /workspace/logs/install_20261223T222201Z.log
+2026-12-23T22:22:01Z INSTALL_START
+2026-12-23T22:22:02Z INSTALL_ENVS_START core
+>>> [simfoundry] install_simfoundry.sh (env: simfoundry)
+
+Installing PyTorch and torch-cluster
+ca-mtl-1-vast.runpod.net:/runpodfs/networkvolumes/83dob8euon  261G  3.0G  258G   2% /workspace

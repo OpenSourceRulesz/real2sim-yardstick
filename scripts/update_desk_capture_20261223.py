@@ -6,12 +6,17 @@ Video inspected 2026-12-23: ffprobe + sandboxed ffmpeg contact sheet
 1 per 8.5 s) + blurdetect at 1 fps. Bottle full + upright per Dallas
 message and visible in frames; tape removed; box fully on desk.
 
-Positions: estimated from top-down still. y anchored to tape readings
-along desk (box centre ~35.3 in, hat ~24 in, keyboard ~18 in, bottle
-lying centre ~8.3 in from tape-zero end); x from item-centre fraction
-across desk width in photo (keyboard x capped by flush right edge).
-Perspective/rounded corners/occluded end => generous uncertainties.
-Provenance estimated, not measured.
+Positions: provisional estimates from top-down still (photo QC only).
+Tape is primary for long-axis (y) positions and supersedes these via
+scripts/ingest_desk_positions_20261223.py (run it after this script);
+photo estimates are never averaged into tape centres. Sideways (x)
+positions remain provisional: unavailable for 3D pose-accuracy
+scoring unless explicitly labelled provisional. Bottle state
+mismatch: lying on side in the still, upright and full in the video
+- a state change, not measurement noise; converter scoring uses the
+video pose. Dimensions and masses are measured. Long-axis positions
+are measured with uncertainty. Sideways positions and some object
+poses remain provisional.
 
 Usage: python3 scripts/update_desk_capture_20261223.py
 """
@@ -50,10 +55,10 @@ ASSESSMENT = {
              "ffmpeg blurdetect mean 7.15 at 1 fps (reported, not "
              "thresholded). No sampled frame unusable."),
     "protocol_compliance": [
-        "bottle upright in video (was on side in top-down still), full per Dallas",
+        "bottle upright and full in video, lying on side in top-down still: state mismatch, not measurement noise; converter scoring uses the video pose",
         "tape removed for orbit",
         "box fully on desk, contents inside",
-        "items otherwise unmoved vs top-down still",
+        "other items unmoved vs top-down still (bottle state change excepted, above)",
         "duration 101.9 s, longer than 30-60 s ask (more coverage, no harm)",
     ],
     "verdict": "PASS - usable capture, no reshoot needed",
@@ -79,7 +84,7 @@ def main():
     scene["positions_on_desk_m"] = {
         "value": {k: v[0] for k, v in POSITIONS.items()},
         "uncertainty": {k: v[1] for k, v in POSITIONS.items()},
-        "provenance": "estimated",
+        "provenance": "provisional estimated-from-photo (photo QC only; tape y supersedes)",
         "frame": ("origin at desk corner, tape-zero end, left edge in "
                   "top-down photo; x across width toward keyboard side, "
                   "y along length toward box end, item centres, metres"),
@@ -93,7 +98,7 @@ def main():
     notes += [
         "bottle full and upright in orbit video (Dallas 2026-12-23); cap on in frames; mass as-weighed full",
         "orbit video received 2026-12-23, 101.9 s 1280x720 30fps HEVC, sha256 recorded in scene.capture_video; capture PASS, no reshoot",
-        "positions_on_desk_m estimated from top-down still with stated uncertainties, provenance estimated not measured",
+        "positions_on_desk_m provisional from top-down still (photo QC only); tape y supersedes via ingest_desk_positions_20261223.py, x provisional/unavailable for 3D pose-accuracy scoring unless labelled provisional",
     ]
     scene["measurement_notes"] = notes
     for obj in manifest["objects"]:

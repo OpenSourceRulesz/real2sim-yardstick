@@ -27,3 +27,15 @@ results/stage5_controls/*_stdout.log
 *.mp4
 *.mov
 results/desk_capture_20261223/blurdetect.log
+
+# SimFoundry raw bundles / extracted scenes / cloned upstream (hashes kept)
+results/simfoundry/
+results/simfoundry_retry/partial_outputs/*.tgz
+results/simfoundry_retry/raw_output/*.tgz
+results/simfoundry_retry/raw_output/extracted/
+results/simfoundry_retry/stage13_usd/*.tgz
+results/simfoundry_retry/visual_record/work/
+# Raw desk frames + COLMAP database (derived summaries kept)
+results/desk_converter_20261223/frames/
+results/desk_converter_20261223/colmap.db
+*.tgz

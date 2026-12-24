@@ -1,0 +1,1049 @@
+2026-12-24T14:57:18Z STAGE14_START log=/workspace/logs/stage14_20261224T145718Z.log pod=ti2fycmv4v7axj scene=desk_yardstick_retry capture_image=false headless_rtx_excluded
+apt_rc=0
+head=9e34ebefcd020583fbb755a8b57268dce78eca26
+ M scripts/pipeline/A_reconstruction/stages/5_decompose_scene.py
+ M simfoundry/models/vlm.py
+ M simfoundry/utils/og_asset_import.py
+50:excluded = ["omni.hydra.rtx", "omni.rtx.settings.core", "omni.rtx.window.settings"]
+159:    config_kwargs = {"headless": gm.HEADLESS or bool(gm.REMOTE_STREAMING), "multi_gpu": False, "disable_viewport_updates": True}  # STAGE13FIX
+DISPLAY=:99
+2026-12-24T14:57:21Z STAGE14_PIPELINE_START
+/workspace/miniforge3/envs/simfoundry/lib/python3.11/site-packages/requests/__init__.py:113: RequestsDependencyWarning: urllib3 (2.8.1) or chardet (7.7.0)/charset_normalizer (3.3.2) doesn't match a supported version!
+  warnings.warn(
+[2026-12-24 14:58:23][simulator.py:154][INFO] - ----- Starting OmniGibson. This will take 10-30 seconds... -----
+Starting kit application with the following args:  ['/workspace/miniforge3/envs/simfoundry/lib/python3.11/site-packages/isaacsim/exts/isaacsim.simulation_app/isaacsim/simulation_app/simulation_app.py', '/workspace/miniforge3/envs/simfoundry/lib/python3.11/site-packages/isaacsim/apps/omnigibson_5_1_0.kit', '--/app/tokens/exe-path=/workspace/miniforge3/envs/simfoundry/lib/python3.11/site-packages/isaacsim/kit', '--/persistent/app/viewport/displayOptions=3094', '--/rtx/materialDb/syncLoads=True', '--/rtx/hydra/materialSyncLoads=True', '--/omni.kit.plugin/syncUsdLoads=True', '--/app/renderer/resolution/width=1280', '--/app/renderer/resolution/height=720', '--/app/window/width=1440', '--/app/window/height=900', '--/renderer/multiGpu/enabled=False', '--/app/fastShutdown=True', '--/app/installSignalHandlers=0', '--ext-folder', '/workspace/miniforge3/envs/simfoundry/lib/python3.11/site-packages/isaacsim/exts', '--ext-folder', '/workspace/miniforge3/envs/simfoundry/lib/python3.11/site-packages/isaacsim/apps', '--/physics/cudaDevice=0', '--/plugins/carb.tasking.plugin/threadCount=32', '--/plugins/omni.tbb.globalcontrol/maxThreadCount=32', '--no-window', '--/app/window/hideUi=1', '--allow-root']
+Passing the following args to the base kit application:  ['root_dir=/workspace/SimFoundry/Data', 'scene_name=desk_yardstick_retry', 's1_video.video_fpath=/workspace/input/desk_yardstick_retry.mp4', 's3_ground.detection_model=gemini-3.5-flash', 's3_ground.frame_selection.vlm_model=gemini-3.5-flash', 's5_scene.detection_model=gemini-3.5-flash', 's8_pose.front_pick_model=gemini-3.5-flash', 's11_sim.vlm_model=gemini-3.5-flash', 's7_mesh.low_vram=false', 's5_scene.removal_model=gemini-3-pro-image', 's6_upsample.model=gemini-3-pro-image', 's14_og.capture_image=false', '--portable-root', '/workspace/SimFoundry/deps/BEHAVIOR-1K/OmniGibson/appdata/local', '--/app/tokens/omni_global_cache=/workspace/SimFoundry/deps/BEHAVIOR-1K/OmniGibson/appdata/global/cache', '--/app/tokens/omni_global_data=/workspace/SimFoundry/deps/BEHAVIOR-1K/OmniGibson/appdata/global/data']
+[2026-12-24 14:58:31][selector_events.py:54][DEBUG] - Using selector: EpollSelector
+[Info] [carb] Logging to file: /workspace/SimFoundry/deps/BEHAVIOR-1K/OmniGibson/appdata/local/logs/Kit/OmniGibson/3.8/kit_20261224_145824.log
+2026-12-24T14:58:24Z [11ms] [Warning] [carb.crashreporter-breakpad.plugin] [previous crash] preventing upload of minidump due to user opt-out: '/workspace/SimFoundry/deps/BEHAVIOR-1K/OmniGibson/appdata/local/data/Kit/OmniGibson/3.8/ce7a33c5-b42e-423b-5383c19c-76152d3a.dmp'
+2026-12-24T14:58:24Z [15ms] [Warning] [carb.crashreporter-breakpad.plugin] [previous crash] preventing upload of minidump due to user opt-out: '/workspace/SimFoundry/deps/BEHAVIOR-1K/OmniGibson/appdata/local/data/Kit/OmniGibson/3.8/1b4873d7-b868-4568-0b534098-b0e32eeb.dmp'
+2026-12-24T14:58:24Z [19ms] [Warning] [carb.crashreporter-breakpad.plugin] [previous crash] preventing upload of minidump due to user opt-out: '/workspace/SimFoundry/deps/BEHAVIOR-1K/OmniGibson/appdata/local/data/Kit/OmniGibson/3.8/fa85e882-d720-403d-9943a588-65c0e02d.dmp'
+[0.722s] [ext: omni.kit.async_engine-0.0.3] startup
+[7.272s] [ext: omni.metrics.core-0.0.3] startup
+[7.276s] [ext: omni.client.lib-1.1.0] startup
+[7.341s] [ext: omni.blobkey-1.1.2] startup
+[7.345s] [ext: omni.stats-1.0.1] startup
+[7.356s] [ext: omni.datastore-0.0.0] startup
+[7.385s] [ext: omni.client-1.3.0] startup
+[7.423s] [ext: omni.ujitso.default-1.0.0] startup
+[7.434s] [ext: omni.hsscclient-1.1.2] startup
+[7.475s] [ext: omni.gpu_foundation.shadercache.vulkan-1.0.0] startup
+[7.499s] [ext: omni.assets.plugins-0.0.0] startup
+[7.511s] [ext: omni.gpu_foundation-0.0.0] startup
+[7.567s] [ext: carb.windowing.plugins-1.0.0] startup
+[7.658s] [ext: omni.kit.renderer.init-0.0.0] startup
+
+|---------------------------------------------------------------------------------------------|
+| Driver Version: 595.112.13    | Graphics API: Vulkan
+|=============================================================================================|
+| GPU | Name                             | Active | LDA | GPU Memory | Vendor-ID | LUID       |
+|     |                                  |        |     |            | Device-ID | UUID       |
+|     |                                  |        |     |            | Bus-ID    |            |
+|---------------------------------------------------------------------------------------------|
+| 0   | NVIDIA A40                       | Yes: 0 |     | 46068   MB | 10de      | 0          |
+|     |                                  |        |     |            | 2235      | 9c5c7e84.. |
+|     |                                  |        |     |            | 52        |            |
+|=============================================================================================|
+| OS: 24.04.5 LTS (Noble Numbat) ubuntu, Version: 24.04.5, Kernel: 6.8.0-149-generic
+| XServer Vendor: The X.Org Foundation, XServer Version: 12101011 (1.21.1.11)
+| Processor: Intel(R) Xeon(R) Gold 6342 CPU @ 2.80GHz
+| Bare Metal Cores: 48 | Bare Metal Logical Cores: 96
+| Core Usage Quota: 7.65
+|---------------------------------------------------------------------------------------------|
+| Total Memory (MB): 47683 | Free Memory: 43160
+| Total Page/Swap (MB): 0 | Free Page/Swap: 0
+|---------------------------------------------------------------------------------------------|
+2026-12-24T14:58:35Z [10,339ms] [Warning] [gpu.foundation.plugin] ECC is enabled on physical device 0
+2026-12-24T14:58:35Z [10,342ms] [Warning] [gpu.foundation.plugin] IOMMU is enabled.
+[10.680s] [ext: omni.materialx.libs-1.0.7] startup
+[10.714s] [ext: omni.kit.telemetry-0.5.2] startup
+[10.818s] [ext: omni.usd.config-1.0.6] startup
+[10.982s] [ext: omni.gpucompute.plugins-0.0.0] startup
+[10.988s] [ext: omni.usd.libs-1.0.1] startup
+[11.441s] [ext: omni.kit.loop-isaac-1.3.7] startup
+[11.456s] [ext: omni.kit.test-2.0.1] startup
+[11.531s] [ext: omni.mdl-56.0.3] startup
+[11.624s] [ext: omni.iray.libs-0.0.0] startup
+[11.652s] [ext: omni.mdl.neuraylib-0.2.12] startup
+[11.691s] [ext: omni.kit.usd.mdl-1.1.5] startup
+[12.013s] [ext: omni.kit.pipapi-0.0.0] startup
+[12.021s] [ext: omni.appwindow-1.1.10] startup
+[12.035s] [ext: omni.kit.renderer.core-1.1.0] startup
+[12.289s] [ext: omni.kit.renderer.capture-0.0.0] startup
+[12.321s] [ext: omni.kit.renderer.imgui-2.0.5] startup
+[13.048s] [ext: omni.ui-2.27.1] startup
+[13.094s] [ext: omni.kit.mainwindow-1.0.3] startup
+[13.107s] [ext: carb.audio-0.1.0] startup
+[13.130s] [ext: omni.uiaudio-1.0.0] startup
+[13.141s] [ext: omni.kit.uiapp-0.0.0] startup
+[13.141s] [ext: omni.usd.schema.metrics.assembler-107.3.1] startup
+[13.168s] [ext: omni.usd.schema.audio-0.0.0] startup
+[13.191s] [ext: omni.usd.schema.geospatial-0.0.0] startup
+[13.213s] [ext: omni.usd.schema.semantics-0.0.0] startup
+[13.233s] [ext: omni.usd.schema.anim-0.0.0] startup
+[13.326s] [ext: usdrt.scenegraph-7.6.1] startup
+[13.471s] [ext: omni.kit.audiodeviceenum-1.0.2] startup
+[13.483s] [ext: omni.usd_resolver-1.0.0] startup
+[13.516s] [ext: omni.graph.exec-0.9.6] startup
+[13.520s] [ext: omni.kit.actions.core-1.0.0] startup
+[13.536s] [ext: omni.kit.exec.core-0.13.4] startup
+[13.551s] [ext: omni.kit.commands-1.4.10] startup
+[13.588s] [ext: omni.resourcemonitor-107.0.1] startup
+[13.605s] [ext: omni.usd.core-1.5.3] startup
+[13.615s] [ext: omni.activity.core-1.0.3] startup
+[13.624s] [ext: omni.kit.window.popup_dialog-2.0.24] startup
+[13.653s] [ext: omni.hydra.usdrt_delegate-7.5.1] startup
+[13.685s] [ext: omni.kit.widget.nucleus_connector-2.0.1] startup
+[13.702s] [ext: omni.timeline-1.0.14] startup
+[13.712s] [ext: omni.kit.usd_undo-0.1.8] startup
+[13.717s] [ext: omni.hydra.scene_delegate-0.3.4] startup
+[13.735s] [ext: omni.usd-1.13.10] startup
+[13.938s] [ext: omni.kit.asset_converter-5.0.17] startup
+[13.998s] [ext: omni.anim.navigation.schema-107.3.3] startup
+[14.020s] [ext: omni.usd.schema.isaac-3.0.5] startup
+[14.020s] [ext: omni.anim.graph.schema-107.3.3] startup
+[14.055s] [ext: omni.usd.schema.omnigraph-1.0.0] startup
+[14.092s] [ext: omni.usd.schema.render_settings.rtx-0.0.0] startup
+[14.101s] [ext: omni.usd.schema.omni_lens_distortion-0.0.0] startup
+[14.108s] [ext: omni.usd.schema.omni_sensors-0.0.0] startup
+[14.114s] [ext: omni.usd.schema.physx-107.3.26] startup
+[14.219s] [ext: isaacsim.robot.schema-3.6.0] startup
+[14.267s] [ext: omni.inspect-1.0.2] startup
+[14.275s] [ext: omni.kit.notification_manager-1.0.10] startup
+[14.294s] [ext: omni.graph.core-2.184.5] startup
+[14.309s] [ext: isaacsim.core.deprecation_manager-0.2.7] startup
+[14.316s] [ext: omni.usd.schema.omniscripting-1.0.0] startup
+[14.346s] [ext: omni.usd.schema.flow-107.1.1] startup
+[14.353s] [ext: omni.kit.widget.options_menu-1.1.6] startup
+[14.393s] [ext: omni.kit.helper.file_utils-0.1.9] startup
+[14.407s] [ext: omni.kit.menu.core-1.1.2] startup
+[14.415s] [ext: omni.kit.widget.path_field-2.0.11] startup
+[14.427s] [ext: omni.kit.widget.options_button-1.0.3] startup
+[14.437s] [ext: omni.kit.widget.filebrowser-2.12.3] startup
+[14.494s] [ext: omni.kit.widget.context_menu-1.2.5] startup
+[14.508s] [ext: omni.kit.widget.browser_bar-2.0.10] startup
+[14.522s] [ext: omni.ui.scene-1.11.5] startup
+[14.552s] [ext: omni.kit.clipboard-1.0.5] startup
+[14.562s] [ext: omni.kit.window.filepicker-2.13.4] startup
+[14.715s] [ext: omni.kit.usd.layers-2.2.11] startup
+[14.806s] [ext: omni.kit.window.file_importer-1.1.18] startup
+[14.822s] [ext: omni.kit.menu.utils-2.0.5] startup
+[14.898s] [ext: omni.kit.context_menu-1.8.6] startup
+[14.936s] [ext: omni.kit.raycast.query-1.1.0] startup
+[14.994s] [ext: omni.kit.material.library-2.0.7] startup
+[15.042s] [ext: omni.hydra.engine.stats-1.0.3] startup
+[15.069s] [ext: omni.kit.widget.zoombar-1.0.6] startup
+[15.082s] [ext: omni.kit.viewport.scene_camera_model-1.0.6] startup
+[15.123s] [ext: omni.kit.hydra_texture-1.4.6] startup
+[15.156s] [ext: omni.kit.window.drop_support-1.0.5] startup
+[15.165s] [ext: omni.kit.widget.viewport-107.1.3] startup
+[15.212s] [ext: omni.kit.viewport.registry-104.0.6] startup
+[15.219s] [ext: omni.kit.viewport.legacy_gizmos-1.0.19] startup
+[15.247s] [ext: omni.kit.widget.searchfield-1.1.8] startup
+[15.270s] [ext: omni.kit.viewport.window-107.2.0] startup
+[15.450s] [ext: omni.kit.browser.core-2.3.13] startup
+[15.509s] [ext: omni.kit.browser.folder.core-1.10.9] s[2026-12-24 14:58:40][ogn_types.py:52][DEBUG] - Defining data type 'any' as 'Any'
+[2026-12-24 14:58:40][ogn_types.py:52][DEBUG] - Defining data type 'bool' as 'Bool' and array 'BoolArray
+[2026-12-24 14:58:40][ogn_types.py:52][DEBUG] - Defining data type 'bundle' as 'Bundle'
+[2026-12-24 14:58:40][ogn_types.py:52][DEBUG] - Defining data type 'colord[3]' as 'Color3d' and array 'Color3dArray
+[2026-12-24 14:58:40][ogn_types.py:52][DEBUG] - Defining data type 'colorf[3]' as 'Color3f' and array 'Color3fArray
+[2026-12-24 14:58:40][ogn_types.py:52][DEBUG] - Defining data type 'colorh[3]' as 'Color3h' and array 'Color3hArray
+[2026-12-24 14:58:40][ogn_types.py:52][DEBUG] - Defining data type 'colord[4]' as 'Color4d' and array 'Color4dArray
+[2026-12-24 14:58:40][ogn_types.py:52][DEBUG] - Defining data type 'colorf[4]' as 'Color4f' and array 'Color4fArray
+[2026-12-24 14:58:40][ogn_types.py:52][DEBUG] - Defining data type 'colorh[4]' as 'Color4h' and array 'Color4hArray
+[2026-12-24 14:58:40][ogn_types.py:52][DEBUG] - Defining data type 'double' as 'Double' and array 'DoubleArray
+[2026-12-24 14:58:40][ogn_types.py:52][DEBUG] - Defining data type 'double[2]' as 'Double2' and array 'Double2Array
+[2026-12-24 14:58:40][ogn_types.py:52][DEBUG] - Defining data type 'double[3]' as 'Double3' and array 'Double3Array
+[2026-12-24 14:58:40][ogn_types.py:52][DEBUG] - Defining data type 'double[4]' as 'Double4' and array 'Double4Array
+[2026-12-24 14:58:40][ogn_types.py:52][DEBUG] - Defining data type 'execution' as 'Execution'
+[2026-12-24 14:58:40][ogn_types.py:52][DEBUG] - Defining data type 'float' as 'Float' and array 'FloatArray
+[2026-12-24 14:58:40][ogn_types.py:52][DEBUG] - Defining data type 'float[2]' as 'Float2' and array 'Float2Array
+[2026-12-24 14:58:40][ogn_types.py:52][DEBUG] - Defining data type 'float[3]' as 'Float3' and array 'Float3Array
+[2026-12-24 14:58:40][ogn_types.py:52][DEBUG] - Defining data type 'float[4]' as 'Float4' and array 'Float4Array
+[2026-12-24 14:58:40][ogn_types.py:52][DEBUG] - Defining data type 'frame[4]' as 'Frame' and array 'FrameArray
+[2026-12-24 14:58:40][ogn_types.py:52][DEBUG] - Defining data type 'half' as 'Half' and array 'HalfArray
+[2026-12-24 14:58:40][ogn_types.py:52][DEBUG] - Defining data type 'half[2]' as 'Half2' and array 'Half2Array
+[2026-12-24 14:58:40][ogn_types.py:52][DEBUG] - Defining data type 'half[3]' as 'Half3' and array 'Half3Array
+[2026-12-24 14:58:40][ogn_types.py:52][DEBUG] - Defining data type 'half[4]' as 'Half4' and array 'Half4Array
+[2026-12-24 14:58:40][ogn_types.py:52][DEBUG] - Defining data type 'int' as 'Int' and array 'IntArray
+[2026-12-24 14:58:40][ogn_types.py:52][DEBUG] - Defining data type 'int[2]' as 'Int2' and array 'Int2Array
+[2026-12-24 14:58:40][ogn_types.py:52][DEBUG] - Defining data type 'int[3]' as 'Int3' and array 'Int3Array
+[2026-12-24 14:58:40][ogn_types.py:52][DEBUG] - Defining data type 'int[4]' as 'Int4' and array 'Int4Array
+[2026-12-24 14:58:40][ogn_types.py:52][DEBUG] - Defining data type 'int64' as 'Int64' and array 'Int64Array
+[2026-12-24 14:58:40][ogn_types.py:52][DEBUG] - Defining data type 'matrixd[2]' as 'Matrix2d' and array 'Matrix2dArray
+[2026-12-24 14:58:40][ogn_types.py:52][DEBUG] - Defining data type 'matrixd[3]' as 'Matrix3d' and array 'Matrix3dArray
+[2026-12-24 14:58:40][ogn_types.py:52][DEBUG] - Defining data type 'matrixd[4]' as 'Matrix4d' and array 'Matrix4dArray
+[2026-12-24 14:58:40][ogn_types.py:52][DEBUG] - Defining data type 'normald[3]' as 'Normal3d' and array 'Normal3dArray
+[2026-12-24 14:58:40][ogn_types.py:52][DEBUG] - Defining data type 'normalf[3]' as 'Normal3f' and array 'Normal3fArray
+[2026-12-24 14:58:40][ogn_types.py:52][DEBUG] - Defining data type 'normalh[3]' as 'Normal3h' and array 'Normal3hArray
+[2026-12-24 14:58:40][ogn_types.py:52][DEBUG] - Defining data type 'objectId' as 'ObjectId' and array 'ObjectIdArray
+[2026-12-24 14:58:40][ogn_types.py:52][DEBUG] - Defining data type 'path' as 'Path'
+[2026-12-24 14:58:40][ogn_types.py:52][DEBUG] - Defining data type 'pointd[3]' as 'Point3d' and array 'Point3dArray
+[2026-12-24 14:58:40][ogn_types.py:52][DEBUG] - Defining data type 'pointf[3]' as 'Point3f' and array 'Point3fArray
+[2026-12-24 14:58:40][ogn_types.py:52][DEBUG] - Defining data type 'pointh[3]' as 'Point3h' and array 'Point3hArray
+[2026-12-24 14:58:40][ogn_types.py:52][DEBUG] - Defining data type 'quatd[4]' as 'Quatd' and array 'QuatdArray
+[2026-12-24 14:58:40][ogn_types.py:52][DEBUG] - Defining data type 'quatf[4]' as 'Quatf' and array 'QuatfArray
+[2026-12-24 14:58:40][ogn_types.py:52][DEBUG] - Defining data type 'quath[4]' as 'Quath' and array 'QuathArray
+[2026-12-24 14:58:40][ogn_types.py:52][DEBUG] - Defining data type 'string' as 'String'
+[2026-12-24 14:58:40][ogn_types.py:52][DEBUG] - Defining data type 'target' as 'Target'
+[2026-12-24 14:58:40][ogn_types.py:52][DEBUG] - Defining data type 'texcoordd[2]' as 'TexCoord2d' and array 'TexCoord2dArray
+[2026-12-24 14:58:40][ogn_types.py:52][DEBUG] - Defining data type 'texcoordf[2]' as 'TexCoord2f' and array 'TexCoord2fArray
+[2026-12-24 14:58:40][ogn_types.py:52][DEBUG] - Defining data type 'texcoordh[2]' as 'TexCoord2h' and array 'TexCoord2hArray
+[2026-12-24 14:58:40][ogn_types.py:52][DEBUG] - Defining data type 'texcoordd[3]' as 'TexCoord3d' and array 'TexCoord3dArray
+[2026-12-24 14:58:40][ogn_types.py:52][DEBUG] - Defining data type 'texcoordf[3]' as 'TexCoord3f' and array 'TexCoord3fArray
+[2026-12-24 14:58:40][ogn_types.py:52][DEBUG] - Defining data type 'texcoordh[3]' as 'TexCoord3h' and array 'TexCoord3hArray
+[2026-12-24 14:58:40][ogn_types.py:52][DEBUG] - Defining data type 'timecode' as 'Timecode' and array 'TimecodeArray
+[2026-12-24 14:58:40][ogn_types.py:52][DEBUG] - Defining data type 'token' as 'Token' and array 'TokenArray
+[2026-12-24 14:58:40][ogn_types.py:52][DEBUG] - Defining data type 'uchar' as 'UChar' and array 'UCharArray
+[2026-12-24 14:58:40][ogn_types.py:52][DEBUG] - Defining data type 'uint' as 'UInt' and array 'UIntArray
+[2026-12-24 14:58:40][ogn_types.py:52][DEBUG] - Defining data type 'uint64' as 'UInt64' and array 'UInt64Array
+[2026-12-24 14:58:40][ogn_types.py:52][DEBUG] - Defining data type 'vectord[3]' as 'Vector3d' and array 'Vector3dArray
+[2026-12-24 14:58:40][ogn_types.py:52][DEBUG] - Defining data type 'vectorf[3]' as 'Vector3f' and array 'Vector3fArray
+[2026-12-24 14:58:40][ogn_types.py:52][DEBUG] - Defining data type 'vectorh[3]' as 'Vector3h' and array 'Vector3hArray
+tartup
+[15.585s] [ext: omni.kit.hotkeys.core-1.3.10] startup
+[15.589s] [ext: omni.kit.widget.prompt-1.0.7] startup
+[15.600s] [ext: omni.kit.usd.collect-2.4.5] startup
+[15.626s] [ext: omni.graph.action_core-1.1.7] startup
+[15.646s] [ext: omni.kit.window.file_exporter-1.0.33] startup
+[15.656s] [ext: omni.kit.stage_template.core-1.1.22] startup
+[15.664s] [ext: omni.graph.tools-1.79.2] startup
+[15.989s] [ext: omni.kit.window.file-2.0.5] startup
+[16.023s] [ext: omni.kit.window.content_browser_registry-0.0.6] startup
+[16.032s] [ext: omni.kit.widget.filter-1.1.4] startup
+[16.043s] [ext: omni.graph-1.141.2] startup
+[16.464s] [ext: omni.kit.window.content_browser-3.1.3] startup
+[16.562s] [ext: omni.kit.usdz_export-1.0.9] startup
+[16.585s] [ext: omni.graph.action_nodes-1.50.4] startup
+[16.641s] [ext: omni.kit.widget.stage_icons-1.0.8] startup
+[16.657s] [ext: omni.kit.widget.stage-3.1.4] startup
+[16.830s] [ext: omni.kit.tool.asset_importer-4.3.2] startup
+[16.892s] [ext: omni.graph.action-1.130.0] startup
+[16.899s] [ext: omni.kit.window.stage-2.6.1] startup
+[16.934s] [ext: omni.kit.widget.searchable_combobox-1.0.6] startup
+[16.950s] [ext: omni.kit.viewport.utility-1.1.2] startup
+[16.958s] [ext: omni.kit.menu.stage-1.2.7] startup
+[16.971s] [ext: omni.kit.widget.settings-1.2.6] startup
+[16.995s] [ext: omni.kit.viewport.actions-107.0.2] startup
+[17.026s] [ext: omni.kit.widget.highlight_label-1.0.3] startup
+[17.040s] [ext: omni.kit.window.preferences-1.8.0] startup
+[17.112s] [ext: omni.kit.property.adapter.core-1.0.2] startup
+[17.143s] [ext: omni.kit.viewport.menubar.core-107.2.1] startup
+[17.317s] [ext: omni.kit.property.adapter.fabric-1.0.3] startup
+[17.341s] [ext: omni.kit.viewport.menubar.display-107.0.3] startup
+[17.359s] [ext: omni.kit.window.property-1.12.1] startup
+[17.397s] [ext: omni.kit.property.adapter.usd-1.0.2] startup
+[17.416s] [ext: omni.ui_query-1.1.8] startup
+[17.426s] [ext: omni.kit.property.usd-4.5.12] startup
+[17.541s] [ext: omni.kit.menu.create-2.0.1] startup
+[17.560s] [ext: isaacsim.core.version-2.0.6] startup
+[17.574s] [ext: omni.kit.ui_test-1.3.7] startup
+[17.597s] [ext: omni.kit.scripting-107.3.2] startup
+[17.654s] [ext: omni.convexdecomposition-107.3.26] startup
+[17.684s] [ext: isaacsim.storage.native-1.5.1] startup
+[17.707s] [ext: omni.kit.widget.toolbar-2.0.1] startup
+[17.796s] [ext: omni.kit.manipulator.transform-107.0.0] startup
+[17.848s] [ext: omni.kvdb-107.3.26] startup
+[17.870s] [ext: omni.usdphysics-107.3.26] startup
+[17.898s] [ext: omni.physx.foundation-107.3.26] startup
+[17.919s] [ext: omni.localcache-107.3.26] startup
+[17.937s] [ext: omni.kit.window.extensions-1.4.27] startup
+[18.007s] [ext: omni.physx.cooking-107.3.26] startup
+[18.039s] [ext: omni.kit.manipulator.viewport-107.0.1] startup
+[18.055s] [ext: omni.physx-107.3.26] startup
+[18.119s] [ext: omni.graph.visualization.nodes-2.1.3] startup
+[18.181s] [ext: isaacsim.replicator.behavior-1.1.16] startup
+[18.193s] [ext: omni.kit.tool.collect-2.2.18] startup
+[18.230s] [ext: omni.kit.manipulator.tool.snap-1.5.13] startup
+[18.290s] [ext: omni.kit.manipulator.selector-1.1.3] startup
+[18.307s] [ext: isaacsim.gui.components-1.2.1] startup
+[18.352s] [ext: isaacsim.examples.browser-0.2.1] startup
+[18.391s] [ext: isaacsim.asset.importer.urdf-2.4.30] startup
+[18.830s] [ext: omni.kit.viewport.manipulator.transform-107.0.4] startup
+[18.883s] [ext: omni.kit.primitive.mesh-1.0.17] startup
+[18.940s] [ext: omni.kit.manipulator.prim.core-107.0.8] startup
+[19.006s] [ext: omni.fabric.commands-1.1.6] startup
+[19.036s] [ext: omni.kit.manipulator.prim.usd-107.0.3] startup
+[19.050s] [ext: omni.kit.manipulator.prim.fabric-107.0.4] startup
+[19.070s] [ext: omni.kit.widget.layers-1.8.6] startup
+[19.214s] [ext: omni.kit.manipulator.selection-106.0.1] startup
+[19.234s] [ext: omni.kit.manipulator.prim-107.0.0] startup
+[19.236s] [ext: omni.debugdraw-0.1.4] startup
+[19.274s] [ext: omni.physics-107.3.26] startup
+[19.300s] [ext: omni.usdphysics.ui-107.3.26] startup
+[19.413s] [ext: omni.physx.commands-107.3.26] startup
+[19.446s] [ext: omni.physics.stageupdate-107.3.26] startup
+[19.469s] [ext: omni.kit.window.toolbar-2.0.0] startup
+[19.490s] [ext: omni.physx.ui-107.3.26] startup
+[19.681s] [ext: omni.kit.widget.graph-2.0.0] startup
+[19.758s] [ext: omni.physx.supportui-107.3.26] startup
+[19.868s] [ext: omni.kit.graph.delegate.default-1.2.3] startup
+[19.882s] [ext: omni.kit.numpy.common-0.1.3] startup
+[19.895s] [ext: omni.usd.metrics.assembler-107.3.1] startup
+[19.939s] [ext: omni.physics.physx-107.3.26] startup
+2026-12-24T14:58:44Z [19,840ms] [Warning] [carb] Acquiring non optional plugin interface which is not listed as dependency: [omni::physx::IPhysxBenchmarks v1.0] (plugin: <default plugin>), by client: omni.physics.physx.plugin. Add it to CARB_PLUGIN_IMPL_DEPS() macro of a client.
+[19.960s] [ext: omni.physics.tensors-107.3.26] startup
+[19.999s] [ext: omni.warp.core-1.8.2] startup
+[20.420s] [ext: omni.usd.metrics.assembler.physics-107.3.26] startup
+[20.441s] [ext: omni.isaac.dynamic_control-2.0.7] startup
+2026-12-24T14:58:45Z [20,361ms] [Warning] [omni.isaac.dynamic_control] omni.isaac.dynamic_control is deprecated as of Isaac Sim 4.5. No action is needed from end-users.
+[20.480s] [ext: omni.physx.tensors-107.3.26] startup
+[20.494s] [ext: isaacsim.core.utils-3.5.1] startup
+[20.525s] [ext: omni.graph.image.core-0.6.1] startup
+[20.535s] [ext: isaacsim.core.simulation_manager-1.4.4] startup
+[20.898s] [ext: omni.graph.image.nodes-1.3.1] startup
+[20.909s] [ext: omni.kit.stage_templates-2.0.0] startup
+[20.934s] [ext: isaacsim.core.prims-0.6.1] startup
+[21.061s] [ext: omni.syntheticdata-0.6.13] startup
+[21.159s] [ext: isaacsim.core.api-4.8.0] startup
+[21.348s] [ext: omni.videoencoding-0.1.2] startup
+[21.371s] [ext: isaacsim.core.experimental.utils-0.3.0] startup
+[21.390s] [ext: omni.kit.graph.editor.core-1.5.3] startup
+[21.426s] [ext: omni.kit.graph.usd.commands-1.3.1] startup
+[21.437s] [ext: isaacsim.simulation_app-2.12.2] startup
+[21.440s] [ext: omni.graph.ui_nodes-1.50.5] startup
+[21.474s] [ext: omni.graph.nodes-1.170.10] startup
+[21.537s] [ext: omni.kit.widget.material_preview-1.0.16] startup
+[21.564s] [ext: isaacsim.test.docstring-1.1.0] startup
+[21.596s] [ext: omni.isaac.kit-2.0.6] startup
+2026-12-24T14:58:46Z [21,489ms] [Warning] [omni.isaac.kit] omni.isaac.kit has been deprecated in favor of isaacsim.simulation_app. Please update your code accordingly.
+[21.604s] [ext: isaacsim.robot_motion.lula-4.0.8] startup
+[21.680s] [ext: omni.warp-1.8.2] startup
+[21.747s] [ext: omni.kit.window.material_graph-1.9.1] startup
+[21.888s] [ext: omni.graph.scriptnode-1.50.0] startup
+[21.914s] [ext: isaacsim.robot_motion.motion_generation-8.0.26] startup
+[22.098s] [ext: isaacsim.core.experimental.prims-0.8.1] startup
+[22.457s] [ext: omni.replicator.core-1.12.27] startup
+2026-12-24T14:58:47Z [22,417ms] [Warning] [pxr.Semantics] pxr.Semantics is deprecated - please use Semantics instead
+2026-12-24T14:58:47Z [22,880ms] [Warning] [omni.graph.core.plugin] Found duplicate of category 'Replicator' - was 'Annotators', adding 'Fabric Reader'
+2026-12-24T14:58:47Z [22,880ms] [Warning] [omni.graph.core.plugin] Category 'Replicator' not accepted on node type 'omni.replicator.core.FabricReader' in extension 'omni.replicator.core'
+2026-12-24T14:58:47Z [22,883ms] [Warning] [omni.replicator.core.scripts.extension] No material configuration file, adding configuration to material settings directly.
+[23.006s] [ext: isaacsim.robot_motion.lula_test_widget-1.0.12] startup
+[23.036s] [ext: isaacsim.robot.surface_gripper-3.3.1] startup
+[23.078s] [ext: isaacsim.core.nodes-3.4.3] startup
+[23.158s] [ext: omni.isaac.lula_test_widget-1.0.6] startup
+2026-12-24T14:58:47Z [23,050ms] [Warning] [omni.isaac.lula_test_widget] omni.isaac.lula_test_widget has been deprecated in favor of isaacsim.robot_motion.lula_test_widget. Please update your code accordingly.
+[23.166s] [ext: isaacsim.robot.manipulators-3.3.6] startup
+[23.250s] [ext: isaacsim.core.experimental.objects-0.4.0] startup
+[23.388s] [ext: isaacsim.core.experimental.materials-0.4.0] startup
+[23.473s] [ext: isaacsim.core.throttling-2.2.2] startup
+[23.507s] [ext: isaacsim.robot.manipulators.examples-1.1.2] startup
+[23.519s] [ext: omni.flowusd-107.1.8] startup
+2026-12-24T14:58:48Z [23,436ms] [Warning] [omni.stageupdate.plugin] Deprecated: direct use of IStageUpdate callbacks is deprecated. Use IStageUpdate::getStageUpdate instead.
+[23.595s] [ext: isaacsim.cortex.framework-1.0.12] startup
+[23.601s] [ext: omni.isaac.core_nodes-2.0.6] startup
+2026-12-24T14:58:48Z [23,520ms] [Warning] [omni.isaac.core_nodes] omni.isaac.core_nodes has been deprecated in favor of isaacsim.core.nodes. Please update your code accordingly.
+[23.640s] [ext: omni.isaac.cortex-1.0.5] startup
+2026-12-24T14:58:48Z [23,537ms] [Warning] [omni.isaac.cortex] omni.isaac.cortex has been deprecated in favor of isaacsim.cortex.framework. Please update your code accordingly.
+[23.661s] [ext: omni.anim.curve.core-1.3.1] startup
+[23.786s] [ext: omni.isaac.franka-1.0.7] startup
+2026-12-24T14:58:48Z [23,681ms] [Warning] [omni.isaac.franka] omni.isaac.franka has been deprecated in favor of isaacsim.robot.manipulators.examples.franka. Please update your code accordingly.
+2026-12-24T14:58:48Z [23,686ms] [Warning] [omni.isaac.franka.franka] omni.isaac.franka has been deprecated in favor of isaacsim.robot.manipulators.examples.franka. Please update your code accordingly.
+2026-12-24T14:58:48Z [23,795ms] [Warning] [omni.isaac.franka.kinematics_solver] omni.isaac.franka has been deprecated in favor of isaacsim.robot.manipulators.examples.franka. Please update your code accordingly.
+[23.910s] [ext: omni.kit.viewport.menubar.camera-107.0.6] startup
+[23.996s] [ext: omni.isaac.lula-4.0.6] startup
+2026-12-24T14:58:48Z [23,888ms] [Warning] [omni.isaac.lula] omni.isaac.lula has been deprecated in favor of isaacsim.robot_motion.lula. Please update your code accordingly.
+[24.009s] [ext: omni.kit.selection-0.1.6] startup
+[24.030s] [ext: omni.kit.viewport.menubar.settings-107.0.3] startup
+[24.120s] [ext: omni.isaac.manipulators-3.0.7] startup
+2026-12-24T14:58:48Z [24,018ms] [Warning] [omni.isaac.manipulators] omni.isaac.manipulators has been deprecated in favor of isaacsim.robot.manipulators. Please update your code accordingly.
+2026-12-24T14:58:48Z [24,030ms] [Warning] [omni.isaac.manipulators.controllers] omni.isaac.manipulators has been deprecated in favor of isaacsim.robot.manipulators. Please update your code accordingly.
+2026-12-24T14:58:48Z [24,046ms] [Warning] [omni.isaac.manipulators.controllers.pick_place_controller] omni.isaac.manipulators has been deprecated in favor of isaacsim.robot.manipulators. Please update your code accordingly.
+2026-12-24T14:58:48Z [24,103ms] [Warning] [omni.isaac.manipulators.controllers.stacking_controller] omni.isaac.manipulators has been deprecated in favor of isaacsim.robot.manipulators. Please update your code accordingly.
+2026-12-24T14:58:48Z [24,115ms] [Warning] [omni.isaac.manipulators.grippers] omni.isaac.manipulators has been deprecated in favor of isaacsim.robot.manipulators. Please update your code accordingly.
+2026-12-24T14:58:48Z [24,118ms] [Warning] [omni.isaac.manipulators.grippers.gripper] omni.isaac.manipulators has been deprecated in favor of isaacsim.robot.manipulators. Please update your code accordingly.
+2026-12-24T14:58:48Z [24,122ms] [Warning] [omni.isaac.manipulators.grippers.parallel_gripper] omni.isaac.manipulators has been deprecated in favor of isaacsim.robot.manipulators. Please update your code accordingly.
+2026-12-24T14:58:48Z [24,125ms] [Warning] [omni.isaac.manipulators.grippers.surface_gripper] omni.isaac.manipulators has been deprecated in favor of isaacsim.robot.manipulators. Please update your code accordingly.
+2026-12-24T14:58:48Z [24,129ms] [Warning] [omni.isaac.manipulators.manipulators] omni.isaac.manipulators has been deprecated in favor of isaacsim.robot.manipulators. Please update your code accordingly.
+2026-12-24T14:58:48Z [24,134ms] [Warning] [omni.isaac.manipulators.manipulators.single_manipulator] omni.isaac.manipulators has been deprecated in favor of isaacsim.robot.manipulators. Please update your code accordingly.
+[24.255s] [ext: isaacsim.gui.menu-2.4.4] startup
+[24.544s] [ext: isaacsim.sensors.physics-0.4.3] startup
+[24.627s] [ext: isaacsim.asset.browser-1.3.23] startup
+[24.826s] [ext: omni.isaac.menu-1.0.6] startup
+2026-12-24T14:58:49Z [24,737ms] [Warning] [omni.isaac.menu] omni.isaac.menu has been deprecated in favor of isaacsim.gui.menu. Please update your code accordingly.
+[24.887s] [ext: isaacsim.robot.policy.examples-4.1.11] startup
+[24.951s] [ext: omni.isaac.motion_generation-8.0.7] startup
+2026-12-24T14:58:49Z [24,855ms] [Warning] [omni.isaac.motion_generation] omni.isaac.motion_generation has been deprecated in favor of isaacsim.robot_motion.motion_generation. Please update your code accordingly.
+2026-12-24T14:58:49Z [24,866ms] [Warning] [omni.isaac.motion_generation.articulation_kinematics_solver] omni.isaac.motion_generation has been deprecated in favor of isaacsim.robot_motion.motion_generation. Please update your code accordingly.
+2026-12-24T14:58:49Z [24,877ms] [Warning] [omni.isaac.motion_generation.articulation_motion_policy] omni.isaac.motion_generation has been deprecated in favor of isaacsim.robot_motion.motion_generation. Please update your code accordingly.
+2026-12-24T14:58:49Z [24,893ms] [Warning] [omni.isaac.motion_generation.articulation_trajectory] omni.isaac.motion_generation has been deprecated in favor of isaacsim.robot_motion.motion_generation. Please update your code accordingly.
+2026-12-24T14:58:49Z [24,913ms] [Warning] [omni.isaac.motion_generation.kinematics_interface] omni.isaac.motion_generation has been deprecated in favor of isaacsim.robot_motion.motion_generation. Please update your code accordingly.
+2026-12-24T14:58:49Z [24,924ms] [Warning] [omni.isaac.motion_generation.lula] omni.isaac.motion_generation has been deprecated in favor of isaacsim.robot_motion.motion_generation. Please update your code accordingly.
+2026-12-24T14:58:49Z [24,952ms] [Warning] [omni.isaac.motion_generation.lula.kinematics] omni.isaac.motion_generation has been deprecated in favor of isaacsim.robot_motion.motion_generation. Please update your code accordingly.
+2026-12-24T14:58:49Z [24,967ms] [Warning] [omni.isaac.motion_generation.lula.motion_policies] omni.isaac.motion_generation has been deprecated in favor of isaacsim.robot_motion.motion_generation. Please update your code accordingly.
+2026-12-24T14:58:49Z [24,981ms] [Warning] [omni.isaac.motion_generation.lula.path_planners] omni.isaac.motion_generation has been deprecated in favor of isaacsim.robot_motion.motion_generation. Please update your code accordingly.
+2026-12-24T14:58:49Z [24,997ms] [Warning] [omni.isaac.motion_generation.lula.trajectory_generator] omni.isaac.motion_generation has been deprecated in favor of isaacsim.robot_motion.motion_generation. Please update your code accordingly.
+2026-12-24T14:58:49Z [25,011ms] [Warning] [omni.isaac.motion_generation.motion_policy_controller] omni.isaac.motion_generation has been deprecated in favor of isaacsim.robot_motion.motion_generation. Please update your code accordingly.
+2026-12-24T14:58:49Z [25,024ms] [Warning] [omni.isaac.motion_generation.motion_policy_interface] omni.isaac.motion_generation has been deprecated in favor of isaacsim.robot_motion.motion_generation. Please update your code accordingly.
+2026-12-24T14:58:49Z [25,031ms] [Warning] [omni.isaac.motion_generation.path_planner_visualizer] omni.isaac.motion_generation has been deprecated in favor of isaacsim.robot_motion.motion_generation. Please update your code accordingly.
+2026-12-24T14:58:49Z [25,035ms] [Warning] [omni.isaac.motion_generation.path_planning_interface] omni.isaac.motion_generation has been deprecated in favor of isaacsim.robot_motion.motion_generation. Please update your code accordingly.
+2026-12-24T14:58:49Z [25,046ms] [Warning] [omni.isaac.motion_generation.trajectory] omni.isaac.motion_generation has been deprecated in favor of isaacsim.robot_motion.motion_generation. Please update your code accordingly.
+2026-12-24T14:58:49Z [25,057ms] [Warning] [omni.isaac.motion_generation.world_interface] omni.isaac.motion_generation has been deprecated in favor of isaacsim.robot_motion.motion_generation. Please update your code accordingly.
+[25.196s] [ext: omni.isaac.asset_browser-1.0.6] startup
+2026-12-24T14:58:49Z [25,107ms] [Warning] [omni.isaac.asset_browser] omni.isaac.asset_browser has been deprecated in favor of isaacsim.asset.browser. Please update your code accordingly.
+[25.262s] [ext: omni.isaac.nucleus-1.0.6] startup
+2026-12-24T14:58:49Z [25,178ms] [Warning] [omni.isaac.nucleus] omni.isaac.nucleus has been deprecated in favor of isaacsim.storage.native. Please update your code accordingly.
+2026-12-24T14:58:49Z [25,192ms] [Warning] [omni.isaac.nucleus.nucleus] omni.isaac.nucleus.nucleus has been deprecated in favor of isaacsim.storage.native. Please update your code accordingly.
+[25.309s] [ext: omni.isaac.quadruped-3.0.7] startup
+2026-12-24T14:58:50Z [25,208ms] [Warning] [omni.isaac.quadruped] omni.isaac.quadruped has been deprecated in favor of isaacsim.robot.policy.examples. Please update your code accordingly.
+[25.329s] [ext: omni.isaac.assets_check-0.3.13] startup
+2026-12-24T14:58:50Z [25,235ms] [Warning] [omni.isaac.assets_check] omni.isaac.assets_check has been deprecated in favor of isaacsim.asset.browser. Please update your code accordingly.
+[25.350s] [ext: isaacsim.gui.content_browser-0.1.11] startup
+[25.383s] [ext: omni.isaac.utils-2.0.6] startup
+[25.401s] [ext: isaacsim.robot.wheeled_robots-4.0.24] startup
+[25.504s] [ext: isaacsim.app.about-2.0.11] startup
+[25.528s] [ext: omni.isaac.version-2.0.7] startup
+2026-12-24T14:58:50Z [25,425ms] [Warning] [omni.isaac.version] omni.isaac.version has been deprecated in favor of isaacsim.core.version. Please update your code accordingly.
+[25.548s] [ext: isaacsim.cortex.behaviors-2.0.14] startup
+[25.559s] [ext: omni.isaac.wheeled_robots-3.0.7] startup
+2026-12-24T14:58:50Z [25,457ms] [Warning] [omni.isaac.wheeled_robots] omni.isaac.wheeled_robots has been deprecated in favor of isaacsim.robot.wheeled_robots. Please update your code accordingly.
+2026-12-24T14:58:50Z [25,462ms] [Warning] [omni.isaac.wheeled_robots.controllers] omni.isaac.wheeled_robots has been deprecated in favor of isaacsim.robot.wheeled_robots. Please update your code accordingly.
+2026-12-24T14:58:50Z [25,466ms] [Warning] [omni.isaac.wheeled_robots.controllers.ackermann_controller] omni.isaac.wheeled_robots has been deprecated in favor of isaacsim.robot.wheeled_robots. Please update your code accordingly.
+2026-12-24T14:58:50Z [25,475ms] [Warning] [omni.isaac.wheeled_robots.controllers.differential_controller] omni.isaac.wheeled_robots has been deprecated in favor of isaacsim.robot.wheeled_robots. Please update your code accordingly.
+2026-12-24T14:58:50Z [25,479ms] [Warning] [omni.isaac.wheeled_robots.controllers.holonomic_controller] omni.isaac.wheeled_robots has been deprecated in favor of isaacsim.robot.wheeled_robots. Please update your code accordingly.
+2026-12-24T14:58:50Z [25,486ms] [Warning] [omni.isaac.wheeled_robots.controllers.quintic_path_planner] omni.isaac.wheeled_robots has been deprecated in favor of isaacsim.robot.wheeled_robots. Please update your code accordingly.
+2026-12-24T14:58:50Z [25,490ms] [Warning] [omni.isaac.wheeled_robots.controllers.stanley_control] omni.isaac.wheeled_robots has been deprecated in favor of isaacsim.robot.wheeled_robots. Please update your code accordingly.
+2026-12-24T14:58:50Z [25,494ms] [Warning] [omni.isaac.wheeled_robots.controllers.wheel_base_pose_controller] omni.isaac.wheeled_robots has been deprecated in favor of isaacsim.robot.wheeled_robots. Please update your code accordingly.
+2026-12-24T14:58:50Z [25,501ms] [Warning] [omni.isaac.wheeled_robots.impl] omni.isaac.wheeled_robots has been deprecated in favor of isaacsim.robot.wheeled_robots. Please update your code accordingly.
+2026-12-24T14:58:50Z [25,507ms] [Warning] [omni.isaac.wheeled_robots.robots] omni.isaac.wheeled_robots has been deprecated in favor of isaacsim.robot.wheeled_robots. Please update your code accordingly.
+2026-12-24T14:58:50Z [25,512ms] [Warning] [omni.isaac.wheeled_robots.robots.holonomic_robot_usd_setup] omni.isaac.wheeled_robots has been deprecated in favor of isaacsim.robot.wheeled_robots. Please update your code accordingly.
+2026-12-24T14:58:50Z [25,528ms] [Warning] [omni.isaac.wheeled_robots.robots.wheeled_robot] omni.isaac.wheeled_robots has been deprecated in favor of isaacsim.robot.wheeled_robots. Please update your code accordingly.
+[25.648s] [ext: omni.isaac.window.about-2.0.7] startup
+2026-12-24T14:58:50Z [25,585ms] [Warning] [omni.isaac.window.about] omni.isaac.window.about has been deprecated in favor of isaacsim.app.about. Please update your code accordingly.
+2026-12-24T14:58:50Z [25,590ms] [Warning] [omni.isaac.window.about.about] omni.isaac.window.about.about has been deprecated in favor of isaacsim.app.about.about. Please update your code accordingly.
+[25.711s] [ext: omni.kit.manipulator.camera-106.0.4] startup
+[25.801s] [ext: omni.isaac.cortex.sample_behaviors-2.0.5] startup
+2026-12-24T14:58:50Z [25,691ms] [Warning] [omni.isaac.cortex.sample_behaviors] omni.isaac.cortex.sample_behaviors has been deprecated in favor of isaacsim.cortex.behaviors. Please update your code accordingly.
+[25.807s] [ext: omni.sensors.nv.common-3.0.0] startup
+[25.886s] [ext: omni.kit.property.audio-1.0.16] startup
+[25.906s] [ext: omni.kit.property.camera-1.0.10] startup
+[25.924s] [ext: omni.sensors.net-1.0.0] startup
+[25.959s] [ext: omni.sensors.nv.materials-2.0.0] startup
+[26.013s] [ext: omni.kit.property.geometry-2.0.4] startup
+[26.047s] [ext: omni.kit.property.light-1.0.12] startup
+[26.115s] [ext: omni.kit.property.material-1.11.9] startup
+[26.229s] [ext: omni.sensors.nv.ids-2.0.0] startup
+[26.248s] [ext: omni.sensors.nv.wpm-3.0.0] startup
+[26.273s] [ext: omni.hydra.scene_api-0.1.2] startup
+[26.320s] [ext: omni.sensors.nv.lidar-3.0.0] startup
+[26.380s] [ext: isaacsim.util.debug_draw-3.1.0] startup
+[26.419s] [ext: omni.sensors.nv.radar-3.0.0] startup
+[26.458s] [ext: omni.kit.property.render-1.2.1] startup
+[26.472s] [ext: omni.kit.property.transform-1.5.13] startup
+[26.517s] [ext: isaacsim.sensors.camera-1.3.6] startup
+[26.561s] [ext: isaacsim.gui.property-1.1.3] startup
+[26.600s] [ext: isaacsim.sensors.physx-2.3.2] startup
+[26.662s] [ext: isaacsim.sensors.rtx-15.8.4] startup
+[26.742s] [ext: isaacsim.core.cloner-1.4.10] startup
+[26.791s] [ext: omni.kit.property.bundle-1.4.1] startup
+[26.813s] [ext: isaacsim.replicator.writers-1.0.17] startup
+[27.057s] [ext: omni.kit.property.isaac-1.0.6] startup
+2026-12-24T14:58:51Z [26,957ms] [Warning] [omni.kit.property.isaac] omni.kit.property.isaac has been deprecated in favor of isaacsim.gui.property. Please update your code accordingly.
+2026-12-24T14:58:51Z [26,961ms] [Warning] [omni.kit.property.isaac.widgets] omni.kit.property.isaac.widgets has been deprecated in favor of isaacsim.gui.property.widgets. Please update your code accordingly.
+[27.076s] [ext: omni.isaac.range_sensor-4.0.6] startup
+2026-12-24T14:58:51Z [26,977ms] [Warning] [omni.isaac.range_sensor] omni.isaac.range_sensor has been deprecated in favor of isaacsim.sensors.physx. Please update your code accordingly.
+2026-12-24T14:58:51Z [26,980ms] [Warning] [omni.isaac.range_sensor.commands] omni.isaac.range_sensor.commands has been deprecated in favor of isaacsim.sensors.physx.commands. Please update your code accordingly.
+[27.100s] [ext: omni.isaac.sensor-13.0.7] startup
+2026-12-24T14:58:51Z [26,997ms] [Warning] [omni.isaac.sensor] omni.isaac.sensor has been deprecated in favor of isaacsim.sensors.camera, isaacsim.sensors.physics, isaacsim.sensors.physx, and isaacsim.sensors.rtx. Please update your code accordingly.
+2026-12-24T14:58:51Z [27,001ms] [Warning] [omni.isaac.sensor.camera] omni.isaac.sensor.camera has been deprecated in favor of isaacsim.sensors.camera.camera. Please update your code accordingly.
+2026-12-24T14:58:51Z [27,006ms] [Warning] [omni.isaac.sensor.camera_view] omni.isaac.sensor.camera_view has been deprecated in favor of isaacsim.sensors.camera.camera_view. Please update your code accordingly.
+2026-12-24T14:58:51Z [27,010ms] [Warning] [omni.isaac.sensor.commands] omni.isaac.sensor.commands has been deprecated in favor of isaacsim.sensors.physics.commands, isaacsim.sensors.physx.commands, and isaacsim.sensors.rtx.commands. Please update your code accordingly.
+2026-12-24T14:58:51Z [27,013ms] [Warning] [omni.isaac.sensor.contact_sensor] omni.isaac.sensor.contact_sensor has been deprecated in favor of isaacsim.sensors.physics.contact_sensor. Please update your code accordingly.
+2026-12-24T14:58:51Z [27,016ms] [Warning] [omni.isaac.sensor.imu_sensor] omni.isaac.sensor.imu_sensor has been deprecated in favor of isaacsim.sensors.physics.imu_sensor. Please update your code accordingly.
+2026-12-24T14:58:51Z [27,019ms] [Warning] [omni.isaac.sensor.lidar_rtx] omni.isaac.sensor.lidar_rtx has been deprecated in favor of isaacsim.sensors.rtx.lidar_rtx. Please update your code accordingly.
+2026-12-24T14:58:51Z [27,023ms] [Warning] [omni.isaac.sensor.rotating_lidar_physX] omni.isaac.sensor.imu_sensor has been deprecated in favor of isaacsim.sensors.physix.rotating_lidar_physX. Please update your code accordingly.
+2026-12-24T14:58:51Z [27,031ms] [Warning] [omni.isaac.sensor.scripts.samples.contact_sensor] omni.isaac.sensor.scripts.samples.contact_sensor has been deprecated in favor of isaacsim.sensors.physics.scripts.samples.contact_sensor. Please update your code accordingly.
+2026-12-24T14:58:51Z [27,034ms] [Warning] [omni.isaac.sensor.scripts.samples.imu_sensor] omni.isaac.sensor.scripts.samples.imu_sensor has been deprecated in favor of isaacsim.sensors.physics.scripts.samples.imu_sensor. Please update your code accordingly.
+2026-12-24T14:58:51Z [27,037ms] [Warning] [omni.isaac.sensor.scripts.samples.lightbeam_sensor] omni.isaac.sensor.scripts.samples.lightbeam_sensor has been deprecated in favor of isaacsim.sensors.physx.scripts.samples.lightbeam_sensor. Please update your code accordingly.
+[27.157s] [ext: omni.isaac.cloner-1.0.7] startup
+2026-12-24T14:58:51Z [27,055ms] [Warning] [omni.isaac.cloner] omni.isaac.cloner has been deprecated in favor of isaacsim.core.cloner. Please update your code accordingly.
+[27.187s] [ext: isaacsim.replicator.domain_randomization-1.0.16] startup
+[27.241s] [ext: isaacsim.replicator.examples-1.3.6] startup
+[27.265s] [ext: omni.kit.viewport.menubar.lighting-107.3.1] startup
+[27.311s] [ext: omni.kit.viewport.menubar.render-107.0.10] startup
+[27.373s] [ext: omni.kit.window.console-1.1.4] startup
+[27.425s] [ext: omni.kit.window.status_bar-0.1.9] startup
+[27.462s] [ext: omni.replicator.isaac-2.0.8] startup
+2026-12-24T14:58:52Z [27,355ms] [Warning] [omni.replicator.isaac] omni.replicator.isaac has been deprecated in favor of isaacsim.replicator.domain_randomization, isaacsim.replicator.examples, isaacsim.replicator.writers. Please update your code accordingly.
+[27.474s] [ext: omni.replicator.replicator_yaml-2.0.11] startup
+[27.516s] [ext: omni.usd.metrics.assembler.ui-107.3.1] startup
+[27.596s] [ext: omni.isaac.surface_gripper-2.0.6] startup
+2026-12-24T14:58:52Z [27,489ms] [Warning] [omni.isaac.surface_gripper] omni.isaac.surface_gripper has been deprecated in favor of isaacsim.robot.surface_gripper. Please update your code accordingly.
+[27.609s] [ext: semantics.schema.editor-2.0.2] startup
+[27.642s] [ext: omni.kit.ui.actions-1.0.5] startup
+[27.662s] [ext: semantics.schema.property-2.0.1] startup
+[27.684s] [ext: omni.isaac.universal_robots-1.0.6] startup
+2026-12-24T14:58:52Z [27,577ms] [Warning] [omni.isaac.universal_robots] omni.isaac.universal_robots has been deprecated in favor of isaacsim.robot.manipulators.examples.universal_robots. Please update your code accordingly.
+2026-12-24T14:58:52Z [27,580ms] [Warning] [omni.isaac.universal_robots.kinematics_solver] omni.isaac.franka has been deprecated in favor of isaacsim.robot.manipulators.examples.universal_robots. Please update your code accordingly.
+2026-12-24T14:58:52Z [27,597ms] [Warning] [omni.isaac.universal_robots.ur10] omni.isaac.franka has been deprecated in favor of isaacsim.robot.manipulators.examples.universal_robots. Please update your code accordingly.
+[27.713s] [ext: omni.isaac.core-4.0.7] startup
+2026-12-24T14:58:52Z [27,616ms] [Warning] [omni.isaac.core.physics_context.physics_context] omni.isaac.core.physics_context.physics_context has been deprecated in favor of isaacsim.core.api.physics_context.physics_context. Please update your code accordingly.
+2026-12-24T14:58:52Z [27,622ms] [Warning] [omni.isaac.core.simulation_context.simulation_context] omni.isaac.core.simulation_context.simulation_context has been deprecated in favor of isaacsim.core.api.simulation_context.simulation_context. Please update your code accordingly.
+2026-12-24T14:58:52Z [27,629ms] [Warning] [omni.isaac.core.world.world] omni.isaac.core.world.world has been deprecated in favor of isaacsim.core.api.world.world. Please update your code accordingly.
+2026-12-24T14:58:52Z [27,629ms] [Warning] [omni.isaac.core] omni.isaac.core has been deprecated in favor of isaacsim.core.api. Please update your code accordingly.
+[27.748s] [ext: isaacsim.gui.sensors.icon-2.0.3] startup
+[27.909s] [ext: isaacsim.asset.importer.mjcf-2.5.13] startup
+[27.971s] [ext: omni.kit.menu.common-2.0.1] startup
+[27.993s] [ext: isaacsim.exp.base-5.1.0] startup
+[27.996s] [ext: omnigibson_5_1_0-3.8.0] startup
+[28.005s] Simulation App Starting
+2026-12-24T14:58:52Z [28,169ms] [Warning] [carb.audio.device] audio device is misconfigured or broken {deviceIndex = 0, name = 'default'} (The device is likely misconfigured, check your $HOME/.asoundrc)
+2026-12-24T14:58:52Z [28,169ms] [Warning] [carb.audio.output] failed to retrieve the capabilities for device 0 {result = eDeviceLost (2)}
+2026-12-24T14:58:52Z [28,169ms] [Warning] [carb.audio.context] failed to set the requested output during context creation.  Using a null streamer instead {result = eDeviceLost (2)}
+2026-12-24T14:58:52Z [28,188ms] [Warning] [omni.kit.widget.viewport.impl.texture] Stage opened with no valid renderer selected.
+[28.343s] app ready
+Warp 1.8.2 initialized:
+   CUDA Toolkit 12.8, Driver 13.2
+   Devices:
+     "cpu"      : "x86_64"
+     "cuda:0"   : "NVIDIA A40" (44 GiB, sm_86, mempool enabled)
+   Kernel cache:
+     /workspace/home/.cache/warp/1.8.2
+Warp DeprecationWarning: The `warp.sim` module is deprecated and will be removed in v1.10. Please transition to using the forthcoming Newton library instead.
+
+                   ____________
+                  /          / \
+                 /          / /__
+                /          / /  /\
+               /__________/ /__/  \
+               \   _____  \ \__\  /
+                \  \  / \  \ \_/ /
+                 \  \/___\  \   /
+                  \__________\_/  
+       ___                  _  ____ _ _                     
+      / _ \ _ __ ___  _ __ (_)/ ___(_) |__  ___  ___  _ __  
+     | | | | '_ ` _ \| '_ \| | |  _| | '_ \/ __|/ _ \| '_ \ 
+     | |_| | | | | | | | | | | |_| | | |_) \__ \ (_) | | | |
+      \___/|_| |_| |_|_| |_|_|\____|_|_.__/|___/\___/|_| |_|
+
+[2026-12-24 14:58:57][simulator.py:1867][INFO] - ---------- Welcome to OmniGibson! ----------
+[2026-12-24 14:58:57][material_prim.py:105][WARNING] - Material prim at /World/Looks/visual_material exists, but does not have a known shader file associated with it! Using MaterialPrim as a fallback. If this is not intended, please make sure the material is created correctly.
+[2026-12-24 14:58:58][simulator.py:835][INFO] - Imported scene 0.
+[31.067s] Viewport updates disabled
+[31.067s] Simulation App Startup Complete
+2026-12-24T14:58:55Z [31,174ms] [Warning] [omni.kit.widget.viewport.impl.texture] Stage opened with no valid renderer selected.
+2026-12-24T14:58:57Z [32,539ms] [Warning] [omni.fabric.plugin] Warning: attribute viewportHandle not found for bucket id d
+
+2026-12-24T14:58:57Z [32,678ms] [Warning] [omnigibson.prims.material_prim] Material prim at /World/Looks/visual_material exists, but does not have a known shader file associated with it! Using MaterialPrim as a fallback. If this is not intended, please make sure the material is created correctly.
+2026-12-24T14:59:02Z [37,731ms] [Warning] [omni.fabric.plugin] Warning: attribute physics:filteredPairs not found for path /World/scene_0/controllable__frankapanda__robot0/panda_link5
+
+2026-12-24T14:59:02Z [37,781ms] [Warning] [omni.kit.widget.viewport.impl.texture] Stage opened with no valid renderer selected.
+2026-12-24T14:59:02Z [37,911ms] [Warning] [omni.kit.widget.viewport.impl.texture] Stage opened with no valid renderer selected.
+2026-12-24T14:59:02Z [38,076ms] [Warning] [omni.kit.widget.viewport.impl.texture] Stage opened with no valid renderer selected.
+2026-12-24T15:00:27Z [122,720ms] [Error] [omni.kit.app._impl] [py stderr]: Error executing job with overrides: ['root_dir=/workspace/SimFoundry/Data', 'scene_name=desk_yardstick_retry', 's1_video.video_fpath=/workspace/input/desk_yardstick_retry.mp4', 's3_ground.detection_model=gemini-3.5-flash', 's3_ground.frame_selection.vlm_model=gemini-3.5-flash', 's5_scene.detection_model=gemini-3.5-flash', 's8_pose.front_pick_model=gemini-3.5-flash', 's11_sim.vlm_model=gemini-3.5-flash', 's7_mesh.low_vram=false', 's5_scene.removal_model=gemini-3-pro-image', 's6_upsample.model=gemini-3-pro-image', 's14_og.capture_image=false']
+2026-12-24T15:00:31Z [126,822ms] [Error] [omni.kit.app._impl] [py stderr]: Traceback (most recent call last):
+2026-12-24T15:00:31Z [126,823ms] [Error] [omni.kit.app._impl] [py stderr]:   File "/workspace/SimFoundry/scripts/pipeline/A_reconstruction/stages/14_create_og_scene.py", line 233, in main
+    env = og.Environment(configs=og_cfg)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-12-24T15:00:31Z [126,823ms] [Error] [omni.kit.app._impl] [py stderr]:   File "/workspace/SimFoundry/deps/BEHAVIOR-1K/OmniGibson/omnigibson/utils/python_utils.py", line 92, in wrapper
+    func(*values.args, **values.kwargs)
+2026-12-24T15:00:31Z [126,823ms] [Error] [omni.kit.app._impl] [py stderr]:   File "/workspace/SimFoundry/deps/BEHAVIOR-1K/OmniGibson/omnigibson/envs/env_base.py", line 133, in __init__
+    self.post_play_load()
+2026-12-24T15:00:31Z [126,823ms] [Error] [omni.kit.app._impl] [py stderr]:   File "/workspace/SimFoundry/deps/BEHAVIOR-1K/OmniGibson/omnigibson/envs/env_base.py", line 449, in post_play_load
+    self.reset()
+2026-12-24T15:00:31Z [126,823ms] [Error] [omni.kit.app._impl] [py stderr]:   File "/workspace/SimFoundry/deps/BEHAVIOR-1K/OmniGibson/omnigibson/envs/env_base.py", line 704, in reset
+    obs, info = self.get_obs()
+                ^^^^^^^^^^^^^^
+2026-12-24T15:00:31Z [126,823ms] [Error] [omni.kit.app._impl] [py stderr]:   File "/workspace/SimFoundry/deps/BEHAVIOR-1K/OmniGibson/omnigibson/envs/env_base.py", line 499, in get_obs
+    obs[robot.name], info[robot.name] = robot.get_obs()
+                                        ^^^^^^^^^^^^^^^
+2026-12-24T15:00:31Z [126,823ms] [Error] [omni.kit.app._impl] [py stderr]:   File "/workspace/SimFoundry/deps/BEHAVIOR-1K/OmniGibson/omnigibson/robots/robot_base.py", line 315, in get_obs
+    obs_dict[sensor_name], info_dict[sensor_name] = sensor.get_obs()
+                                                    ^^^^^^^^^^^^^^^^
+2026-12-24T15:00:31Z [126,824ms] [Error] [omni.kit.app._impl] [py stderr]:   File "/workspace/SimFoundry/deps/BEHAVIOR-1K/OmniGibson/omnigibson/sensors/sensor_base.py", line 78, in get_obs
+    obs, info = self._get_obs()
+                ^^^^^^^^^^^^^^^
+2026-12-24T15:00:31Z [126,824ms] [Error] [omni.kit.app._impl] [py stderr]:   File "/workspace/SimFoundry/deps/BEHAVIOR-1K/OmniGibson/omnigibson/sensors/vision_sensor.py", line 310, in _get_obs
+    raw_obs = self._annotators[modality].get_data(device=og.sim.device)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-12-24T15:00:31Z [126,824ms] [Error] [omni.kit.app._impl] [py stderr]:   File "/workspace/miniforge3/envs/simfoundry/lib/python3.11/site-packages/isaacsim/extscache/omni.replicator.core-1.12.27+107.3.3.lx64.r.cp311/omni/replicator/core/scripts/annotators.py", line 1039, in get_data
+    return annotator_utils.get_annotator_data(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-12-24T15:00:31Z [126,824ms] [Error] [omni.kit.app._impl] [py stderr]:   File "/workspace/miniforge3/envs/simfoundry/lib/python3.11/site-packages/isaacsim/kit/kernel/py/carb/profiler/__init__.py", line 99, in wrapper
+    r = f(*args, **kwds)
+        ^^^^^^^^^^^^^^^^
+2026-12-24T15:00:31Z [126,824ms] [Error] [omni.kit.app._impl] [py stderr]:   File "/workspace/miniforge3/envs/simfoundry/lib/python3.11/site-packages/isaacsim/extscache/omni.replicator.core-1.12.27+107.3.3.lx64.r.cp311/omni/replicator/core/scripts/utils/annotator_utils.py", line 915, in get_annotator_data
+    data, do_synchronize = _get_annotator_data(
+                           ^^^^^^^^^^^^^^^^^^^^
+2026-12-24T15:00:31Z [126,824ms] [Error] [omni.kit.app._impl] [py stderr]:   File "/workspace/miniforge3/envs/simfoundry/lib/python3.11/site-packages/isaacsim/kit/kernel/py/carb/profiler/__init__.py", line 99, in wrapper
+    r = f(*args, **kwds)
+        ^^^^^^^^^^^^^^^^
+2026-12-24T15:00:31Z [126,824ms] [Error] [omni.kit.app._impl] [py stderr]:   File "/workspace/miniforge3/envs/simfoundry/lib/python3.11/site-packages/isaacsim/extscache/omni.replicator.core-1.12.27+107.3.3.lx64.r.cp311/omni/replicator/core/scripts/utils/annotator_utils.py", line 836, in _get_annotator_data
+    annotator_output, do_synchronize = AnnotatorCache.get_data(
+                                       ^^^^^^^^^^^^^^^^^^^^^^^^
+2026-12-24T15:00:31Z [126,824ms] [Error] [omni.kit.app._impl] [py stderr]:   File "/workspace/miniforge3/envs/simfoundry/lib/python3.11/site-packages/isaacsim/kit/kernel/py/carb/profiler/__init__.py", line 99, in wrapper
+    r = f(*args, **kwds)
+        ^^^^^^^^^^^^^^^^
+2026-12-24T15:00:31Z [126,824ms] [Error] [omni.kit.app._impl] [py stderr]:   File "/workspace/miniforge3/envs/simfoundry/lib/python3.11/site-packages/isaacsim/extscache/omni.replicator.core-1.12.27+107.3.3.lx64.r.cp311/omni/replicator/core/scripts/utils/annotator_utils.py", line 522, in get_data
+    data = _resize_data_for_overscan(data, data_params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-12-24T15:00:31Z [126,824ms] [Error] [omni.kit.app._impl] [py stderr]:   File "/workspace/miniforge3/envs/simfoundry/lib/python3.11/site-packages/isaacsim/extscache/omni.replicator.core-1.12.27+107.3.3.lx64.r.cp311/omni/replicator/core/scripts/utils/annotator_utils.py", line 454, in _resize_data_for_overscan
+    data_original_width = round(data.shape[0] / (datawindow_overscan_z - datawindow_overscan_x))
+                                                 ~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~
+2026-12-24T15:00:31Z [126,824ms] [Error] [omni.kit.app._impl] [py stderr]: TypeError: unsupported operand type(s) for -: 'NoneType' and 'NoneType'
+2026-12-24T15:00:31Z [126,824ms] [Error] [omni.kit.app._impl] [py stderr]: 
+Set the environment variable HYDRA_FULL_ERROR=1 for a complete stack trace.
+2026-12-24T15:00:32Z [128,008ms] [Warning] [omni.graph.core.plugin] Could not find category 'Replicator:Annotators' for removal
+2026-12-24T15:00:32Z [128,008ms] [Warning] [omni.graph.core.plugin] Could not find category 'Replicator:Annotators' for removal
+2026-12-24T15:00:32Z [128,008ms] [Warning] [omni.graph.core.plugin] Could not find category 'Replicator' for removal
+2026-12-24T15:00:32Z [128,008ms] [Warning] [omni.graph.core.plugin] Could not find category 'Replicator:Annotators' for removal
+2026-12-24T15:00:32Z [128,008ms] [Warning] [omni.graph.core.plugin] Could not find category 'Replicator:Annotators' for removal
+2026-12-24T15:00:32Z [128,008ms] [Warning] [omni.graph.core.plugin] Could not find category 'Replicator:Annotators' for removal
+2026-12-24T15:00:32Z [128,009ms] [Warning] [omni.graph.core.plugin] Could not find category 'Replicator:Annotators' for removal
+2026-12-24T15:00:32Z [128,009ms] [Warning] [omni.graph.core.plugin] Could not find category 'Replicator:Annotators' for removal
+2026-12-24T15:00:32Z [128,009ms] [Warning] [omni.graph.core.plugin] Could not find category 'Replicator:Annotators' for removal
+2026-12-24T15:00:32Z [128,009ms] [Warning] [omni.graph.core.plugin] Could not find category 'Replicator:Annotators' for removal
+2026-12-24T15:00:32Z [128,009ms] [Warning] [omni.graph.core.plugin] Could not find category 'Replicator:Annotators' for removal
+2026-12-24T15:00:32Z [128,009ms] [Warning] [omni.graph.core.plugin] Could not find category 'Replicator:Annotators' for removal
+2026-12-24T15:00:32Z [128,009ms] [Warning] [omni.graph.core.plugin] Could not find category 'Replicator:Annotators' for removal
+2026-12-24T15:00:32Z [128,009ms] [Warning] [omni.graph.core.plugin] Could not find category 'Replicator:Core' for removal
+2026-12-24T15:00:32Z [128,019ms] [Warning] [omni.graph.core.plugin] Could not find category 'animation' for removal
+2026-12-24T15:00:32Z [128,024ms] [Warning] [omni.physx.plugin] USD stage detach not called, holding a loose ptr to a stage!
+2026-12-24T15:00:32Z [128,059ms] [Warning] [carb] Client omni.syntheticdata.plugin Failed to acquire interface [omni::graph::core::INode v4.10] while unloading all plugins
+2026-12-24T15:00:43Z [0ms] [Warning] [carb.crashreporter-breakpad.plugin] [crash] A crash has occurred.  If a debugger should be attached, please set the '/crashreporter/debuggerAttachTimeoutMs' setting to a timeout in milliseconds.  This can be used to allow the crash reporter to wait for up to that long for a debugger to attach before processing or sending the crash report.
+2026-12-24T15:00:43Z [148ms] [Error] [carb.crashreporter-breakpad.plugin] [crash] Wrote dump file '/workspace/SimFoundry/deps/BEHAVIOR-1K/OmniGibson/appdata/local/data/Kit/OmniGibson/3.8/0f274e62-a490-41c9-2f73eb9a-21f04151.dmp'
+2026-12-24T15:00:43Z [149ms] [Warning] [carb.crashreporter-breakpad.plugin] [crash] preventing upload of minidump due to user opt-out: '/workspace/SimFoundry/deps/BEHAVIOR-1K/OmniGibson/appdata/local/data/Kit/OmniGibson/3.8/0f274e62-a490-41c9-2f73eb9a-21f04151.dmp'
+2026-12-24T15:00:43Z [154ms] [Error] [carb.crashreporter-breakpad.plugin] [crash]     dump file size is 5610504 bytes, file is readable.
+2026-12-24T15:00:43Z [235ms] [Fatal] [carb.crashreporter-breakpad.plugin] [crash] Crash detected in pid 10374 thread 10374
+2026-12-24T15:00:43Z [236ms] [Warning] [carb.crashreporter-breakpad.plugin] [crash] Crash metadata:
+2026-12-24T15:00:43Z [237ms] [Warning] [carb.crashreporter-breakpad.plugin] [crash]  BuildGitlabJobID = '209507876'
+2026-12-24T15:00:43Z [239ms] [Warning] [carb.crashreporter-breakpad.plugin] [crash]  CarbSdkVersion = '206.6+release.9587.07f17b1b.gl'
+2026-12-24T15:00:43Z [240ms] [Warning] [carb.crashreporter-breakpad.plugin] [crash]  CrashTime = 'Thu Dec 24 15:00:43 2026 GMT'
+2026-12-24T15:00:43Z [241ms] [Warning] [carb.crashreporter-breakpad.plugin] [crash]  DriverShaderCacheWrapper = 'disabled'
+2026-12-24T15:00:43Z [242ms] [Warning] [carb.crashreporter-breakpad.plugin] [crash]  DumpId = '0f274e62-a490-41c9-2f73eb9a-21f04151'
+2026-12-24T15:00:43Z [243ms] [Warning] [carb.crashreporter-breakpad.plugin] [crash]  LastUploadStatus = '0'
+2026-12-24T15:00:43Z [244ms] [Warning] [carb.crashreporter-breakpad.plugin] [crash]  ProductName = 'OmniverseKit'
+2026-12-24T15:00:43Z [245ms] [Warning] [carb.crashreporter-breakpad.plugin] [crash]  PythonTracebackStatus = ''py-spy' successfully wrote info to '/workspace/SimFoundry/deps/BEHAVIOR-1K/OmniGibson/appdata/local/data/Kit/OmniGibson/3.8/0f274e62-a490-41c9-2f73eb9a-21f04151.py.txt''
+2026-12-24T15:00:43Z [246ms] [Warning] [carb.crashreporter-breakpad.plugin] [crash]  RetryCount = '0'
+2026-12-24T15:00:43Z [247ms] [Warning] [carb.crashreporter-breakpad.plugin] [crash]  StartupTime = '1798124304'
+2026-12-24T15:00:43Z [248ms] [Warning] [carb.crashreporter-breakpad.plugin] [crash]  UploadSuccessful = '0'
+2026-12-24T15:00:43Z [249ms] [Warning] [carb.crashreporter-breakpad.plugin] [crash]  UptimeSeconds = '139'
+2026-12-24T15:00:43Z [250ms] [Warning] [carb.crashreporter-breakpad.plugin] [crash]  UserStory = ''
+2026-12-24T15:00:43Z [252ms] [Warning] [carb.crashreporter-breakpad.plugin] [crash]  UserStoryStatus = 'Running in headless mode; not gathering user story'
+2026-12-24T15:00:43Z [253ms] [Warning] [carb.crashreporter-breakpad.plugin] [crash]  Version = '107.3.3+production.229672.69cbf6ad.gl'
+2026-12-24T15:00:43Z [254ms] [Warning] [carb.crashreporter-breakpad.plugin] [crash]  aftermath_enabled = '1'
+2026-12-24T15:00:43Z [255ms] [Warning] [carb.crashreporter-breakpad.plugin] [crash]  aftermath_flags = '3'
+2026-12-24T15:00:43Z [256ms] [Warning] [carb.crashreporter-breakpad.plugin] [crash]  aftermath_status = 'auto-enabled'
+2026-12-24T15:00:43Z [258ms] [Warning] [carb.crashreporter-breakpad.plugin] [crash]  aftermath_version = '2024.1'
+2026-12-24T15:00:43Z [259ms] [Warning] [carb.crashreporter-breakpad.plugin] [crash]  appName = 'OmniGibson'
+2026-12-24T15:00:43Z [260ms] [Warning] [carb.crashreporter-breakpad.plugin] [crash]  appState = 'started'
+2026-12-24T15:00:43Z [261ms] [Warning] [carb.crashreporter-breakpad.plugin] [crash]  appVersion = '3.8.0'
+2026-12-24T15:00:43Z [262ms] [Warning] [carb.crashreporter-breakpad.plugin] [crash]  autoloadExts = ''
+2026-12-24T15:00:43Z [263ms] [Warning] [carb.crashreporter-breakpad.plugin] [crash]  buildBranch = 'production'
+2026-12-24T15:00:43Z [264ms] [Warning] [carb.crashreporter-breakpad.plugin] [crash]  buildCi = 'gl'
+2026-12-24T15:00:43Z [266ms] [Warning] [carb.crashreporter-breakpad.plugin] [crash]  buildConfig = 'release'
+2026-12-24T15:00:43Z [267ms] [Warning] [carb.crashreporter-breakpad.plugin] [crash]  buildGitlabJobName = 'kit-build-release-linux-x86_64'
+2026-12-24T15:00:43Z [268ms] [Warning] [carb.crashreporter-breakpad.plugin] [crash]  buildGitlabJobStage = 'kit-build'
+2026-12-24T15:00:43Z [269ms] [Warning] [carb.crashreporter-breakpad.plugin] [crash]  buildGitlabPipelineID = '34875094'
+2026-12-24T15:00:43Z [270ms] [Warning] [carb.crashreporter-breakpad.plugin] [crash]  buildHash = '69cbf6ad'
+2026-12-24T15:00:43Z [271ms] [Warning] [carb.crashreporter-breakpad.plugin] [crash]  buildMajor = '107'
+2026-12-24T15:00:43Z [273ms] [Warning] [carb.crashreporter-breakpad.plugin] [crash]  buildMinor = '3'
+2026-12-24T15:00:43Z [274ms] [Warning] [carb.crashreporter-breakpad.plugin] [crash]  buildNumber = '229672'
+2026-12-24T15:00:43Z [275ms] [Warning] [carb.crashreporter-breakpad.plugin] [crash]  buildPatch = '3'
+2026-12-24T15:00:43Z [276ms] [Warning] [carb.crashreporter-breakpad.plugin] [crash]  buildVersion = '107.3.3'
+2026-12-24T15:00:43Z [278ms] [Warning] [carb.crashreporter-breakpad.plugin] [crash]  carboniteFrameworkVersion = '206.6+release.9587.07f17b1b.gl'
+2026-12-24T15:00:43Z [278ms] [Warning] [carb.crashreporter-breakpad.plugin] [crash]  carboniteSdkVersion = '206.6+release.9587.07f17b1b.gl'
+2026-12-24T15:00:43Z [279ms] [Warning] [carb.crashreporter-breakpad.plugin] [crash]  commandLine = 'python scripts/pipeline/A_reconstruction/stages/14_create_og_scene.py root_dir=/workspace/SimFoundry/Data scene_name=desk_yardstick_retry s1_video.video_fpath=/workspace/input/desk_yardstick_retry.mp4 s3_ground.detection_model=gemini-3.5-flash s3_ground.frame_selection.vlm_model=gemini-3.5-flash s5_scene.detection_model=gemini-3.5-flash s8_pose.front_pick_model=gemini-3.5-flash s11_sim.vlm_model=gemini-3.5-flash s7_mesh.low_vram=false s5_scene.removal_model=gemini-3-pro-image s6_upsample.model=gemini-3-pro-image s14_og.capture_image=false'
+2026-12-24T15:00:43Z [281ms] [Warning] [carb.crashreporter-breakpad.plugin] [crash]  cpuCoreLimited = '96'
+2026-12-24T15:00:43Z [282ms] [Warning] [carb.crashreporter-breakpad.plugin] [crash]  cpuId = 'Intel64 Family 6 Model 106 Stepping 6'
+2026-12-24T15:00:43Z [283ms] [Warning] [carb.crashreporter-breakpad.plugin] [crash]  cpuLogicalCoresBareMetal = '96'
+2026-12-24T15:00:43Z [284ms] [Warning] [carb.crashreporter-breakpad.plugin] [crash]  cpuName = 'Intel(R) Xeon(R) Gold 6342 CPU @ 2.80GHz'
+2026-12-24T15:00:43Z [285ms] [Warning] [carb.crashreporter-breakpad.plugin] [crash]  cpuPhysicalCoresBareMetal = '48'
+2026-12-24T15:00:43Z [286ms] [Warning] [carb.crashreporter-breakpad.plugin] [crash]  cpuUsageQuota = '7.650000'
+2026-12-24T15:00:43Z [287ms] [Warning] [carb.crashreporter-breakpad.plugin] [crash]  cpuVendor = 'GenuineIntel'
+2026-12-24T15:00:43Z [288ms] [Warning] [carb.crashreporter-breakpad.plugin] [crash]  desktopOrigin = '(0, 0)'
+2026-12-24T15:00:43Z [289ms] [Warning] [carb.crashreporter-breakpad.plugin] [crash]  desktopSize = '1280x720'
+2026-12-24T15:00:43Z [291ms] [Warning] [carb.crashreporter-breakpad.plugin] [crash]  displayCount = '1'
+2026-12-24T15:00:43Z [292ms] [Warning] [carb.crashreporter-breakpad.plugin] [crash]  displayRes_0 = '1280x720x32bit@0Hz'
+2026-12-24T15:00:43Z [293ms] [Warning] [carb.crashreporter-breakpad.plugin] [crash]  environmentName = 'Individual'
+2026-12-24T15:00:43Z [294ms] [Warning] [carb.crashreporter-breakpad.plugin] [crash]  externalBuild = '1'
+2026-12-24T15:00:43Z [295ms] [Warning] [carb.crashreporter-breakpad.plugin] [crash]  gpuDriver_0 = '595.112'
+2026-12-24T15:00:43Z [296ms] [Warning] [carb.crashreporter-breakpad.plugin] [crash]  gpuVRAM_0 = '48305799168'
+2026-12-24T15:00:43Z [297ms] [Warning] [carb.crashreporter-breakpad.plugin] [crash]  gpu_0 = 'NVIDIA A40'
+2026-12-24T15:00:43Z [298ms] [Warning] [carb.crashreporter-breakpad.plugin] [crash]  kitRendererDriverVersion = '595.112'
+2026-12-24T15:00:43Z [299ms] [Warning] [carb.crashreporter-breakpad.plugin] [crash]  lastCommand = 'CreateAttrCommand(node=?,attr_name=state:_sdp_intergraph_downstream_node_handles_,attr_type=?,attr_port=?,attr_default=?,attr_extended_type=?)'
+2026-12-24T15:00:43Z [300ms] [Warning] [carb.crashreporter-breakpad.plugin] [crash]  lastCommands = 'CreateAttrCommand(node=?,attr_name=state:_sdp_intergraph_downstream_node_handles_,attr_type=?,attr_port=?,attr_default=?,attr_extended_type=?),Group,CreateGraphAsNodeCommand(graph_path=/Orchestrator,node_name=Orchestrator,evaluator_name=push,is_global_graph=True,backed_by_usd=True,fc_backing_type=?,pipeline_stage=?,evaluation_mode=?,graph=?),CreateNodeCommand(graph=?,node_path=/Orchestrator/OgnReadFabricTime,node_type=omni.replicator.core.ReadFabricTime,create_usd=True),CreateAttrCommand(node=?,attr_name=state:_sdp_intergraph_downstream_node_handles_,attr_type=?,attr_port=?,attr_default=?,attr_extended_type=?),CreateAttrCommand(node=?,attr_name=state:_sdp_intergraph_downstream_node_handles_,attr_type=?,attr_port=?,attr_default=?,attr_extended_type=?),CreateAttrCommand(node=?,attr_name=state:_sdp_intergraph_downstream_node_handles_,attr_type=?,attr_port=?,attr_default=?,attr_extended_type=?),CreateAttrCommand(node=?,attr_name=state:_sdp_intergraph_downstream_node_handles_,attr_type=?,attr_port=?,attr_default=?,attr_extended_type=?),CreateAttrCommand(node=?,attr_name=state:_sdp_intergraph_downstream_node_handles_,attr_type=?,attr_port=?,attr_default=?,attr_extended_type=?),CreateAttrCommand(node=?,attr_name=state:_sdp_intergraph_downstream_node_handles_,attr_type=?,attr_port=?,attr_default=?,attr_extended_type=?)'
+2026-12-24T15:00:43Z [302ms] [Warning] [carb.crashreporter-breakpad.plugin] [crash]  lib_isaacSim_buildBranch = 'release'
+2026-12-24T15:00:43Z [302ms] [Warning] [carb.crashreporter-breakpad.plugin] [crash]  lib_isaacSim_buildDate = 'Fri Oct 17 03:55:10 2025 +0000'
+2026-12-24T15:00:43Z [303ms] [Warning] [carb.crashreporter-breakpad.plugin] [crash]  lib_isaacSim_buildHash = '9c81211'
+2026-12-24T15:00:43Z [304ms] [Warning] [carb.crashreporter-breakpad.plugin] [crash]  lib_isaacSim_buildRepo = 'https://gitlab-master.nvidia.com/omniverse/isaac/omni_isaac_sim.git'
+2026-12-24T15:00:43Z [306ms] [Warning] [carb.crashreporter-breakpad.plugin] [crash]  lib_isaacSim_buildVersion = '5.1.0-rc.19'
+2026-12-24T15:00:43Z [307ms] [Warning] [carb.crashreporter-breakpad.plugin] [crash]  lib_physx_buildBranch = 'HEAD'
+2026-12-24T15:00:43Z [309ms] [Warning] [carb.crashreporter-breakpad.plugin] [crash]  lib_physx_buildDate = 'Oct-03-2025'
+2026-12-24T15:00:43Z [310ms] [Warning] [carb.crashreporter-breakpad.plugin] [crash]  lib_physx_buildHash = '3a61992'
+2026-12-24T15:00:43Z [311ms] [Warning] [carb.crashreporter-breakpad.plugin] [crash]  lib_physx_buildRepo = 'gitlab-master.nvidia.com/omniverse/physics'
+2026-12-24T15:00:43Z [312ms] [Warning] [carb.crashreporter-breakpad.plugin] [crash]  lib_physx_buildVersion = '107.3.26'
+2026-12-24T15:00:43Z [313ms] [Warning] [carb.crashreporter-breakpad.plugin] [crash]  memoryStats = '(avail/total) RAM: 438.279/503.514GB, Swap: 0/0GB, VM: 1.71799e+10/1.71799e+10GB'
+2026-12-24T15:00:43Z [314ms] [Warning] [carb.crashreporter-breakpad.plugin] [crash]  nvidia-smi = '
+==============NVSMI LOG==============
+
+Timestamp                                              : Thu Dec 24 14:58:32 2026
+Driver Version                                         : 595.112.13
+CUDA Version                                           : 13.2
+
+Attached GPUs                                          : 1
+GPU 00000000:52:00.0
+    Product Name                                       : NVIDIA A40
+    Product Brand                                      : NVIDIA
+    Product Architecture                               : Ampere
+    Display Mode                                       : Requested functionality has been deprecated
+    Display Attached                                   : Yes
+    Display Active                                     : Disabled
+    Persistence Mode                                   : Enabled
+    Addressing Mode                                    : None
+    MIG Mode
+        Current                                        : N/A
+        Pending                                        : N/A
+    Accounting Mode                                    : Disabled
+    Accounting Mode Buffer Size                        : 4000
+    Driver Model
+        Current                                        : N/A
+        Pending                                        : N/A
+    Serial Number                                      : 1322221015878
+    GPU UUID                                           : GPU-9c5c7e84-f5c4-bdca-6a9e-876df0b3cb20
+    GPU PDI                                            : 0x95e1ad251493c29
+    Minor Number                                       : 1
+    VBIOS Version                                      : 94.02.5C.00.03
+    MultiGPU Board                                     : No
+    Board ID                                           : 0x5200
+    Board Part Number                                  : 900-2G133-0000-000
+    GPU Part Number                                    : 2235-895-A1
+    FRU Part Number                                    : N/A
+    Platform Info
+        Chassis Serial Number                          : N/A
+        Slot Number                                    : N/A
+        Tray Index                                     : N/A
+        Host ID                                        : N/A
+        Peer Type                                      : N/A
+        Module Id                                      : 1
+        GPU Fabric GUID                                : N/A
+    Inforom Version
+        Image Version                                  : G133.0200.00.05
+        OEM Object                                     : 2.0
+        ECC Object                                     : 6.16
+        Power Management Object                        : N/A
+    Inforom BBX Object Flush
+        Latest Timestamp                               : N/A
+        Latest Duration                                : N/A
+    GPU Operation Mode
+        Current                                        : N/A
+        Pending                                        : N/A
+    GPU C2C Mode                                       : N/A
+    GPU Virtualization Mode
+        Virtualization Mode                            : None
+        Host VGPU Mode                                 : N/A
+        vGPU Heterogeneous Mode                        : N/A
+    GPU Recovery Action                                : None
+    GSP Firmware Version                               : 595.112.13
+    IBMNPU
+        Relaxed Ordering Mode                          : N/A
+    PCI
+        Bus                                            : 0x52
+        Device                                         : 0x00
+        Domain                                         : 0x0000
+        Base Classcode                                 : 0x3
+        Sub Classcode                                  : 0x2
+        Device Id                                      : 0x223510DE
+        Bus Id                                         : 00000000:52:00.0
+        Sub System Id                                  : 0x145A10DE
+        GPU Link Info
+            PCIe Generation
+                Max                                    : 4
+                Current                                : 4
+                Device Current                         : 4
+                Device Max                             : 4
+                Host Max                               : 4
+            Link Width
+                Max                                    : 16x
+                Current                                : 16x
+        Bridge Chip
+            Type                                       : N/A
+            Firmware                                   : N/A
+        Replays Since Reset                            : 0
+        Replay Number Rollovers                        : 0
+        Tx Throughput                                  : 439 KB/s
+        Rx Throughput                                  : 341 KB/s
+        Atomic Caps Outbound                           : N/A
+        Atomic Caps Inbound                            : N/A
+    Fan Speed                                          : 0 %
+    Performance State                                  : P0
+    Clocks Event Reasons
+        Idle                                           : Not Active
+        Applications Clocks Setting                    : Not Active
+        SW Power Cap                                   : Not Active
+        HW Slowdown                                    : Not Active
+            HW Thermal Slowdown                        : Not Active
+            HW Power Brake Slowdown                    : Not Active
+        Sync Boost                                     : Not Active
+        SW Thermal Slowdown                            : Not Active
+        Display Clock Setting                          : Not Active
+    Clocks Event Reasons Counters
+        SW Power Capping                               : 507376389402 us
+        Sync Boost                                     : 0 us
+        SW Thermal Slowdown                            : 0 us
+        HW Thermal Slowdown                            : 0 us
+        HW Power Braking                               : 0 us
+    Sparse Operation Mode                              : N/A
+    FB Memory Usage
+        Total                                          : 46068 MiB
+        Reserved                                       : 578 MiB
+        Used                                           : 273 MiB
+        Free                                           : 45218 MiB
+    BAR1 Memory Usage
+        Total                                          : 65536 MiB
+        Used                                           : 272 MiB
+        Free                                           : 65264 MiB
+    Conf Compute Protected Memory Usage
+        Total                                          : 0 MiB
+        Used                                           : 0 MiB
+        Free                                           : 0 MiB
+    Compute Mode                                       : Default
+    Utilization
+        GPU                                            : 0 %
+        Memory                                         : 0 %
+        Encoder                                        : 0 %
+        Decoder                                        : 0 %
+        JPEG                                           : 0 %
+        OFA                                            : 0 %
+    Encoder Stats
+        Active Sessions                                : 0
+        Average FPS                                    : 0
+        Average Latency                                : 0
+    FBC Stats
+        Active Sessions                                : 0
+        Average FPS                                    : 0
+        Average Latency                                : 0
+    DRAM Encryption Mode
+        Current                                        : N/A
+        Pending                                        : N/A
+    ECC Mode
+        Current                                        : Enabled
+        Pending                                        : Enabled
+    ECC Errors
+        Volatile
+            SRAM Correctable                           : 0
+            SRAM Uncorrectable Parity                  : 0
+            SRAM Uncorrectable SEC-DED                 : 0
+            DRAM Correctable                           : 0
+            DRAM Uncorrectable                         : 0
+        Aggregate
+            SRAM Correctable                           : 0
+            SRAM Uncorrectable Parity                  : 0
+            SRAM Uncorrectable SEC-DED                 : 0
+            DRAM Correctable                           : 67
+            DRAM Uncorrectable                         : 0
+            SRAM Threshold Exceeded                    : No
+        Aggregate Uncorrectable SRAM Sources
+            SRAM L2                                    : 0
+            SRAM SM                                    : 0
+            SRAM Microcontroller                       : 0
+            SRAM PCIE                                  : 0
+            SRAM Other                                 : 0
+        Channel Repair Pending                         : No
+        TPC Repair Pending                             : No
+        Unrepairable Memory                            : N/A
+    Retired Pages
+        Single Bit ECC                                 : N/A
+        Double Bit ECC                                 : N/A
+        Pending Page Blacklist                         : N/A
+    Remapped Rows
+        Correctable Error                              : 1
+        Inactive Correctable Error                     : 0
+        Uncorrectable Error                            : 0
+        Inactive Uncorrectable Error                   : 0
+        Pending                                        : No
+        Remapping Failure Occurred                     : No
+        Bank Remap Availability Histogram
+            Max                                        : 192 bank(s)
+            High                                       : 0 bank(s)
+            Partial                                    : 0 bank(s)
+            Low                                        : 0 bank(s)
+            None                                       : 0 bank(s)
+    Temperature
+        GPU Current Temp                               : 29 C
+        GPU T.Limit Temp                               : N/A
+        GPU Shutdown Temp                              : 98 C
+        GPU Slowdown Temp                              : 95 C
+        GPU Max Operating Temp                         : 88 C
+        GPU Target Temperature                         : N/A
+        Memory Current Temp                            : N/A
+        Memory Max Operating Temp                      : N/A
+    GPU Power Readings
+        Average Power Draw                             : 101.34 W
+        Instantaneous Power Draw                       : 101.35 W
+        Current Power Limit                            : 300.00 W
+        Requested Power Limit                          : 300.00 W
+        Default Power Limit                            : 300.00 W
+        Min Power Limit                                : 100.00 W
+        Max Power Limit                                : 300.00 W
+    GPU Memory Power Readings 
+        Average Power Draw                             : N/A
+        Instantaneous Power Draw                       : N/A
+    Module Power Readings
+        Average Power Draw                             : N/A
+        Instantaneous Power Draw                       : N/A
+        Current Power Limit                            : N/A
+        Requested Power Limit                          : N/A
+        Default Power Limit                            : N/A
+        Min Power Limit                                : N/A
+        Max Power Limit                                : N/A
+    Power Smoothing                                    : N/A
+    Workload Power Profiles
+        Requested Profiles                             : N/A
+        Enforced Profiles                              : N/A
+    EDPp Multiplier                                    : N/A
+    Clocks
+        Graphics                                       : 1740 MHz
+        SM                                             : 1740 MHz
+        Memory                                         : 7251 MHz
+        Video                                          : 1530 MHz
+    Applications Clocks
+        Graphics                                       : Requested functionality has been deprecated
+        Memory                                         : Requested functionality has been deprecated
+    Default Applications Clocks
+        Graphics                                       : Requested functionality has been deprecated
+        Memory                                         : Requested functionality has been deprecated
+    Deferred Clocks
+        Memory                                         : N/A
+    Max Clocks
+        Graphics                                       : 1740 MHz
+        SM                                             : 1740 MHz
+        Memory                                         : 7251 MHz
+        Video                                          : 1530 MHz
+    Max Customer Boost Clocks
+        Graphics                                       : 1740 MHz
+    Clock Policy
+        Auto Boost                                     : N/A
+        Auto Boost Default                             : N/A
+    Fabric
+        State                                          : N/A
+        Status                                         : N/A
+        CliqueId                                       : N/A
+        ClusterUUID                                    : N/A
+        Health
+            Summary                                    : N/A
+            Bandwidth                                  : N/A
+            Route Recovery in progress                 : N/A
+            Route Unhealthy                            : N/A
+            Access Timeout Recovery                    : N/A
+            Incorrect Configuration                    : N/A
+            Partition Assigned                         : N/A
+    Processes
+        GPU instance ID                   : N/A
+        Compute instance ID               : N/A
+        Process ID                        : 10374
+            Type                          : C
+            Name                          : python
+            Used GPU Memory               : 264 MiB
+    Capabilities
+        EGM                                            : disabled
+
+'
+2026-12-24T15:00:43Z [315ms] [Warning] [carb.crashreporter-breakpad.plugin] [crash]  osDistro = 'ubuntu'
+2026-12-24T15:00:43Z [317ms] [Warning] [carb.crashreporter-breakpad.plugin] [crash]  osName = '24.04.5 LTS (Noble Numbat)'
+2026-12-24T15:00:43Z [318ms] [Warning] [carb.crashreporter-breakpad.plugin] [crash]  osVersion = '24.04.5'
+2026-12-24T15:00:43Z [319ms] [Warning] [carb.crashreporter-breakpad.plugin] [crash]  portableMode = '1'
+2026-12-24T15:00:43Z [320ms] [Warning] [carb.crashreporter-breakpad.plugin] [crash]  primaryDisplayRes = '1280x720x32bit@0Hz'
+2026-12-24T15:00:43Z [321ms] [Warning] [carb.crashreporter-breakpad.plugin] [crash]  runEnvironment = 'Individual'
+2026-12-24T15:00:43Z [322ms] [Warning] [carb.crashreporter-breakpad.plugin] [crash]  runningInContainer = '1'
+2026-12-24T15:00:43Z [323ms] [Warning] [carb.crashreporter-breakpad.plugin] [crash]  shaderdb_debugSymbols = '0'
+2026-12-24T15:00:43Z [324ms] [Warning] [carb.crashreporter-breakpad.plugin] [crash]  shaderdb_dumpIncludeOverrides = '0'
+2026-12-24T15:00:43Z [325ms] [Warning] [carb.crashreporter-breakpad.plugin] [crash]  shaderdb_dumpIntermediates = '0'
+2026-12-24T15:00:43Z [326ms] [Warning] [carb.crashreporter-breakpad.plugin] [crash]  shaderdb_obfuscateCode = '1'
+2026-12-24T15:00:43Z [327ms] [Warning] [carb.crashreporter-breakpad.plugin] [crash]  shaderdb_optimizationLevel = '1'
+2026-12-24T15:00:43Z [328ms] [Warning] [carb.crashreporter-breakpad.plugin] [crash]  systemInfo = '
+|---------------------------------------------------------------------------------------------|
+| Driver Version: 595.112.13    | Graphics API: Vulkan
+|=============================================================================================|
+| GPU | Name                             | Active | LDA | GPU Memory | Vendor-ID | LUID       |
+|     |                                  |        |     |            | Device-ID | UUID       |
+|     |                                  |        |     |            | Bus-ID    |            |
+|---------------------------------------------------------------------------------------------|
+| 0   | NVIDIA A40                       | Yes: 0 |     | 46068   MB | 10de      | 0          |
+|     |                                  |        |     |            | 2235      | 9c5c7e84.. |
+|     |                                  |        |     |            | 52        |            |
+|=============================================================================================|
+| OS: 24.04.5 LTS (Noble Numbat) ubuntu, Version: 24.04.5, Kernel: 6.8.0-149-generic
+| XServer Vendor: The X.Org Foundation, XServer Version: 12101011 (1.21.1.11)
+| Processor: Intel(R) Xeon(R) Gold 6342 CPU @ 2.80GHz
+| Bare Metal Cores: 48 | Bare Metal Logical Cores: 96
+| Core Usage Quota: 7.65
+|---------------------------------------------------------------------------------------------|
+| Total Memory (MB): 47683 | Free Memory: 43160
+| Total Page/Swap (MB): 0 | Free Page/Swap: 0
+|---------------------------------------------------------------------------------------------|
+'
+2026-12-24T15:00:43Z [329ms] [Warning] [carb.crashreporter-breakpad.plugin] [crash]  telemetrySessionId = '6059893476306761899'
+2026-12-24T15:00:43Z [330ms] [Warning] [carb.crashreporter-breakpad.plugin] [crash]  terminatedByAbort = '0'
+2026-12-24T15:00:43Z [331ms] [Warning] [carb.crashreporter-breakpad.plugin] [crash]  totalRamBareMetalMB = '515597'
+2026-12-24T15:00:43Z [332ms] [Warning] [carb.crashreporter-breakpad.plugin] [crash]  totalRamLimitedMB = '47683'
+2026-12-24T15:00:43Z [333ms] [Warning] [carb.crashreporter-breakpad.plugin] [crash]  totalSwapBareMetalMB = '0'
+2026-12-24T15:00:43Z [334ms] [Warning] [carb.crashreporter-breakpad.plugin] [crash]  totalSwapLimitedMB = '0'
+2026-12-24T15:00:43Z [335ms] [Warning] [carb.crashreporter-breakpad.plugin] [crash]  userId = 'default'
+2026-12-24T15:00:43Z [336ms] [Warning] [carb.crashreporter-breakpad.plugin] [crash]  workingDirectory = '/workspace/SimFoundry/scripts/cfg'
+2026-12-24T15:00:43Z [337ms] [Fatal] [carb.crashreporter-breakpad.plugin] [crash] Thread 10374 backtrace follows:
+2026-12-24T15:00:43Z [354ms] [Fatal] [carb.crashreporter-breakpad.plugin] 000: libc.so.6!__sigaction+0x50 (??:?)
+2026-12-24T15:00:43Z [365ms] [Fatal] [carb.crashreporter-breakpad.plugin] 001: libomni.syntheticdata.plugin.so!std::__throw_bad_variant_access(char const*)+0xaff87 (??:?)
+2026-12-24T15:00:43Z [375ms] [Fatal] [carb.crashreporter-breakpad.plugin] 002: libomni.syntheticdata.plugin.so!std::__throw_bad_variant_access(char const*)+0xb0378 (??:?)
+2026-12-24T15:00:43Z [385ms] [Fatal] [carb.crashreporter-breakpad.plugin] 003: libomni.graph.core.plugin.so!std::__detail::_Map_base<omni::graph::core::GraphPipelineStage, std::pair<omni::graph::core::GraphPipelineStage const, std::recursive_mutex>, std::allocator<std::pair<omni::graph::core::GraphPipelineStage const, std::recursive_mutex> >, std::__detail::_Select1st, std::equal_to<omni::graph::core::GraphPipelineStage>, std::hash<omni::graph::core::GraphPipelineStage>, std::__detail::_Mod_range_hashing, std::__detail::_Default_ranged_hash, std::__detail::_Prime_rehash_policy, std::__detail::_Hashtable_traits<false, false, true>, true>::operator[](omni::graph::core::GraphPipelineStage&&)+0x43259 (??:?)
+2026-12-24T15:00:43Z [400ms] [Fatal] [carb.crashreporter-breakpad.plugin] 004: libomni.graph.core.plugin.so!std::__detail::_Map_base<omni::graph::core::GraphPipelineStage, std::pair<omni::graph::core::GraphPipelineStage const, std::recursive_mutex>, std::allocator<std::pair<omni::graph::core::GraphPipelineStage const, std::recursive_mutex> >, std::__detail::_Select1st, std::equal_to<omni::graph::core::GraphPipelineStage>, std::hash<omni::graph::core::GraphPipelineStage>, std::__detail::_Mod_range_hashing, std::__detail::_Default_ranged_hash, std::__detail::_Prime_rehash_policy, std::__detail::_Hashtable_traits<false, false, true>, true>::operator[](omni::graph::core::GraphPipelineStage&&)+0x605dd (??:?)
+2026-12-24T15:00:44Z [415ms] [Fatal] [carb.crashreporter-breakpad.plugin] 005: libomni.graph.core.plugin.so!std::__detail::_Map_base<omni::graph::core::GraphPipelineStage, std::pair<omni::graph::core::GraphPipelineStage const, std::recursive_mutex>, std::allocator<std::pair<omni::graph::core::GraphPipelineStage const, std::recursive_mutex> >, std::__detail::_Select1st, std::equal_to<omni::graph::core::GraphPipelineStage>, std::hash<omni::graph::core::GraphPipelineStage>, std::__detail::_Mod_range_hashing, std::__detail::_Default_ranged_hash, std::__detail::_Prime_rehash_policy, std::__detail::_Hashtable_traits<false, false, true>, true>::operator[](omni::graph::core::GraphPipelineStage&&)+0x5f25b (??:?)
+2026-12-24T15:00:44Z [430ms] [Fatal] [carb.crashreporter-breakpad.plugin] 006: libomni.graph.core.plugin.so!std::__detail::_Map_base<omni::graph::core::GraphPipelineStage, std::pair<omni::graph::core::GraphPipelineStage const, std::recursive_mutex>, std::allocator<std::pair<omni::graph::core::GraphPipelineStage const, std::recursive_mutex> >, std::__detail::_Select1st, std::equal_to<omni::graph::core::GraphPipelineStage>, std::hash<omni::graph::core::GraphPipelineStage>, std::__detail::_Mod_range_hashing, std::__detail::_Default_ranged_hash, std::__detail::_Prime_rehash_policy, std::__detail::_Hashtable_traits<false, false, true>, true>::operator[](omni::graph::core::GraphPipelineStage&&)+0x5fd8d (??:?)
+2026-12-24T15:00:44Z [444ms] [Fatal] [carb.crashreporter-breakpad.plugin] 007: libomni.graph.core.plugin.so!std::vector<unsigned long, std::allocator<unsigned long> >::_M_default_append(unsigned long)+0x1829d (??:?)
+2026-12-24T15:00:44Z [458ms] [Fatal] [carb.crashreporter-breakpad.plugin] 008: libomni.graph.core.plugin.so!std::vector<unsigned long, std::allocator<unsigned long> >::_M_default_append(unsigned long)+0x1860d (??:?)
+2026-12-24T15:00:44Z [473ms] [Fatal] [carb.crashreporter-breakpad.plugin] 009: libomni.graph.core.plugin.so!std::__detail::_Map_base<omni::graph::core::GraphPipelineStage, std::pair<omni::graph::core::GraphPipelineStage const, std::recursive_mutex>, std::allocator<std::pair<omni::graph::core::GraphPipelineStage const, std::recursive_mutex> >, std::__detail::_Select1st, std::equal_to<omni::graph::core::GraphPipelineStage>, std::hash<omni::graph::core::GraphPipelineStage>, std::__detail::_Mod_range_hashing, std::__detail::_Default_ranged_hash, std::__detail::_Prime_rehash_policy, std::__detail::_Hashtable_traits<false, false, true>, true>::operator[](omni::graph::core::GraphPipelineStage&&)+0x5fea7 (??:?)
+2026-12-24T15:00:44Z [486ms] [Fatal] [carb.crashreporter-breakpad.plugin] 010: libomni.graph.core.plugin.so!std::__detail::_Map_base<omni::graph::core::GraphPipelineStage, std::pair<omni::graph::core::GraphPipelineStage const, std::recursive_mutex>, std::allocator<std::pair<omni::graph::core::GraphPipelineStage const, std::recursive_mutex> >, std::__detail::_Select1st, std::equal_to<omni::graph::core::GraphPipelineStage>, std::hash<omni::graph::core::GraphPipelineStage>, std::__detail::_Mod_range_hashing, std::__detail::_Default_ranged_hash, std::__detail::_Prime_rehash_policy, std::__detail::_Hashtable_traits<false, false, true>, true>::operator[](omni::graph::core::GraphPipelineStage&&)+0x5f25b (??:?)
+2026-12-24T15:00:44Z [502ms] [Fatal] [carb.crashreporter-breakpad.plugin] 011: libomni.graph.core.plugin.so!std::__detail::_Map_base<omni::graph::core::GraphPipelineStage, std::pair<omni::graph::core::GraphPipelineStage const, std::recursive_mutex>, std::allocator<std::pair<omni::graph::core::GraphPipelineStage const, std::recursive_mutex> >, std::__detail::_Select1st, std::equal_to<omni::graph::core::GraphPipelineStage>, std::hash<omni::graph::core::GraphPipelineStage>, std::__detail::_Mod_range_hashing, std::__detail::_Default_ranged_hash, std::__detail::_Prime_rehash_policy, std::__detail::_Hashtable_traits<false, false, true>, true>::operator[](omni::graph::core::GraphPipelineStage&&)+0x5fd8d (??:?)
+2026-12-24T15:00:44Z [516ms] [Fatal] [carb.crashreporter-breakpad.plugin] 012: libomni.graph.core.plugin.so!carbOnPluginPreStartup+0x1d4f (??:?)
+2026-12-24T15:00:44Z [531ms] [Fatal] [carb.crashreporter-breakpad.plugin] 013: libomni.graph.core.plugin.so!carbOnPluginShutdown+0x22b (??:?)
+2026-12-24T15:00:44Z [549ms] [Fatal] [carb.crashreporter-breakpad.plugin] 014: libcarb.so!omniCoreStart+0x617a (??:?)
+2026-12-24T15:00:44Z [563ms] [Fatal] [carb.crashreporter-breakpad.plugin] 015: libcarb.so!quickReleaseFrameworkAndTerminate+0x10305 (??:?)
+2026-12-24T15:00:44Z [576ms] [Fatal] [carb.crashreporter-breakpad.plugin] 016: libcarb.so!omniCoreStart+0x106fc (??:?)
+2026-12-24T15:00:44Z [588ms] [Fatal] [carb.crashreporter-breakpad.plugin] 017: libcarb.so!quickReleaseFrameworkAndTerminate+0xa6d5 (??:?)
+2026-12-24T15:00:44Z [600ms] [Fatal] [carb.crashreporter-breakpad.plugin] 018: libcarb.scripting-python.plugin.so!carbOnPluginStartup+0x1691 (??:?)
+2026-12-24T15:00:44Z [612ms] [Fatal] [carb.crashreporter-breakpad.plugin] 019: libcarb.scripting-python.plugin.so!std::__detail::_Map_base<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::pair<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const, void*>, std::allocator<std::pair<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const, void*> >, std::__detail::_Select1st, std::equal_to<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > >, std::hash<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > >, std::__detail::_Mod_range_hashing, std::__detail::_Default_ranged_hash, std::__detail::_Prime_rehash_policy, std::__detail::_Hashtable_traits<true, false, true>, true>::operator[](std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >&&)+0x5d26 (??:?)
+/usr/bin/addr2line: 'python': No such file
+2026-12-24T15:00:44Z [622ms] [Fatal] [carb.crashreporter-breakpad.plugin] 020: python!cfunction_call+0x36
+/usr/bin/addr2line: 'python': No such file
+2026-12-24T15:00:44Z [630ms] [Fatal] [carb.crashreporter-breakpad.plugin] 021: python!PyObject_Call+0xbe
+/usr/bin/addr2line: 'python': No such file
+2026-12-24T15:00:44Z [639ms] [Fatal] [carb.crashreporter-breakpad.plugin] 022: python!atexit_callfuncs+0x43
+/usr/bin/addr2line: 'python': No such file
+2026-12-24T15:00:44Z [648ms] [Fatal] [carb.crashreporter-breakpad.plugin] 023: python!Py_FinalizeEx+0x53
+/usr/bin/addr2line: 'python': No such file
+2026-12-24T15:00:44Z [657ms] [Fatal] [carb.crashreporter-breakpad.plugin] 024: python!Py_Exit+0x8
+/usr/bin/addr2line: 'python': No such file
+2026-12-24T15:00:44Z [665ms] [Fatal] [carb.crashreporter-breakpad.plugin] 025: python!handle_system_exit+0x29
+/usr/bin/addr2line: 'python': No such file
+2026-12-24T15:00:44Z [675ms] [Fatal] [carb.crashreporter-breakpad.plugin] 026: python!PyErr_PrintEx+0x11
+/usr/bin/addr2line: 'python': No such file
+2026-12-24T15:00:44Z [684ms] [Fatal] [carb.crashreporter-breakpad.plugin] 027: python!_PyRun_SimpleFileObject.cold+0xd9
+/usr/bin/addr2line: 'python': No such file
+2026-12-24T15:00:44Z [694ms] [Fatal] [carb.crashreporter-breakpad.plugin] 028: python!_PyRun_AnyFileObject+0x44
+/usr/bin/addr2line: 'python': No such file
+2026-12-24T15:00:44Z [704ms] [Fatal] [carb.crashreporter-breakpad.plugin] 029: python!Py_RunMain+0x277
+/usr/bin/addr2line: 'python': No such file
+2026-12-24T15:00:44Z [721ms] [Fatal] [carb.crashreporter-breakpad.plugin] 030: python!Py_BytesMain+0x37
+2026-12-24T15:00:44Z [746ms] [Fatal] [carb.crashreporter-breakpad.plugin] 031: libc.so.6!__libc_init_first+0x8a (??:?)
+2026-12-24T15:00:44Z [763ms] [Fatal] [carb.crashreporter-breakpad.plugin] 032: libc.so.6!__libc_start_main+0x8b (??:?)
+/usr/bin/addr2line: 'python': No such file
+2026-12-24T15:00:44Z [773ms] [Fatal] [carb.crashreporter-breakpad.plugin] 033: python!_start+0x29
+[Stage 14] Create OmniGibson scene
+[Stage 14] cmd: mamba run -n simfoundry python scripts/pipeline/A_reconstruction/stages/14_create_og_scene.py root_dir=/workspace/SimFoundry/Data scene_name=desk_yardstick_retry s1_video.video_fpath=/workspace/input/desk_yardstick_retry.mp4 s3_ground.detection_model=gemini-3.5-flash s3_ground.frame_selection.vlm_model=gemini-3.5-flash s5_scene.detection_model=gemini-3.5-flash s8_pose.front_pick_model=gemini-3.5-flash s11_sim.vlm_model=gemini-3.5-flash s7_mesh.low_vram=false s5_scene.removal_model=gemini-3-pro-image s6_upsample.model=gemini-3-pro-image s14_og.capture_image=false
+[Pipeline] total wall time: 3m 23.06s
+Traceback (most recent call last):
+  File "/workspace/SimFoundry/scripts/pipeline/A_reconstruction/run_reconstruction.py", line 72, in <module>
+    main()
+  File "/workspace/SimFoundry/scripts/pipeline/A_reconstruction/run_reconstruction.py", line 43, in main
+    run_pipeline(
+  File "/workspace/SimFoundry/simfoundry/pipeline/orchestrator.py", line 526, in run_pipeline
+    durations[spec.stage_id] = run_stage(
+                               ^^^^^^^^^^
+  File "/workspace/SimFoundry/simfoundry/pipeline/orchestrator.py", line 356, in run_stage
+    subprocess.run(cmd, cwd=cwd, check=True, env=env)
+  File "/workspace/miniforge3/envs/simfoundry/lib/python3.11/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['mamba', 'run', '-n', 'simfoundry', 'python', 'scripts/pipeline/A_reconstruction/stages/14_create_og_scene.py', 'root_dir=/workspace/SimFoundry/Data', 'scene_name=desk_yardstick_retry', 's1_video.video_fpath=/workspace/input/desk_yardstick_retry.mp4', 's3_ground.detection_model=gemini-3.5-flash', 's3_ground.frame_selection.vlm_model=gemini-3.5-flash', 's5_scene.detection_model=gemini-3.5-flash', 's8_pose.front_pick_model=gemini-3.5-flash', 's11_sim.vlm_model=gemini-3.5-flash', 's7_mesh.low_vram=false', 's5_scene.removal_model=gemini-3-pro-image', 's6_upsample.model=gemini-3-pro-image', 's14_og.capture_image=false']' returned non-zero exit status 139.
+2026-12-24T15:00:46Z STAGE14_EXIT=1
+ca-mtl-1-vast.runpod.net:/runpodfs/networkvolumes/83dob8euon  261G  173G   88G  67% /workspace
+2026-12-24T15:00:46Z STAGE14_DONE rc=1

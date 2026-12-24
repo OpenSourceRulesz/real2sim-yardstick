@@ -1,0 +1,149 @@
+{
+  "invariants": {
+    "s11_scene_objects": 0,
+    "s1_subsampled_frames": 15,
+    "s5_object_categories": 0,
+    "s6_upsampled_objects": 0,
+    "s7_textured_meshes": 0,
+    "s8_pose_infos": 0
+  },
+  "manifest_signature": "ab376c44c1f490bb0de9170a4531470abecdfd05f0cc00a672c8d1149659fc94",
+  "scene_dir": "/workspace/SimFoundry/Data/desk_yardstick",
+  "stages": {
+    "10_compile": {
+      "exists": false,
+      "file_count": 0,
+      "stage_info": {
+        "exists": false,
+        "success": null
+      },
+      "total_bytes": 0
+    },
+    "11_sim": {
+      "exists": false,
+      "file_count": 0,
+      "stage_info": {
+        "exists": false,
+        "success": null
+      },
+      "total_bytes": 0
+    },
+    "12_physics": {
+      "exists": false,
+      "file_count": 0,
+      "stage_info": {
+        "exists": false,
+        "success": null
+      },
+      "total_bytes": 0
+    },
+    "13_usd": {
+      "exists": false,
+      "file_count": 0,
+      "stage_info": {
+        "exists": false,
+        "success": null
+      },
+      "total_bytes": 0
+    },
+    "14_og": {
+      "exists": false,
+      "file_count": 0,
+      "stage_info": {
+        "exists": false,
+        "success": null
+      },
+      "total_bytes": 0
+    },
+    "1_video": {
+      "exists": true,
+      "file_count": 3076,
+      "stage_info": {
+        "exists": true,
+        "success": true
+      },
+      "total_bytes": 12186833645
+    },
+    "2_da": {
+      "exists": true,
+      "file_count": 2,
+      "stage_info": {
+        "exists": true,
+        "success": true
+      },
+      "total_bytes": 9902798
+    },
+    "2_depth": {
+      "exists": false,
+      "file_count": 0,
+      "stage_info": {
+        "exists": false,
+        "success": null
+      },
+      "total_bytes": 0
+    },
+    "3_ground": {
+      "exists": true,
+      "file_count": 10,
+      "stage_info": {
+        "exists": true,
+        "success": true
+      },
+      "total_bytes": 3552088
+    },
+    "4_frame": {
+      "exists": false,
+      "file_count": 0,
+      "stage_info": {
+        "exists": false,
+        "success": null
+      },
+      "total_bytes": 0
+    },
+    "5_scene": {
+      "exists": false,
+      "file_count": 0,
+      "stage_info": {
+        "exists": false,
+        "success": null
+      },
+      "total_bytes": 0
+    },
+    "6_upsample": {
+      "exists": false,
+      "file_count": 0,
+      "stage_info": {
+        "exists": false,
+        "success": null
+      },
+      "total_bytes": 0
+    },
+    "7_mesh": {
+      "exists": false,
+      "file_count": 0,
+      "stage_info": {
+        "exists": false,
+        "success": null
+      },
+      "total_bytes": 0
+    },
+    "8_pose": {
+      "exists": false,
+      "file_count": 0,
+      "stage_info": {
+        "exists": false,
+        "success": null
+      },
+      "total_bytes": 0
+    },
+    "9_articulate": {
+      "exists": false,
+      "file_count": 0,
+      "stage_info": {
+        "exists": false,
+        "success": null
+      },
+      "total_bytes": 0
+    }
+  }
+}

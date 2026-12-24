@@ -1,0 +1,425 @@
+{
+  "manifest_id": "desk_ground_truth_20261223",
+  "combined_score": null,
+  "note": "per-field only; no combined score by design",
+  "objects": {
+    "desk_001": {
+      "dimensions_m": {
+        "status": "scored",
+        "per_axis": [
+          {
+            "status": "scored",
+            "reference_value": 0.4953,
+            "reference_uncertainty": 0.00635,
+            "reference_interval": [
+              0.48895,
+              0.50165
+            ],
+            "converter_value": 0.4953,
+            "absolute_error": 0.0,
+            "relative_error": 0.0,
+            "within_reference_interval": true
+          },
+          {
+            "status": "scored",
+            "reference_value": 1.0033,
+            "reference_uncertainty": 0.00635,
+            "reference_interval": [
+              0.9969500000000001,
+              1.0096500000000002
+            ],
+            "converter_value": 1.0033,
+            "absolute_error": 0.0,
+            "relative_error": 0.0,
+            "within_reference_interval": true
+          },
+          {
+            "status": "scored",
+            "reference_value": 0.7493,
+            "reference_uncertainty": 0.00635,
+            "reference_interval": [
+              0.74295,
+              0.7556499999999999
+            ],
+            "converter_value": 0.7493,
+            "absolute_error": 0.0,
+            "relative_error": 0.0,
+            "within_reference_interval": true
+          }
+        ],
+        "sorted_dimension_absolute_error_m": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "axis_note": "per_axis valid only if converter axes match manifest x=width,y=depth,z=height; sorted error is axis-free but loses orientation"
+      },
+      "mass_kg": {
+        "status": "unknown",
+        "reason": "reference unknown; accuracy undeterminable",
+        "converter_value": null
+      },
+      "friction_static": {
+        "status": "unknown",
+        "reason": "reference unknown; accuracy undeterminable",
+        "converter_value": null
+      },
+      "friction_dynamic": {
+        "status": "unknown",
+        "reason": "reference unknown; accuracy undeterminable",
+        "converter_value": null
+      },
+      "restitution": {
+        "status": "unknown",
+        "reason": "reference unknown; accuracy undeterminable",
+        "converter_value": null
+      },
+      "center_of_mass_m": {
+        "status": "unknown",
+        "reason": "reference unknown",
+        "converter_value": null
+      }
+    },
+    "desk_002_akai_mpk_mini": {
+      "dimensions_m": {
+        "status": "scored",
+        "per_axis": [
+          {
+            "status": "scored",
+            "reference_value": 0.174625,
+            "reference_uncertainty": 0.001587,
+            "reference_interval": [
+              0.173038,
+              0.176212
+            ],
+            "converter_value": 0.174625,
+            "absolute_error": 0.0,
+            "relative_error": 0.0,
+            "within_reference_interval": true
+          },
+          {
+            "status": "scored",
+            "reference_value": 0.3175,
+            "reference_uncertainty": 0.00635,
+            "reference_interval": [
+              0.31115,
+              0.32385
+            ],
+            "converter_value": 0.3175,
+            "absolute_error": 0.0,
+            "relative_error": 0.0,
+            "within_reference_interval": true
+          },
+          {
+            "status": "scored",
+            "reference_value": 0.04826,
+            "reference_uncertainty": 0.00127,
+            "reference_interval": [
+              0.04699,
+              0.04953
+            ],
+            "converter_value": 0.04826,
+            "absolute_error": 0.0,
+            "relative_error": 0.0,
+            "within_reference_interval": true
+          }
+        ],
+        "sorted_dimension_absolute_error_m": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "axis_note": "per_axis valid only if converter axes match manifest x=width,y=depth,z=height; sorted error is axis-free but loses orientation"
+      },
+      "mass_kg": {
+        "status": "scored",
+        "reference_value": 0.884505,
+        "reference_uncertainty": 0.002268,
+        "reference_interval": [
+          0.8822369999999999,
+          0.886773
+        ],
+        "converter_value": 0.884505,
+        "absolute_error": 0.0,
+        "relative_error": 0.0,
+        "within_reference_interval": true
+      },
+      "friction_static": {
+        "status": "unknown",
+        "reason": "reference unknown; accuracy undeterminable",
+        "converter_value": null
+      },
+      "friction_dynamic": {
+        "status": "unknown",
+        "reason": "reference unknown; accuracy undeterminable",
+        "converter_value": null
+      },
+      "restitution": {
+        "status": "unknown",
+        "reason": "reference unknown; accuracy undeterminable",
+        "converter_value": null
+      },
+      "center_of_mass_m": {
+        "status": "unknown",
+        "reason": "reference unknown",
+        "converter_value": null
+      }
+    },
+    "desk_003_water_bottle": {
+      "dimensions_m": {
+        "status": "scored",
+        "per_axis": [
+          {
+            "status": "scored",
+            "reference_value": 0.06985,
+            "reference_uncertainty": 0.003175,
+            "reference_interval": [
+              0.066675,
+              0.07302499999999999
+            ],
+            "converter_value": 0.06985,
+            "absolute_error": 0.0,
+            "relative_error": 0.0,
+            "within_reference_interval": true
+          },
+          {
+            "status": "scored",
+            "reference_value": 0.06985,
+            "reference_uncertainty": 0.003175,
+            "reference_interval": [
+              0.066675,
+              0.07302499999999999
+            ],
+            "converter_value": 0.06985,
+            "absolute_error": 0.0,
+            "relative_error": 0.0,
+            "within_reference_interval": true
+          },
+          {
+            "status": "scored",
+            "reference_value": 0.2032,
+            "reference_uncertainty": 0.0127,
+            "reference_interval": [
+              0.1905,
+              0.21589999999999998
+            ],
+            "converter_value": 0.2032,
+            "absolute_error": 0.0,
+            "relative_error": 0.0,
+            "within_reference_interval": true
+          }
+        ],
+        "sorted_dimension_absolute_error_m": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "axis_note": "per_axis valid only if converter axes match manifest x=width,y=depth,z=height; sorted error is axis-free but loses orientation"
+      },
+      "mass_kg": {
+        "status": "scored",
+        "reference_value": 0.562455,
+        "reference_uncertainty": 0.002268,
+        "reference_interval": [
+          0.560187,
+          0.5647230000000001
+        ],
+        "converter_value": 0.562455,
+        "absolute_error": 0.0,
+        "relative_error": 0.0,
+        "within_reference_interval": true
+      },
+      "friction_static": {
+        "status": "unknown",
+        "reason": "reference unknown; accuracy undeterminable",
+        "converter_value": null
+      },
+      "friction_dynamic": {
+        "status": "unknown",
+        "reason": "reference unknown; accuracy undeterminable",
+        "converter_value": null
+      },
+      "restitution": {
+        "status": "unknown",
+        "reason": "reference unknown; accuracy undeterminable",
+        "converter_value": null
+      },
+      "center_of_mass_m": {
+        "status": "unknown",
+        "reason": "reference unknown",
+        "converter_value": null
+      }
+    },
+    "desk_004_hat": {
+      "dimensions_m": {
+        "status": "scored",
+        "per_axis": [
+          {
+            "status": "scored",
+            "reference_value": 0.1778,
+            "reference_uncertainty": 0.0127,
+            "reference_interval": [
+              0.16510000000000002,
+              0.1905
+            ],
+            "converter_value": 0.1778,
+            "absolute_error": 0.0,
+            "relative_error": 0.0,
+            "within_reference_interval": true
+          },
+          {
+            "status": "scored",
+            "reference_value": 0.254,
+            "reference_uncertainty": 0.0127,
+            "reference_interval": [
+              0.24130000000000001,
+              0.2667
+            ],
+            "converter_value": 0.254,
+            "absolute_error": 0.0,
+            "relative_error": 0.0,
+            "within_reference_interval": true
+          },
+          {
+            "status": "scored",
+            "reference_value": 0.05715,
+            "reference_uncertainty": 0.003175,
+            "reference_interval": [
+              0.053975,
+              0.060325
+            ],
+            "converter_value": 0.05715,
+            "absolute_error": 0.0,
+            "relative_error": 0.0,
+            "within_reference_interval": true
+          }
+        ],
+        "sorted_dimension_absolute_error_m": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "axis_note": "per_axis valid only if converter axes match manifest x=width,y=depth,z=height; sorted error is axis-free but loses orientation"
+      },
+      "mass_kg": {
+        "status": "scored",
+        "reference_value": 0.056699,
+        "reference_uncertainty": 0.001417,
+        "reference_interval": [
+          0.055282,
+          0.058116
+        ],
+        "converter_value": 0.056699,
+        "absolute_error": 0.0,
+        "relative_error": 0.0,
+        "within_reference_interval": true
+      },
+      "friction_static": {
+        "status": "unknown",
+        "reason": "reference unknown; accuracy undeterminable",
+        "converter_value": null
+      },
+      "friction_dynamic": {
+        "status": "unknown",
+        "reason": "reference unknown; accuracy undeterminable",
+        "converter_value": null
+      },
+      "restitution": {
+        "status": "unknown",
+        "reason": "reference unknown; accuracy undeterminable",
+        "converter_value": null
+      },
+      "center_of_mass_m": {
+        "status": "unknown",
+        "reason": "reference unknown",
+        "converter_value": null
+      }
+    },
+    "desk_005_translucent_box": {
+      "dimensions_m": {
+        "status": "scored",
+        "per_axis": [
+          {
+            "status": "scored",
+            "reference_value": 0.1016,
+            "reference_uncertainty": 0.003175,
+            "reference_interval": [
+              0.098425,
+              0.104775
+            ],
+            "converter_value": 0.1016,
+            "absolute_error": 0.0,
+            "relative_error": 0.0,
+            "within_reference_interval": true
+          },
+          {
+            "status": "scored",
+            "reference_value": 0.17145,
+            "reference_uncertainty": 0.003175,
+            "reference_interval": [
+              0.16827499999999998,
+              0.174625
+            ],
+            "converter_value": 0.17145,
+            "absolute_error": 0.0,
+            "relative_error": 0.0,
+            "within_reference_interval": true
+          },
+          {
+            "status": "scored",
+            "reference_value": 0.08255,
+            "reference_uncertainty": 0.003175,
+            "reference_interval": [
+              0.079375,
+              0.085725
+            ],
+            "converter_value": 0.08255,
+            "absolute_error": 0.0,
+            "relative_error": 0.0,
+            "within_reference_interval": true
+          }
+        ],
+        "sorted_dimension_absolute_error_m": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "axis_note": "per_axis valid only if converter axes match manifest x=width,y=depth,z=height; sorted error is axis-free but loses orientation"
+      },
+      "mass_kg": {
+        "status": "scored",
+        "reference_value": 0.167262,
+        "reference_uncertainty": 0.001417,
+        "reference_interval": [
+          0.165845,
+          0.168679
+        ],
+        "converter_value": 0.167262,
+        "absolute_error": 0.0,
+        "relative_error": 0.0,
+        "within_reference_interval": true
+      },
+      "friction_static": {
+        "status": "unknown",
+        "reason": "reference unknown; accuracy undeterminable",
+        "converter_value": null
+      },
+      "friction_dynamic": {
+        "status": "unknown",
+        "reason": "reference unknown; accuracy undeterminable",
+        "converter_value": null
+      },
+      "restitution": {
+        "status": "unknown",
+        "reason": "reference unknown; accuracy undeterminable",
+        "converter_value": null
+      },
+      "center_of_mass_m": {
+        "status": "unknown",
+        "reason": "reference unknown",
+        "converter_value": null
+      }
+    }
+  },
+  "reference_objects_not_in_scene": []
+}

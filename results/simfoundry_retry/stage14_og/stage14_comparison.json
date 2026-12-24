@@ -1,0 +1,27 @@
+{
+  "scene": "desk_yardstick_retry s14_og",
+  "attempts": [
+    {"n": 1, "result": "fail exit139", "cause": "env.reset robot vision-sensor replicator annotator None overscan TypeError, shutdown SIGSEGV"},
+    {"n": 2, "result": "fail exit139", "cause": "same via external VisionSensors get_obs"},
+    {"n": 3, "result": "success rc0 2026-12-24T15:07:31Z", "config": "capture_image=false, robot obs_modalities=[proprio], external_sensors_cfg=none_headless (empty), RTX extensions excluded, headless, Xvfb"}
+  ],
+  "frozen_tgz_sha256": "fa6b639f87390bebf0dfd69fb88388b69b3073682d5ea167d9e5a71a336b2627",
+  "identities": "match 5/5 DatasetObjects category/model = frozen s11/s13, scale [1,1,1], plus Franka robot0 added by s14 default",
+  "transforms_settled_vs_s12_mm": {
+    "keyboard": [-0.0, -0.0, -1.0],
+    "cap": [0.6, -15.2, -18.2],
+    "box": [0.0, -0.0, -1.0],
+    "robot_arm_clutter": [3.0, -14.7, -6.7],
+    "bottle": [-1.4, 3.9, -1.6]
+  },
+  "long_axis_x_spacing_mm": {
+    "bottle_to_keyboard": {"settled": 273.1, "gt": 231.8, "err": 41.3, "gt_pair_unc_rss": 15.0},
+    "keyboard_to_cap": {"settled": 208.5, "gt": 152.4, "err": 56.1, "gt_pair_unc_rss": 22.9},
+    "cap_to_box": {"settled": 272.5, "gt": 244.5, "err": 28.0, "gt_pair_unc_rss": 23.8},
+    "bottle_to_box_span": {"settled": 754.2, "gt": 628.7, "err": 125.5}
+  },
+  "units_up_axis": "not explicit in scene JSON; OmniGibson metres/Z-up by construction, referenced USDs metersPerUnit=1.0 upAxis=Z (s13 check)",
+  "mass_inertia": "not in scene JSON; match by reference to s13 USDs (mass/inertia exact vs URDF), not independently re-measured in s14",
+  "collision_physics": "objects loaded as DatasetObjects with rigid bodies, settled 100 steps, all asleep; friction set from s11 metadata via set_obj_materials (values not logged); collision geometry not independently checked in s14",
+  "not_checked": ["preview image (capture off)", "vision sensors (disabled)", "standalone scene USD (output is OG scene JSON referencing dataset USDs)"]
+}

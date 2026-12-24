@@ -1,0 +1,70 @@
+Wed Dec 23 22:34:30 UTC 2026
+root         505  0.0  0.0   4752  1948 ?        S    22:22   0:00 bash /workspace/retry_install.sh
+root         518  0.0  0.0   4884  2120 ?        S    22:22   0:00 bash scripts/installation/install_everything.sh --only simfoundry hunyuan any6d da3
+root         531  0.0  0.0   5016  2216 ?        S    22:22   0:00 bash /workspace/SimFoundry/scripts/installation/install_simfoundry.sh --project-root /workspace/SimFoundry --env-name simfoundry --default
+---TAIL---
+Linking python-gil-3.11.18-hd8ed1ab_0
+Linking httpcore2-2.18.1-pyh5ded981_0
+Linking annotated-types-0.8.0-pyhd8ed1ab_0
+Linking beautifulsoup4-4.15.0-pyha770c72_0
+Linking python-build-1.6.1-pyhc364b38_0
+Linking _python_abi3_support-1.0-hd8ed1ab_3
+Linking httpx2-2.18.1-pyhdcde35f_0
+Linking rpds-py-2026.9.1-py311ha6e1976_1
+Linking markupsafe-3.0.4-py311h364832d_5
+Linking ruamel.yaml.clib-0.2.15-py311h194be0f_6
+Linking pycosat-0.6.6-py311h0d48ccd_6
+Linking msgpack-python-1.2.4-py311h4c6fd42_1
+Linking backports.zstd-1.8.1-py311hdac8cdf_0
+Linking py-lief-1.0.0-py311h855a870_7
+Linking pyyaml-6.0.5-py311h364832d_0
+Linking psutil-7.2.2-py311h194be0f_4
+Linking chardet-7.7.0-py311h364832d_2
+Linking libmamba-2.9.0-py314h6ba947b_0
+Linking pydantic-core-2.50.5-py311ha6e1976_0
+Linking py-rattler-0.30.2-py311hc91d8b8_0
+Linking py-rattler-build-0.82.0-py311h30674b1_0
+Linking libmamba-spdlog-2.9.0-h5efa3ab_0
+Linking libmambapy-2.9.0-py311hc5ee933_0
+Linking referencing-0.37.0-pyhcf101f3_0
+Linking jinja2-3.1.6-pyhcf101f3_1
+Linking ruamel.yaml-0.19.1-pyhcf101f3_0
+Linking conda-pycosat-solver-26.10.0-pyh5ded981_0
+Linking conda-package-streaming-0.13.0-pyhd8ed1ab_0
+Linking pydantic-2.14.4-pyh5ded981_0
+Linking conda-rattler-solver-26.12.0-pyh5ded981_0
+Linking conda-libmamba-solver-26.12.0-pyh5ded981_0
+Linking jsonschema-specifications-2025.9.1-pyhcf101f3_0
+Linking unearth-0.19.0-pyhd8ed1ab_0
+Linking conda-package-handling-2.6.0-pyh5ded981_0
+Linking jsonschema-4.26.0-pyhcf101f3_1
+Linking conda-index-26.12.0-pyh5ded981_0
+Linking conda-pypi-26.12.0-pyh5ded981_0
+Linking conda-26.11.1-py311hf8ae3fa_1
+Linking conda-lockfiles-0.2.2-pyhd8ed1ab_0
+Linking conda-build-26.11.0-pyh62a8a7d_0
+
+Transaction finished
+
+Installing PyTorch and torch-cluster
+WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+Collecting setuptools<80
+  Downloading setuptools-79.0.1-py3-none-any.whl.metadata (6.5 kB)
+Downloading setuptools-79.0.1-py3-none-any.whl (1.3 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.3/1.3 MB 13.2 MB/s  0:00:00
+Installing collected packages: setuptools
+  Attempting uninstall: setuptools
+    Found existing installation: setuptools 84.2.1
+    Uninstalling setuptools-84.2.1:
+      Successfully uninstalled setuptools-84.2.1
+Successfully installed setuptools-79.0.1
+WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+Installed PyTorch and torch-cluster
+  DEPRECATION: Building 'antlr4-python3-runtime' using the legacy setup.py bdist_wheel mechanism, which will be removed in a future version. pip 25.3 will enforce this behaviour change. A possible replacement is to use the standardized build interface by setting the `--use-pep517` option, (possibly combined with `--no-build-isolation`), or adding a `pyproject.toml` file to the source tree of 'antlr4-python3-runtime'. Discussion can be found at https://github.com/pypa/pip/issues/6334
+  DEPRECATION: Building 'easyhid' using the legacy setup.py bdist_wheel mechanism, which will be removed in a future version. pip 25.3 will enforce this behaviour change. A possible replacement is to use the standardized build interface by setting the `--use-pep517` option, (possibly combined with `--no-build-isolation`), or adding a `pyproject.toml` file to the source tree of 'easyhid'. Discussion can be found at https://github.com/pypa/pip/issues/6334
+---DF---
+ca-mtl-1-vast.runpod.net:/runpodfs/networkvolumes/83dob8euon  261G   12G  250G   5% /workspace
+simfoundry
+2026-12-23T22:22:01Z INSTALL_START
+2026-12-23T22:22:02Z INSTALL_ENVS_START core

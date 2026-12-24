@@ -97,3 +97,63 @@ Accuracy of any catalog value vs the real products (no ground truth);
 that `asset` contact values were measured; typicality of the 2 local
 packages' CoM/inertia derivation; behaviour of unexecuted exports
 beyond the unconditional code path.
+
+## Verification addendum (2026-12-23)
+Independent re-derivation from the local catalog parquet, the 2 local
+USD packages, their MJCF, and the exporter source (upstream HEAD
+4a076bb, working tree clean, unmodified). All headline numbers above
+reproduced exactly; gaps found were clarifications, fixed here.
+
+- Sample: 50/50 unique ids; seed 20261222 + forced pair reproduces the
+  exact id list; `sample.csv` and `sample.json` agree row-for-row and
+  every sampled mass/dimension/friction/restitution/contact_source
+  matches the catalog (0 mismatches). Sample-level repetition:
+  static 8 unique (0.4×24), dynamic 9 unique (0.34×29),
+  restitution 6 unique (0.04×29).
+- Catalog fields (28): object_id, family_id, paper_role,
+  paper_train_6, mass_kg, size_x/y/z_mm, colliders, texture_count,
+  engine_modules, uses_omniglass, optical_review_required,
+  needs_contact_priors, contact_binding_conflict, asset_path, entry,
+  preview_path, package_bytes/sha256, entry_sha256, preview_sha256,
+  release, license, static_friction, dynamic_friction, restitution,
+  contact_source. No CoM, inertia, mass_source, or friction-source
+  column exists — CoM/inertia missing from the catalog is confirmed by
+  schema, not just nulls. No None values; empty strings:
+  paper_role ×1186 (the "(none)" above), engine_modules ×590.
+- Mass provenance caveat: the 10 `simulation_ood` objects are also a
+  paper split (`manifests/README.md`: train 22 + ood 10), while the
+  measured-mass doc speaks of "27 products" — neither 22 nor 32. So
+  documented-measured mass is 22 confirmed by role, possibly 32;
+  unresolved from docs checked. The 22/1218 figure is a floor.
+- Friction provenance, stronger than stated above:
+  `docs/collect/randomization.md:74` says "the asset friction values
+  are estimates without supporting measurements" (paper-product
+  context). `contact_source` itself is not defined anywhere in the
+  repo docs/code searched; `asset` corresponds to values authored in
+  the USD MaterialAPI (importer `object_asset.py`), while `estimated`
+  (272) and `binding_repaired` (1, obj_000225) have no definition
+  found. No catalog contact value is documented as measured.
+- USD fields (2 local packages): `/Product` RigidBodyAPI+MassAPI
+  (mass, centerOfMass, diagonalInertia, principalAxes, density=0.0);
+  `/Product/Materials/Contact` MaterialAPI (static/dynamic friction,
+  restitution). USD mass = catalog mass = MJCF inertial mass exactly
+  for both; USD CoM/diagonal inertia match MJCF inertial pos/
+  diaginertia. The other 48 remain `unknown_not_in_catalog` for
+  CoM/inertia — present in their USD packages presumably, not local.
+- MJCF fields: compiler/asset/worldbody only; inertial
+  mass/pos/diaginertia/quat; collision geoms (15/15 and 20/20) carry
+  friction="<dynamic> .00010 .00025", solref=".0045 1", condim="6",
+  margin=".0003"; visual geoms carry none. No <option>, gravity,
+  "static", or "restitution" anywhere in either model.xml.
+  verify.json bounds size_mm matches catalog dimensions for both.
+- Export loss confirmed before/after for both objects, and the
+  "every object" claim holds for this release: the exporter guards
+  (optical_review_required / needs_contact_priors /
+  contact_binding_conflict) reject 0/1218 catalog rows, so no object
+  is refused instead of exported. Exact path:
+  `_mass_properties` (mujoco_object.py:48-54) reads USD MassAPI and
+  checks mass vs catalog (<1e-7); `export_object:300` reads only
+  `row["dynamic_friction"]`; `_collision:234-237` writes the fixed
+  friction/solref/condim/margin; result dict (:385) records only
+  dynamic_friction. `static_friction` and `restitution` do not appear
+  in the exporter file at all.

@@ -1,0 +1,81 @@
+Thu Dec 24 03:11:09 UTC 2026
+---TAIL---
+frame_0127.png
+frame_0128.png
+frame_0129.png
+frame_0130.png
+frame_0131.png
+frame_0132.png
+frame_0133.png
+frame_0134.png
+frame_0135.png
+frame_0136.png
+frame_0137.png
+frame_0138.png
+frame_0139.png
+frame_0140.png
+frame_0141.png
+frame_0142.png
+frame_0143.png
+frame_0144.png
+frame_0145.png
+frame_0146.png
+frame_0147.png
+frame_0148.png
+frame_0149.png
+frame_0150.png
+frame_0151.png
+frame_0152.png
+frame_0153.png
+frame_0154.png
+frame_0155.png
+frame_0156.png
+frame_0157.png
+frame_0158.png
+frame_0159.png
+frame_0160.png
+frame_0161.png
+frame_0162.png
+frame_0163.png
+frame_0164.png
+frame_0165.png
+frame_0166.png
+frame_0167.png
+frame_0168.png
+frame_0169.png
+frame_0170.png
+frame_0171.png
+frame_0172.png
+frame_0173.png
+frame_0174.png
+frame_0175.png
+frame_0176.png
+frame_0177.png
+frame_0178.png
+frame_0179.png
+frame_0180.png
+frame_0181.png
+frame_0182.png
+frame_0183.png
+frame_0184.png
+ca-mtl-1-vast.runpod.net:/runpodfs/networkvolumes/83dob8euon  261G  152G  109G  59% /workspace
+2026-12-24T03:08:38Z PIPELINE_DONE rc=1
+---DF---
+ca-mtl-1-vast.runpod.net:/runpodfs/networkvolumes/83dob8euon  261G  152G  109G  59% /workspace
+pipeline_timing.log
+s1_video
+s2_da
+s3_ground
+s4_frame
+s5_scene
+streaming_resource_report.json
+2026-12-24 02:57:15 | stage=1b | status=completed | elapsed_s=221.823951 | elapsed=3m 41.82s | Process raw video
+2026-12-24 03:02:24 | stage=1b | status=completed | elapsed_s=216.462227 | elapsed=3m 36.46s | Process raw video
+2026-12-24 03:04:09 | stage=2 | status=completed | elapsed_s=104.886898 | elapsed=1m 44.89s | Run depth backend
+2026-12-24 03:06:15 | stage=3 | status=completed | elapsed_s=125.476892 | elapsed=2m 5.48s | Segment ground plane
+2026-12-24 03:06:41 | stage=4 | status=completed | elapsed_s=25.836912 | elapsed=25.84s | Unify world frame
+2026-12-24 03:08:36 | stage=5 | status=completed | elapsed_s=0.000000 | elapsed=0.00s | Streaming stage 5 cumulative runtime across 0 call(s)
+2026-12-24 03:08:36 | stage=6 | status=completed | elapsed_s=0.000000 | elapsed=0.00s | Streaming stage 6 cumulative runtime across 0 call(s)
+2026-12-24 03:08:36 | stage=7 | status=completed | elapsed_s=0.000000 | elapsed=0.00s | Streaming stage 7 cumulative runtime across 0 call(s)
+2026-12-24 03:08:36 | stage=8 | status=completed | elapsed_s=0.000000 | elapsed=0.00s | Streaming stage 8 cumulative runtime across 0 call(s)
+2026-12-24 03:08:37 | stage=58_WALL | status=completed | elapsed_s=93.330598 | elapsed=1m 33.33s | Streaming stages 5->8 wall time

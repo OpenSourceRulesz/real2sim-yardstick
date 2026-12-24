@@ -1,0 +1,49 @@
+Wed Dec 23 23:52:32 UTC 2026
+root        8035  0.0  0.0   4752  1992 ?        S    23:48   0:00 bash /workspace/fix_install.sh
+root        9358  0.0  0.0   4884  2120 ?        S    23:50   0:00 bash scripts/installation/install_everything.sh --only hunyuan any6d da3
+root        9371  0.0  0.0   4884  2152 ?        S    23:50   0:00 bash /workspace/SimFoundry/scripts/installation/install_hunyuan.sh --project-root /workspace/SimFoundry --env-name hunyuan --default
+---TAIL---
+    cuda-python, numbast.
+
+Existing packages and environments keep working. Get future
+updates from Anaconda main (defaults) channel or conda-forge.
+
+Migration steps:
+    anaconda.com/guides/nvidia-channel-migration?utm_source=channel_notices
+============================================================
+
+
+Linking cuda-crt-dev_linux-64-12.8.93-0
+Linking cuda-nvvm-dev_linux-64-12.8.93-0
+Linking cuda-driver-dev_linux-64-12.8.90-0
+Linking cuda-cudart-static_linux-64-12.8.90-0
+Linking cuda-cudart_linux-64-12.8.90-0
+Linking cuda-nvcc-dev_linux-64-12.8.93-0
+Linking kernel-headers_linux-64-6.12.0-he073ed8_6
+Linking opencl-headers-2025.06.13-hcee39b2_1
+Linking libgcc-devel_linux-64-13.4.0-hd1d28cc_120
+Linking libstdcxx-devel_linux-64-13.4.0-h6963c3b_120
+Linking sysroot_linux-64-2.39-hc4b9eeb_6
+Linking cuda-nsight-12.8.90-0
+Linking nsight-compute-2025.1.1.2-0
+Linking cuda-crt-tools-12.8.93-0
+Linking cuda-nvvm-tools-12.8.93-0
+Linking cuda-nvvm-impl-12.8.93-0
+Linking cuda-nvtx-12.8.90-0
+Linking cuda-nvdisasm-12.8.90-0
+Linking cuda-cupti-12.8.90-0
+Linking cuda-sanitizer-api-12.8.93-0
+warning  libmamba [cuda-sanitizer-api-12.8.93-0] The following files were already present in the environment:
+    - LICENSE
+Linking cuda-gdb-12.8.90-0
+Linking libcufile-1.13.1.3-0
+Linking libcurand-10.3.9.90-0
+Linking libcufft-11.3.3.83-0
+Linking libnpp-12.3.3.100-0
+Linking libnvjpeg-12.3.5.92-0
+Linking libnvfatbin-12.8.90-0
+Linking cuda-cccl_linux-64-12.8.90-0
+---DF---
+ca-mtl-1-vast.runpod.net:/runpodfs/networkvolumes/83dob8euon  261G   92G  170G  35% /workspace
+hunyuan
+simfoundry

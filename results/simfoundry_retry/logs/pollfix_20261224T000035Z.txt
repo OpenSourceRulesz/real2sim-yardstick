@@ -1,0 +1,49 @@
+Thu Dec 24 00:00:38 UTC 2026
+root        8035  0.0  0.0   4752  1992 ?        S    Dec23   0:00 bash /workspace/fix_install.sh
+root        9358  0.0  0.0   4884  2120 ?        S    Dec23   0:00 bash scripts/installation/install_everything.sh --only hunyuan any6d da3
+root        9371  0.0  0.0   5016  2320 ?        S    Dec23   0:00 bash /workspace/SimFoundry/scripts/installation/install_hunyuan.sh --project-root /workspace/SimFoundry --env-name hunyuan --default
+---TAIL---
+Downloading llvmlite-0.50.0-cp310-cp310-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (59.7 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 59.7/59.7 MB 111.8 MB/s  0:00:00
+Using cached opencv_python_headless-4.11.0.86-cp37-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (50.0 MB)
+Using cached pooch-1.9.0-py3-none-any.whl (67 kB)
+Downloading pydub-0.25.1-py2.py3-none-any.whl (32 kB)
+Using cached pymatting-1.1.16-py3-none-any.whl (56 kB)
+Downloading pyquaternion-0.9.9-py3-none-any.whl (14 kB)
+Using cached retrying-1.4.2-py3-none-any.whl (10 kB)
+Using cached stack_data-0.6.3-py3-none-any.whl (24 kB)
+Using cached asttokens-3.0.2-py3-none-any.whl (28 kB)
+Using cached executing-2.3.0-py3-none-any.whl (29 kB)
+Using cached pure_eval-0.2.4-py3-none-any.whl (11 kB)
+Downloading yapf-0.43.0-py3-none-any.whl (256 kB)
+Downloading tomli-2.5.0-py3-none-any.whl (14 kB)
+Building wheels for collected packages: basicsr, pygltflib, antlr4-python3-runtime
+  DEPRECATION: Building 'basicsr' using the legacy setup.py bdist_wheel mechanism, which will be removed in a future version. pip 25.3 will enforce this behaviour change. A possible replacement is to use the standardized build interface by setting the `--use-pep517` option, (possibly combined with `--no-build-isolation`), or adding a `pyproject.toml` file to the source tree of 'basicsr'. Discussion can be found at https://github.com/pypa/pip/issues/6334
+  Building wheel for basicsr (setup.py): started
+  Building wheel for basicsr (setup.py): finished with status 'done'
+  Created wheel for basicsr: filename=basicsr-1.4.2-py3-none-any.whl size=214907 sha256=25577e0b92f02f783482f930b497c1eba07c84192c12308914033c017b960e33
+  Stored in directory: /workspace/home/.cache/pip/wheels/38/83/99/2d8437cc652a01af27df5ff037a4075e95b52d67705c5f30ca
+  DEPRECATION: Building 'pygltflib' using the legacy setup.py bdist_wheel mechanism, which will be removed in a future version. pip 25.3 will enforce this behaviour change. A possible replacement is to use the standardized build interface by setting the `--use-pep517` option, (possibly combined with `--no-build-isolation`), or adding a `pyproject.toml` file to the source tree of 'pygltflib'. Discussion can be found at https://github.com/pypa/pip/issues/6334
+  Building wheel for pygltflib (setup.py): started
+  Building wheel for pygltflib (setup.py): finished with status 'done'
+  Created wheel for pygltflib: filename=pygltflib-1.16.3-py3-none-any.whl size=27491 sha256=ab5f869d170113f274b2d3b54beb099deb5f44001d609f3d7656e5847df2a7a6
+  Stored in directory: /workspace/home/.cache/pip/wheels/de/4a/cc/0d166b319ddda5007d0dfa6087346a30c4713b0fdaeaeff304
+  DEPRECATION: Building 'antlr4-python3-runtime' using the legacy setup.py bdist_wheel mechanism, which will be removed in a future version. pip 25.3 will enforce this behaviour change. A possible replacement is to use the standardized build interface by setting the `--use-pep517` option, (possibly combined with `--no-build-isolation`), or adding a `pyproject.toml` file to the source tree of 'antlr4-python3-runtime'. Discussion can be found at https://github.com/pypa/pip/issues/6334
+  Building wheel for antlr4-python3-runtime (setup.py): started
+  Building wheel for antlr4-python3-runtime (setup.py): finished with status 'done'
+  Created wheel for antlr4-python3-runtime: filename=antlr4_python3_runtime-4.9.3-py3-none-any.whl size=144590 sha256=3e252f8e7c600f8dbbb277c9a6a9b374acd606fd260995b58e3a077c5ea0301f
+  Stored in directory: /workspace/home/.cache/pip/wheels/12/93/dd/1f6a127edc45659556564c5730f6d4e300888f4bca2d4c5a88
+Successfully built basicsr pygltflib antlr4-python3-runtime
+Installing collected packages: pytz, pydub, pure-eval, ptyprocess, ninja, flatbuffers, fastrlock, antlr4-python3-runtime, addict, zipp, wrapt, widgetsnbextension, werkzeug, websockets, wcwidth, tzdata, traitlets, tqdm, tomlkit, tomli, threadpoolctl, tensorboard-data-server, six, shellingham, semantic-version, safetensors, ruff, rpds-py, retrying, regex, pyyaml, python-multipart, pyparsing, pygments, pydantic-core, pybind11, psutil, protobuf, propcache, platformdirs, Pillow, pexpect, parso, orjson, numpy, nest-asyncio, narwhals, mypy-extensions, multidict, mdurl, marshmallow, markdown, lmdb, llvmlite, lightning-utilities, lazy-loader, kiwisolver, jupyterlab_widgets, janus, itsdangerous, humanfriendly, h11, grpcio, groovy, future, frozenlist, fonttools, ffmpy, fastjsonschema, executing, exceptiongroup, einops, decorator, cycler, configargparse, comm, cloudpickle, click, blinker, attrs, async-timeout, asttokens, annotated-types, annotated-doc, aiohappyeyeballs, aiofiles, absl-py, yarl, yapf, xatlas, uvicorn, typing-inspect, trimesh, traittypes, tifffile, tb_nightly, stack_data, scipy, referencing, python-dateutil, pyquaternion, pymeshlab, pydantic, prompt_toolkit, pooch, plotly, opencv-python-headless, opencv-python, omegaconf, numba, matplotlib-inline, markdown-it-py, jupyter-core, joblib, jedi, importlib-metadata, imageio, huggingface-hub, httpcore, Flask, deprecated, cupy-cuda12x, contourpy, coloredlogs, anyio, aiosignal, tokenizers, starlette, scikit-learn, scikit-image, rich, pymatting, pandas, onnxruntime, matplotlib, jsonschema-specifications, ipython, httpx, diffusers, dataclasses-json, dash, aiohttp, typer, transformers, torchmetrics, torchdiffeq, safehttpx, pygltflib, jsonschema, ipywidgets, gradio-client, filterpy, fastapi, accelerate, timm, rembg, pytorch-lightning, nbformat, ipydatawidgets, gradio, facexlib, basicsr, pythreejs, open3d, gfpgan, realesrgan
+  Attempting uninstall: Pillow
+    Found existing installation: pillow 12.3.0
+    Uninstalling pillow-12.3.0:
+      Successfully uninstalled pillow-12.3.0
+  Attempting uninstall: numpy
+    Found existing installation: numpy 2.2.6
+    Uninstalling numpy-2.2.6:
+      Successfully uninstalled numpy-2.2.6
+---DF---
+ca-mtl-1-vast.runpod.net:/runpodfs/networkvolumes/83dob8euon  261G  102G  160G  39% /workspace
+hunyuan
+simfoundry

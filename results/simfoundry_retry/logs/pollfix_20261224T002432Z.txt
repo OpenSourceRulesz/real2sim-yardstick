@@ -1,0 +1,50 @@
+Thu Dec 24 00:24:35 UTC 2026
+root        8035  0.0  0.0   4752  1992 ?        S    Dec23   0:00 bash /workspace/fix_install.sh
+root        9358  0.0  0.0   4884  2120 ?        S    Dec23   0:00 bash scripts/installation/install_everything.sh --only hunyuan any6d da3
+root       10327  0.0  0.0   5144  2388 ?        S    00:15   0:00 bash /workspace/SimFoundry/scripts/installation/install_any6d.sh --project-root /workspace/SimFoundry --env-name any6d --default
+---TAIL---
+  Downloading cmeel_boost-1.87.0.1-0-cp310-cp310-manylinux_2_28_x86_64.whl.metadata (1.0 kB)
+Collecting pin (from -r requirements.txt (line 52))
+  Downloading pin-3.4.0-0-cp310-cp310-manylinux_2_28_x86_64.whl.metadata (24 kB)
+Collecting coal-library<4,>=3 (from pin->-r requirements.txt (line 52))
+  Downloading coal_library-3.0.1-0-cp310-cp310-manylinux_2_28_x86_64.whl.metadata (14 kB)
+Collecting pin (from -r requirements.txt (line 52))
+  Downloading pin-3.3.1-1-cp310-cp310-manylinux_2_28_x86_64.whl.metadata (24 kB)
+Collecting cmeel-urdfdom<4,>=3.1.1.1 (from pin->-r requirements.txt (line 52))
+  Downloading cmeel_urdfdom-3.1.1.1-0-py3-none-manylinux_2_28_x86_64.whl.metadata (2.8 kB)
+Collecting pin (from -r requirements.txt (line 52))
+  Downloading pin-2.7.0-2-cp310-cp310-manylinux_2_28_x86_64.whl.metadata (20 kB)
+Collecting cmeel-boost~=1.83.0 (from pin->-r requirements.txt (line 52))
+  Downloading cmeel_boost-1.83.0-0-cp310-cp310-manylinux_2_28_x86_64.whl.metadata (1000 bytes)
+Collecting hpp-fcl<4,>=2.3.4 (from pin->-r requirements.txt (line 52))
+  Downloading hpp_fcl-2.4.4-3-cp310-cp310-manylinux_2_28_x86_64.whl.metadata (5.8 kB)
+Collecting cmeel-console-bridge (from cmeel-urdfdom<4,>=3.1.1.1->pin->-r requirements.txt (line 52))
+  Using cached cmeel_console_bridge-1.0.2.3-0-py3-none-manylinux_2_28_x86_64.whl.metadata (1.0 kB)
+Collecting cmeel-tinyxml (from cmeel-urdfdom<4,>=3.1.1.1->pin->-r requirements.txt (line 52))
+  Downloading cmeel_tinyxml-2.6.2.3-0-py3-none-manylinux_2_28_x86_64.whl.metadata (389 bytes)
+Collecting cmeel-assimp<6,>=5.3.1 (from hpp-fcl<4,>=2.3.4->pin->-r requirements.txt (line 52))
+  Downloading cmeel_assimp-5.4.3.1-0-py3-none-manylinux_2_28_x86_64.whl.metadata (968 bytes)
+Collecting cmeel-octomap<2,>=1.9.8.2 (from hpp-fcl<4,>=2.3.4->pin->-r requirements.txt (line 52))
+  Using cached cmeel_octomap-1.10.0-5-py3-none-manylinux_2_28_x86_64.whl.metadata (983 bytes)
+Collecting cmeel-qhull<8.0.3,>=8.0.2.1 (from hpp-fcl<4,>=2.3.4->pin->-r requirements.txt (line 52))
+  Using cached cmeel_qhull-8.0.2.1-1-py3-none-manylinux_2_28_x86_64.whl.metadata (838 bytes)
+Collecting eigenpy<4,>=3.1 (from hpp-fcl<4,>=2.3.4->pin->-r requirements.txt (line 52))
+  Downloading eigenpy-3.13.0-0-cp310-cp310-manylinux_2_28_x86_64.whl.metadata (5.5 kB)
+Collecting cmeel-zlib (from cmeel-assimp<6,>=5.3.1->hpp-fcl<4,>=2.3.4->pin->-r requirements.txt (line 52))
+  Using cached cmeel_zlib-1.3.2-0-py3-none-manylinux_2_28_x86_64.whl.metadata (707 bytes)
+INFO: pip is looking at multiple versions of eigenpy to determine which version is compatible with other requirements. This could take a while.
+Collecting eigenpy<4,>=3.1 (from hpp-fcl<4,>=2.3.4->pin->-r requirements.txt (line 52))
+  Downloading eigenpy-3.12.0-1-cp310-cp310-manylinux_2_28_x86_64.whl.metadata (5.5 kB)
+  Downloading eigenpy-3.10.3-0-cp310-cp310-manylinux_2_28_x86_64.whl.metadata (5.3 kB)
+  Downloading eigenpy-3.10.1-1-cp310-cp310-manylinux_2_28_x86_64.whl.metadata (6.1 kB)
+  Downloading eigenpy-3.5.1-0-cp310-cp310-manylinux_2_28_x86_64.whl.metadata (5.0 kB)
+Collecting et-xmlfile (from openpyxl->-r requirements.txt (line 53))
+  Using cached et_xmlfile-2.0.0-py3-none-any.whl.metadata (2.7 kB)
+Collecting visdom (from torchnet->-r requirements.txt (line 54))
+  Using cached visdom-0.2.4.tar.gz (1.4 MB)
+  Preparing metadata (setup.py): started
+---DF---
+ca-mtl-1-vast.runpod.net:/runpodfs/networkvolumes/83dob8euon  261G  112G  149G  43% /workspace
+any6d
+hunyuan
+simfoundry

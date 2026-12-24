@@ -1,0 +1,24 @@
+Wed Dec 23 23:48:30 UTC 2026
+root        8035  0.0  0.0   4752  1900 ?        S    23:48   0:00 bash /workspace/fix_install.sh
+---TAIL---
+2026-12-23T23:48:11Z FIX_INSTALL_START log=/workspace/logs/fix_install_20261223T234811Z.log
+pyarrow_before 27.0.0
+Collecting pyarrow==17.0.0
+  Downloading pyarrow-17.0.0-cp311-cp311-manylinux_2_28_x86_64.whl.metadata (3.3 kB)
+Requirement already satisfied: numpy>=1.16.6 in /workspace/miniforge3/envs/simfoundry/lib/python3.11/site-packages (from pyarrow==17.0.0) (1.26.4)
+Downloading pyarrow-17.0.0-cp311-cp311-manylinux_2_28_x86_64.whl (39.9 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 39.9/39.9 MB 102.2 MB/s  0:00:00
+Installing collected packages: pyarrow
+  Attempting uninstall: pyarrow
+    Found existing installation: pyarrow 27.0.0
+    Uninstalling pyarrow-27.0.0:
+      Successfully uninstalled pyarrow-27.0.0
+ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.
+lerobot 0.3.4 requires torchcodec<0.6.0,>=0.2.1; sys_platform != "win32" and (sys_platform != "linux" or (platform_machine != "aarch64" and platform_machine != "arm64" and platform_machine != "armv7l")) and (sys_platform != "darwin" or platform_machine != "x86_64"), which is not installed.
+lerobot 0.3.4 requires gymnasium<1.0.0,>=0.29.1, but you have gymnasium 1.4.0 which is incompatible.
+Successfully installed pyarrow-17.0.0
+WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+pip_pyarrow_exit=0
+---DF---
+ca-mtl-1-vast.runpod.net:/runpodfs/networkvolumes/83dob8euon  261G   87G  174G  34% /workspace
+simfoundry

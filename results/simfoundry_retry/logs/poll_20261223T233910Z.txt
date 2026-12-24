@@ -1,0 +1,80 @@
+Wed Dec 23 23:39:12 UTC 2026
+root         505  0.0  0.0   4752  1948 ?        S    22:22   0:00 bash /workspace/retry_install.sh
+root         518  0.0  0.0   4884  2120 ?        S    22:22   0:00 bash scripts/installation/install_everything.sh --only simfoundry hunyuan any6d da3
+root         531  0.0  0.0   5140  2532 ?        S    22:22   0:00 bash /workspace/SimFoundry/scripts/installation/install_simfoundry.sh --project-root /workspace/SimFoundry --env-name simfoundry --default
+---TAIL---
+Installed missing mesh/input packages
+Verified coacd, pymeshlab, and evdev imports
+Installed coacd, pymeshlab, and evdev
+Cloning into 'sam3'...
+Updating files:  26% (142/528)Updating files:  27% (143/528)Updating files:  28% (148/528)Updating files:  29% (154/528)Updating files:  30% (159/528)Updating files:  31% (164/528)Updating files:  32% (169/528)Updating files:  33% (175/528)Updating files:  34% (180/528)Updating files:  35% (185/528)Updating files:  36% (191/528)Updating files:  37% (196/528)Updating files:  38% (201/528)Updating files:  39% (206/528)Updating files:  40% (212/528)Updating files:  41% (217/528)Updating files:  42% (222/528)Updating files:  43% (228/528)Updating files:  44% (233/528)Updating files:  45% (238/528)Updating files:  46% (243/528)Updating files:  47% (249/528)Updating files:  48% (254/528)Updating files:  49% (259/528)Updating files:  50% (264/528)Updating files:  51% (270/528)Updating files:  52% (275/528)Updating files:  53% (280/528)Updating files:  54% (286/528)Updating files:  55% (291/528)Updating files:  56% (296/528)Updating files:  57% (301/528)Updating files:  57% (302/528)Updating files:  58% (307/528)Updating files:  59% (312/528)Updating files:  60% (317/528)Updating files:  61% (323/528)Updating files:  62% (328/528)Updating files:  63% (333/528)Updating files:  64% (338/528)Updating files:  65% (344/528)Updating files:  66% (349/528)Updating files:  67% (354/528)Updating files:  68% (360/528)Updating files:  69% (365/528)Updating files:  70% (370/528)Updating files:  71% (375/528)Updating files:  72% (381/528)Updating files:  73% (386/528)Updating files:  74% (391/528)Updating files:  75% (396/528)Updating files:  76% (402/528)Updating files:  77% (407/528)Updating files:  78% (412/528)Updating files:  79% (418/528)Updating files:  80% (423/528)Updating files:  81% (428/528)Updating files:  81% (432/528)Updating files:  82% (433/528)Updating files:  83% (439/528)Updating files:  84% (444/528)Updating files:  85% (449/528)Updating files:  86% (455/528)Updating files:  87% (460/528)Updating files:  88% (465/528)Updating files:  89% (470/528)Updating files:  90% (476/528)Updating files:  91% (481/528)Updating files:  92% (486/528)Updating files:  93% (492/528)Updating files:  94% (497/528)Updating files:  95% (502/528)Updating files:  96% (507/528)Updating files:  97% (513/528)Updating files:  98% (518/528)Updating files:  99% (523/528)Updating files: 100% (528/528)Updating files: 100% (528/528), done.
+HEAD is now at 46957e4 SAM3: production-faithful torch.compile A/B benchmark
+ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.
+cwevals 0.0.1b3 requires typing-extensions<5,>=4.14, but you have typing-extensions 4.12.2 which is incompatible.
+google-genai 2.34.0 requires pydantic<3.0.0,>=2.12.5, but you have pydantic 2.11.10 which is incompatible.
+google-genai 2.34.0 requires typing-extensions<5.0.0,>=4.14.0, but you have typing-extensions 4.12.2 which is incompatible.
+isaacsim-kernel 5.1.0.0 requires click==8.1.7, but you have click 8.5.1 which is incompatible.
+isaacsim-kernel 5.1.0.0 requires idna==3.10, but you have idna 3.22 which is incompatible.
+isaacsim-kernel 5.1.0.0 requires websockets==12.0, but you have websockets 17.4 which is incompatible.
+omnigibson 3.8.0 requires pillow~=11.0.0, but you have pillow 11.3.0 which is incompatible.
+openai 3.76.1 requires typing-extensions<5,>=4.14, but you have typing-extensions 4.12.2 which is incompatible.
+WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+Requirement already satisfied: decord in /workspace/miniforge3/envs/simfoundry/lib/python3.11/site-packages (0.6.0)
+Requirement already satisfied: pycocotools in /workspace/miniforge3/envs/simfoundry/lib/python3.11/site-packages (2.0.11)
+Requirement already satisfied: numpy>=1.14.0 in /workspace/miniforge3/envs/simfoundry/lib/python3.11/site-packages (from decord) (1.26.0)
+WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+Installed SAM3
+ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.
+depth-anything-3 0.0.0 requires pre-commit, which is not installed.
+depth-anything-3 0.0.0 requires numpy<2, but you have numpy 2.4.6 which is incompatible.
+depth-pro 0.1 requires numpy<2, but you have numpy 2.4.6 which is incompatible.
+isaacsim-core 5.1.0.0 requires llvmlite==0.42.0, but you have llvmlite 0.50.0 which is incompatible.
+isaacsim-core 5.1.0.0 requires numba==0.59.1, but you have numba 0.68.1 which is incompatible.
+isaacsim-core 5.1.0.0 requires packaging==23.0, but you have packaging 25.0 which is incompatible.
+isaacsim-core 5.1.0.0 requires scipy==1.15.3, but you have scipy 1.17.1 which is incompatible.
+isaacsim-kernel 5.1.0.0 requires click==8.1.7, but you have click 8.5.1 which is incompatible.
+isaacsim-kernel 5.1.0.0 requires idna==3.10, but you have idna 3.22 which is incompatible.
+isaacsim-kernel 5.1.0.0 requires numpy==1.26.0, but you have numpy 2.4.6 which is incompatible.
+isaacsim-kernel 5.1.0.0 requires Pillow==11.3.0, but you have pillow 13.0.0 which is incompatible.
+isaacsim-kernel 5.1.0.0 requires websockets==12.0, but you have websockets 17.4 which is incompatible.
+omnigibson 3.8.0 requires numpy<2.0.0,>=1.23.5, but you have numpy 2.4.6 which is incompatible.
+omnigibson 3.8.0 requires pillow~=11.0.0, but you have pillow 13.0.0 which is incompatible.
+sam3 0.1.0 requires numpy<2,>=1.26, but you have numpy 2.4.6 which is incompatible.
+WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+Installed rembg (CPU onnxruntime)
+Using Cached Shard Index for conda-forge/linux-64                                                   ✔ Done
+Using Cached Shard Index for conda-forge/noarch                                                     ✔ Done
+Fetching and Parsing Packages' Shards                                                           ⧖ Starting
+Fetching and Parsing Packages' Shards                                                     ✔ Done (9.1 sec)
+
+Pinned packages:
+
+  - python=3.11
+
+Resolving Environment                                                                           ⧖ Starting
+Resolving Environment                                                                     ✔ Done (1.0 sec)
+
+Transaction
+
+  Prefix: /workspace/miniforge3/envs/simfoundry
+
+  Updating specs:
+
+   - ffmpeg=7.1.1
+
+
+---DF---
+ca-mtl-1-vast.runpod.net:/runpodfs/networkvolumes/83dob8euon  261G   40G  222G  16% /workspace
+simfoundry
+2026-12-23T22:22:01Z INSTALL_START
+2026-12-23T22:22:02Z INSTALL_ENVS_START core
+ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.
+ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.
+ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.
+ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.
+ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.
+ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.
+ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.
+ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.
+ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.
+ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.

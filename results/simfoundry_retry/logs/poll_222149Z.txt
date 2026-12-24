@@ -1,0 +1,12 @@
+LOG /workspace/logs/install_20261223T221746Z.log
+login_exit=1
+scripts/installation/download_checkpoints.sh: line 132: MAMBA_ROOT_PREFIX: unbound variable
+2026-12-23T22:20:33Z CHECKPOINTS_EXIT=0
+2026-12-23T22:20:33Z INSTALL_DONE
+ca-mtl-1-vast.runpod.net:/runpodfs/networkvolumes/83dob8euon  261G  629M  261G   1% /workspace
+2026-12-23T22:17:46Z INSTALL_START
+2026-12-23T22:20:32Z INSTALL_ENVS_START core
+2026-12-23T22:20:32Z INSTALL_ENVS_EXIT=0
+2026-12-23T22:20:33Z CHECKPOINTS_EXIT=0
+2026-12-23T22:20:33Z INSTALL_DONE
+ca-mtl-1-vast.runpod.net:/runpodfs/networkvolumes/83dob8euon  261G  740M  261G   1% /workspace

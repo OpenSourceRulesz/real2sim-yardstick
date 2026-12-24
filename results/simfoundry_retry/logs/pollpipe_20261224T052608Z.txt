@@ -1,0 +1,121 @@
+Thu Dec 24 05:26:11 UTC 2026
+root         226  0.0  0.0   4752  1972 ?        S    04:41   0:00 bash /workspace/run_pipeline_resume_gemini_paid.sh
+root         512  0.0  0.0 152876 11484 ?        Sl   04:41   0:00 mamba run -n simfoundry python scripts/pipeline/A_reconstruction/run_reconstruction.py --input-mode video --exec-mode mamba --python-bin python --env-simfoundry simfoundry --env-nerfstudio nerfstudio_simfoundry --env-da3 da3 --env-mesh hunyuan --env-b1k simfoundry --stream-5-8 --stream-start-stage 5 --stream-end-stage 8 --skip-successful root_dir=/workspace/SimFoundry/Data scene_name=desk_yardstick_retry s1_video.video_fpath=/workspace/input/desk_yardstick_retry.mp4 -- s3_ground.detection_model=gemini-3.5-flash s3_ground.frame_selection.vlm_model=gemini-3.5-flash s5_scene.detection_model=gemini-3.5-flash s8_pose.front_pick_model=gemini-3.5-flash s11_sim.vlm_model=gemini-3.5-flash s7_mesh.low_vram=false s5_scene.removal_model=gemini-3-pro-image s6_upsample.model=gemini-3-pro-image
+root         517  0.0  0.0  35800 23296 ?        S    04:41   0:00 python scripts/pipeline/A_reconstruction/run_reconstruction.py --input-mode video --exec-mode mamba --python-bin python --env-simfoundry simfoundry --env-nerfstudio nerfstudio_simfoundry --env-da3 da3 --env-mesh hunyuan --env-b1k simfoundry --stream-5-8 --stream-start-stage 5 --stream-end-stage 8 --skip-successful root_dir=/workspace/SimFoundry/Data scene_name=desk_yardstick_retry s1_video.video_fpath=/workspace/input/desk_yardstick_retry.mp4 -- s3_ground.detection_model=gemini-3.5-flash s3_ground.frame_selection.vlm_model=gemini-3.5-flash s5_scene.detection_model=gemini-3.5-flash s8_pose.front_pick_model=gemini-3.5-flash s11_sim.vlm_model=gemini-3.5-flash s7_mesh.low_vram=false s5_scene.removal_model=gemini-3-pro-image s6_upsample.model=gemini-3-pro-image
+root        9562  0.0  0.0 152860 11536 ?        Sl   05:24   0:00 mamba run -n simfoundry python scripts/pipeline/A_reconstruction/stages/13_import_usd.py root_dir=/workspace/SimFoundry/Data scene_name=desk_yardstick_retry s1_video.video_fpath=/workspace/input/desk_yardstick_retry.mp4 s3_ground.detection_model=gemini-3.5-flash s3_ground.frame_selection.vlm_model=gemini-3.5-flash s5_scene.detection_model=gemini-3.5-flash s8_pose.front_pick_model=gemini-3.5-flash s11_sim.vlm_model=gemini-3.5-flash s7_mesh.low_vram=false s5_scene.removal_model=gemini-3-pro-image s6_upsample.model=gemini-3-pro-image
+root        9564 16.6  0.1 16397776 996904 ?     Sl   05:24   0:19 python scripts/pipeline/A_reconstruction/stages/13_import_usd.py root_dir=/workspace/SimFoundry/Data scene_name=desk_yardstick_retry s1_video.video_fpath=/workspace/input/desk_yardstick_retry.mp4 s3_ground.detection_model=gemini-3.5-flash s3_ground.frame_selection.vlm_model=gemini-3.5-flash s5_scene.detection_model=gemini-3.5-flash s8_pose.front_pick_model=gemini-3.5-flash s11_sim.vlm_model=gemini-3.5-flash s7_mesh.low_vram=false s5_scene.removal_model=gemini-3-pro-image s6_upsample.model=gemini-3-pro-image
+---TAIL---
+[40.822s] [ext: omni.isaac.range_sensor-4.0.6] startup
+2026-12-24T05:26:01Z [40,594ms] [Warning] [omni.isaac.range_sensor] omni.isaac.range_sensor has been deprecated in favor of isaacsim.sensors.physx. Please update your code accordingly.
+2026-12-24T05:26:01Z [40,598ms] [Warning] [omni.isaac.range_sensor.commands] omni.isaac.range_sensor.commands has been deprecated in favor of isaacsim.sensors.physx.commands. Please update your code accordingly.
+[40.841s] [ext: isaacsim.replicator.writers-1.0.17] startup
+[41.116s] [ext: omni.isaac.sensor-13.0.7] startup
+2026-12-24T05:26:02Z [40,895ms] [Warning] [omni.isaac.sensor] omni.isaac.sensor has been deprecated in favor of isaacsim.sensors.camera, isaacsim.sensors.physics, isaacsim.sensors.physx, and isaacsim.sensors.rtx. Please update your code accordingly.
+2026-12-24T05:26:02Z [40,899ms] [Warning] [omni.isaac.sensor.camera] omni.isaac.sensor.camera has been deprecated in favor of isaacsim.sensors.camera.camera. Please update your code accordingly.
+2026-12-24T05:26:02Z [40,904ms] [Warning] [omni.isaac.sensor.camera_view] omni.isaac.sensor.camera_view has been deprecated in favor of isaacsim.sensors.camera.camera_view. Please update your code accordingly.
+2026-12-24T05:26:02Z [40,913ms] [Warning] [omni.isaac.sensor.commands] omni.isaac.sensor.commands has been deprecated in favor of isaacsim.sensors.physics.commands, isaacsim.sensors.physx.commands, and isaacsim.sensors.rtx.commands. Please update your code accordingly.
+2026-12-24T05:26:02Z [40,917ms] [Warning] [omni.isaac.sensor.contact_sensor] omni.isaac.sensor.contact_sensor has been deprecated in favor of isaacsim.sensors.physics.contact_sensor. Please update your code accordingly.
+2026-12-24T05:26:02Z [40,921ms] [Warning] [omni.isaac.sensor.imu_sensor] omni.isaac.sensor.imu_sensor has been deprecated in favor of isaacsim.sensors.physics.imu_sensor. Please update your code accordingly.
+2026-12-24T05:26:02Z [40,926ms] [Warning] [omni.isaac.sensor.lidar_rtx] omni.isaac.sensor.lidar_rtx has been deprecated in favor of isaacsim.sensors.rtx.lidar_rtx. Please update your code accordingly.
+2026-12-24T05:26:02Z [40,930ms] [Warning] [omni.isaac.sensor.rotating_lidar_physX] omni.isaac.sensor.imu_sensor has been deprecated in favor of isaacsim.sensors.physix.rotating_lidar_physX. Please update your code accordingly.
+2026-12-24T05:26:02Z [40,946ms] [Warning] [omni.isaac.sensor.scripts.samples.contact_sensor] omni.isaac.sensor.scripts.samples.contact_sensor has been deprecated in favor of isaacsim.sensors.physics.scripts.samples.contact_sensor. Please update your code accordingly.
+2026-12-24T05:26:02Z [40,951ms] [Warning] [omni.isaac.sensor.scripts.samples.imu_sensor] omni.isaac.sensor.scripts.samples.imu_sensor has been deprecated in favor of isaacsim.sensors.physics.scripts.samples.imu_sensor. Please update your code accordingly.
+2026-12-24T05:26:02Z [40,956ms] [Warning] [omni.isaac.sensor.scripts.samples.lightbeam_sensor] omni.isaac.sensor.scripts.samples.lightbeam_sensor has been deprecated in favor of isaacsim.sensors.physx.scripts.samples.lightbeam_sensor. Please update your code accordingly.
+[41.199s] [ext: omni.isaac.cloner-1.0.7] startup
+2026-12-24T05:26:02Z [40,976ms] [Warning] [omni.isaac.cloner] omni.isaac.cloner has been deprecated in favor of isaacsim.core.cloner. Please update your code accordingly.
+[41.242s] [ext: omni.kit.viewport.menubar.lighting-107.3.1] startup
+[41.296s] [ext: omni.kit.viewport.menubar.render-107.0.10] startup
+[41.343s] [ext: isaacsim.replicator.domain_randomization-1.0.16] startup
+[41.392s] [ext: isaacsim.replicator.examples-1.3.6] startup
+[41.418s] [ext: omni.ocio-0.1.1] startup
+[41.441s] [ext: omni.rtx.window.settings-0.6.19] startup
+[41.535s] [ext: omni.kit.window.console-1.1.4] startup
+[41.611s] [ext: omni.kit.window.status_bar-0.1.9] startup
+[41.662s] [ext: omni.replicator.isaac-2.0.8] startup
+2026-12-24T05:26:02Z [41,431ms] [Warning] [omni.replicator.isaac] omni.replicator.isaac has been deprecated in favor of isaacsim.replicator.domain_randomization, isaacsim.replicator.examples, isaacsim.replicator.writers. Please update your code accordingly.
+[41.674s] [ext: omni.replicator.replicator_yaml-2.0.11] startup
+[41.729s] [ext: omni.rtx.settings.core-0.6.5] startup
+[41.793s] [ext: omni.usd.metrics.assembler.ui-107.3.1] startup
+[41.852s] [ext: omni.isaac.surface_gripper-2.0.6] startup
+2026-12-24T05:26:02Z [41,621ms] [Warning] [omni.isaac.surface_gripper] omni.isaac.surface_gripper has been deprecated in favor of isaacsim.robot.surface_gripper. Please update your code accordingly.
+[41.864s] [ext: semantics.schema.editor-2.0.2] startup
+[41.900s] [ext: omni.kit.ui.actions-1.0.5] startup
+[41.920s] [ext: semantics.schema.property-2.0.1] startup
+[41.949s] [ext: omni.isaac.universal_robots-1.0.6] startup
+2026-12-24T05:26:03Z [41,719ms] [Warning] [omni.isaac.universal_robots] omni.isaac.universal_robots has been deprecated in favor of isaacsim.robot.manipulators.examples.universal_robots. Please update your code accordingly.
+2026-12-24T05:26:03Z [41,723ms] [Warning] [omni.isaac.universal_robots.kinematics_solver] omni.isaac.franka has been deprecated in favor of isaacsim.robot.manipulators.examples.universal_robots. Please update your code accordingly.
+2026-12-24T05:26:03Z [41,747ms] [Warning] [omni.isaac.universal_robots.ur10] omni.isaac.franka has been deprecated in favor of isaacsim.robot.manipulators.examples.universal_robots. Please update your code accordingly.
+[41.985s] [ext: omni.isaac.core-4.0.7] startup
+2026-12-24T05:26:03Z [41,769ms] [Warning] [omni.isaac.core.physics_context.physics_context] omni.isaac.core.physics_context.physics_context has been deprecated in favor of isaacsim.core.api.physics_context.physics_context. Please update your code accordingly.
+2026-12-24T05:26:03Z [41,778ms] [Warning] [omni.isaac.core.simulation_context.simulation_context] omni.isaac.core.simulation_context.simulation_context has been deprecated in favor of isaacsim.core.api.simulation_context.simulation_context. Please update your code accordingly.
+2026-12-24T05:26:03Z [41,786ms] [Warning] [omni.isaac.core.world.world] omni.isaac.core.world.world has been deprecated in favor of isaacsim.core.api.world.world. Please update your code accordingly.
+2026-12-24T05:26:03Z [41,786ms] [Warning] [omni.isaac.core] omni.isaac.core has been deprecated in favor of isaacsim.core.api. Please update your code accordingly.
+[42.030s] [ext: isaacsim.gui.sensors.icon-2.0.3] startup
+[42.266s] [ext: isaacsim.asset.importer.mjcf-2.5.13] startup
+[42.368s] [ext: omni.kit.menu.common-2.0.1] startup
+[42.400s] [ext: isaacsim.exp.base-5.1.0] startup
+[42.405s] [ext: omnigibson_5_1_0-3.8.0] startup
+[42.418s] Simulation App Starting
+2026-12-24T05:26:05Z [44,572ms] [Warning] [carb.audio.device] audio device is misconfigured or broken {deviceIndex = 0, name = 'default'} (The device is likely misconfigured, check your $HOME/.asoundrc)
+2026-12-24T05:26:05Z [44,572ms] [Warning] [carb.audio.output] failed to retrieve the capabilities for device 0 {result = eDeviceLost (2)}
+2026-12-24T05:26:05Z [44,572ms] [Warning] [carb.audio.context] failed to set the requested output during context creation.  Using a null streamer instead {result = eDeviceLost (2)}
+2026-12-24T05:26:06Z [44,716ms] [Warning] [omni.fabric.plugin] Warning: attribute viewportHandle not found for bucket id 9
+
+2026-12-24T05:26:06Z [44,767ms] [Error] [rtx.neuraylib.plugin] Failed to open /workspace/miniforge3/envs/simfoundry/lib/python3.11/site-packages/isaacsim/extscache/omni.iray.libs-0.0.0+69cbf6ad.lx64.r/bin/iray/libneuray.so: libGLU.so.1: cannot open shared object file: No such file or directory
+2026-12-24T05:26:06Z [44,767ms] [Error] [rtx.mdltranslator.plugin] mi::neuraylib::INeuray interface not available
+2026-12-24T05:26:06Z [44,767ms] [Error] [rtx.mdltranslator.plugin] Failed to load MDL-SDK.
+[45.057s] app ready
+---DF---
+ca-mtl-1-vast.runpod.net:/runpodfs/networkvolumes/83dob8euon  261G  173G   88G  67% /workspace
+pipeline_timing.log
+s10_compile
+s11_sim
+s12_physics
+s13_usd
+s1_video
+s2_da
+s3_ground
+s4_frame
+s5_scene
+s6_upsample
+s7_mesh
+s8_pose
+streaming_resource_report.json
+2026-12-24 02:57:15 | stage=1b | status=completed | elapsed_s=221.823951 | elapsed=3m 41.82s | Process raw video
+2026-12-24 03:02:24 | stage=1b | status=completed | elapsed_s=216.462227 | elapsed=3m 36.46s | Process raw video
+2026-12-24 03:04:09 | stage=2 | status=completed | elapsed_s=104.886898 | elapsed=1m 44.89s | Run depth backend
+2026-12-24 03:06:15 | stage=3 | status=completed | elapsed_s=125.476892 | elapsed=2m 5.48s | Segment ground plane
+2026-12-24 03:06:41 | stage=4 | status=completed | elapsed_s=25.836912 | elapsed=25.84s | Unify world frame
+2026-12-24 03:08:36 | stage=5 | status=completed | elapsed_s=0.000000 | elapsed=0.00s | Streaming stage 5 cumulative runtime across 0 call(s)
+2026-12-24 03:08:36 | stage=6 | status=completed | elapsed_s=0.000000 | elapsed=0.00s | Streaming stage 6 cumulative runtime across 0 call(s)
+2026-12-24 03:08:36 | stage=7 | status=completed | elapsed_s=0.000000 | elapsed=0.00s | Streaming stage 7 cumulative runtime across 0 call(s)
+2026-12-24 03:08:36 | stage=8 | status=completed | elapsed_s=0.000000 | elapsed=0.00s | Streaming stage 8 cumulative runtime across 0 call(s)
+2026-12-24 03:08:37 | stage=58_WALL | status=completed | elapsed_s=93.330598 | elapsed=1m 33.33s | Streaming stages 5->8 wall time
+2026-12-24 03:14:58 | stage=1b | status=completed | elapsed_s=205.306779 | elapsed=3m 25.31s | Process raw video
+2026-12-24 03:15:46 | stage=2 | status=completed | elapsed_s=47.099759 | elapsed=47.10s | Run depth backend
+2026-12-24 03:17:38 | stage=3 | status=completed | elapsed_s=112.048356 | elapsed=1m 52.05s | Segment ground plane
+2026-12-24 03:18:03 | stage=4 | status=completed | elapsed_s=25.625356 | elapsed=25.63s | Unify world frame
+2026-12-24 03:19:34 | stage=5 | status=completed | elapsed_s=0.000000 | elapsed=0.00s | Streaming stage 5 cumulative runtime across 0 call(s)
+2026-12-24 03:19:34 | stage=6 | status=completed | elapsed_s=0.000000 | elapsed=0.00s | Streaming stage 6 cumulative runtime across 0 call(s)
+2026-12-24 03:19:34 | stage=7 | status=completed | elapsed_s=0.000000 | elapsed=0.00s | Streaming stage 7 cumulative runtime across 0 call(s)
+2026-12-24 03:19:34 | stage=8 | status=completed | elapsed_s=0.000000 | elapsed=0.00s | Streaming stage 8 cumulative runtime across 0 call(s)
+2026-12-24 03:19:34 | stage=58_WALL | status=completed | elapsed_s=69.169565 | elapsed=1m 9.17s | Streaming stages 5->8 wall time
+2026-12-24 03:30:02 | stage=5 | status=completed | elapsed_s=0.000000 | elapsed=0.00s | Streaming stage 5 cumulative runtime across 0 call(s)
+2026-12-24 03:30:02 | stage=6 | status=completed | elapsed_s=0.000000 | elapsed=0.00s | Streaming stage 6 cumulative runtime across 0 call(s)
+2026-12-24 03:30:02 | stage=7 | status=completed | elapsed_s=0.000000 | elapsed=0.00s | Streaming stage 7 cumulative runtime across 0 call(s)
+2026-12-24 03:30:02 | stage=8 | status=completed | elapsed_s=0.000000 | elapsed=0.00s | Streaming stage 8 cumulative runtime across 0 call(s)
+2026-12-24 03:30:02 | stage=58_WALL | status=completed | elapsed_s=573.827913 | elapsed=9m 33.83s | Streaming stages 5->8 wall time
+2026-12-24 03:43:04 | stage=5 | status=completed | elapsed_s=0.000000 | elapsed=0.00s | Streaming stage 5 cumulative runtime across 0 call(s)
+2026-12-24 03:43:04 | stage=6 | status=completed | elapsed_s=0.000000 | elapsed=0.00s | Streaming stage 6 cumulative runtime across 0 call(s)
+2026-12-24 03:43:04 | stage=7 | status=completed | elapsed_s=0.000000 | elapsed=0.00s | Streaming stage 7 cumulative runtime across 0 call(s)
+2026-12-24 03:43:04 | stage=8 | status=completed | elapsed_s=0.000000 | elapsed=0.00s | Streaming stage 8 cumulative runtime across 0 call(s)
+2026-12-24 03:43:04 | stage=58_WALL | status=completed | elapsed_s=588.981646 | elapsed=9m 48.98s | Streaming stages 5->8 wall time
+2026-12-24 05:18:23 | stage=5 | status=completed | elapsed_s=296.852434 | elapsed=4m 56.85s | Streaming stage 5 cumulative runtime across 1 call(s)
+2026-12-24 05:18:23 | stage=6 | status=completed | elapsed_s=789.954501 | elapsed=13m 9.95s | Streaming stage 6 cumulative runtime across 5 call(s)
+2026-12-24 05:18:23 | stage=7 | status=completed | elapsed_s=1627.509316 | elapsed=27m 7.51s | Streaming stage 7 cumulative runtime across 5 call(s)
+2026-12-24 05:18:23 | stage=8 | status=completed | elapsed_s=813.156096 | elapsed=13m 33.16s | Streaming stage 8 cumulative runtime across 5 call(s)
+2026-12-24 05:18:23 | stage=58_WALL | status=completed | elapsed_s=2169.745779 | elapsed=36m 9.75s | Streaming stages 5->8 wall time
+2026-12-24 05:18:24 | stage=58 | status=completed | elapsed_s=2219.551907 | elapsed=36m 59.55s | Streaming stages 5->8
+2026-12-24 05:18:50 | stage=10 | status=completed | elapsed_s=25.435410 | elapsed=25.44s | Compile scene
+2026-12-24 05:23:42 | stage=11 | status=completed | elapsed_s=292.790901 | elapsed=4m 52.79s | Make sim-ready objects
+2026-12-24 05:24:12 | stage=12 | status=completed | elapsed_s=29.196203 | elapsed=29.20s | Stabilize physics

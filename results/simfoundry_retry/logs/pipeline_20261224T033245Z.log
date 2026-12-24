@@ -1,0 +1,342 @@
+2026-12-24T03:32:45Z PIPELINE_START log=/workspace/logs/pipeline_20261224T033245Z.log scene=desk_yardstick_retry modified_gemini_config=vlm_detection_gemini-3.5-flash s7_mesh.low_vram=false s5_scene.removal_model=gemini-2.5-flash-image s6_upsample.model=gemini-2.5-flash-image image_models_unchanged=gemini-3-pro-image
+env_present HF_TOKEN=yes GEMINI_API_KEY=yes
+head=9e34ebefcd020583fbb755a8b57268dce78eca26
+/workspace/miniforge3/envs/simfoundry/lib/python3.11/site-packages/requests/__init__.py:113: RequestsDependencyWarning: urllib3 (2.8.1) or chardet (7.7.0)/charset_normalizer (3.3.2) doesn't match a supported version!
+  warnings.warn(
+[2026-12-24 03:33:15][58_stream_subsequence.py:211][INFO] - Streaming subsequence: [5, 6, 7, 8]
+[2026-12-24 03:33:15][58_stream_subsequence.py:92][INFO] - Running: mamba run -n simfoundry python scripts/pipeline/A_reconstruction/stages/5_decompose_scene.py root_dir=/workspace/SimFoundry/Data scene_name=desk_yardstick_retry s1_video.video_fpath=/workspace/input/desk_yardstick_retry.mp4 s3_ground.detection_model=gemini-3.5-flash s3_ground.frame_selection.vlm_model=gemini-3.5-flash s5_scene.detection_model=gemini-3.5-flash s8_pose.front_pick_model=gemini-3.5-flash s11_sim.vlm_model=gemini-3.5-flash s7_mesh.low_vram=false s5_scene.removal_model=gemini-2.5-flash-image s6_upsample.model=gemini-2.5-flash-image
+[2026-12-24 03:33:15][58_stream_subsequence.py:100][INFO] - Stage 5 waited 0.09s for GPU memory budget
+/workspace/miniforge3/envs/simfoundry/lib/python3.11/site-packages/requests/__init__.py:113: RequestsDependencyWarning: urllib3 (2.8.1) or chardet (7.7.0)/charset_normalizer (3.3.2) doesn't match a supported version!
+  warnings.warn(
+/workspace/miniforge3/envs/simfoundry/lib/python3.11/site-packages/timm/models/layers/__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+WARNING:dinov2:xFormers not available
+WARNING:dinov2:xFormers not available
+Error importing diffusers, due to error: 
+
+Failed to import diffusers.pipelines.flux.pipeline_flux_kontext because of the following error (look up to see its traceback):
+Failed to import diffusers.loaders.ip_adapter because of the following error (look up to see its traceback):
+Requires Flash-Attention version >=2.7.1,<=2.7.4 but got 2.8.3.
+
+[2026-12-24 03:34:40][5_decompose_scene.py:850][INFO] - ============================================================
+[2026-12-24 03:34:40][5_decompose_scene.py:851][INFO] - Starting scene decomposition pipeline...
+[2026-12-24 03:34:40][5_decompose_scene.py:852][INFO] - Output directory: /workspace/SimFoundry/Data/desk_yardstick_retry/s5_scene
+[2026-12-24 03:34:40][5_decompose_scene.py:853][INFO] - ============================================================
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights:  83%|████████▎ | 165/199 [00:00<00:00, 1618.41it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 1657.35it/s]
+[2026-12-24 03:35:09][5_decompose_scene.py:907][INFO] - Using PDA geometric depth backend: da3
+[93m[WARN ] Dependency `gsplat` is required for rendering 3DGS. Install via: pip install git+https://github.com/nerfstudio-project/gsplat.git@0b4dddf04cb687367602c01196913cde6a743d70[0m
+[97m[INFO ] using SwiGLU layer as FFN[0m
+[97m[INFO ] using MLP layer as FFN[0m
+Loading pretrained fmde from /workspace/hf_cache/hub/models--Rain729--Prior-Depth-Anything/snapshots/25b3bfcf85209fb015e3b15259f4df8b6f13bb16/depth_anything_v2_vitl.pth...
+Freezing the decoder now.
+Freezing the encoder now.
+Loading checkpoint from /workspace/hf_cache/hub/models--Rain729--Prior-Depth-Anything/snapshots/25b3bfcf85209fb015e3b15259f4df8b6f13bb16/prior_depth_anything_vitb.pth...
+[2026-12-24 03:35:53][5_decompose_scene.py:1000][INFO] - Calling gemini-2.5-flash-image to upsample source image (may take up to 5 min)...
+Gemini [gemini-2.5-flash-image] rate limited (429) on attempt 1/8; retrying in 60.0s: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.5-flash-preview-image, description: Generate content input tokens per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.5-flash-preview-image, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.5-flash-preview-image, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 4h24m4.390493598s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content input tokens per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_input_token_count', 'quotaId': 'GenerateContentInputTokensPerModelPerMinute-FreeTier', 'quotaDimensions': {'model': 'gemini-2.5-flash-preview-image', 'location': 'global'}}, {'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-2.5-flash-preview-image'}}, {'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-2.5-flash-preview-image', 'location': 'global'}}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '15844s'}]}}
+Gemini [gemini-2.5-flash-image] rate limited (429) on attempt 2/8; retrying in 60.0s: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.5-flash-preview-image, description: Generate content input tokens per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.5-flash-preview-image, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.5-flash-preview-image, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 4h23m4.188723478s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content input tokens per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_input_token_count', 'quotaId': 'GenerateContentInputTokensPerModelPerMinute-FreeTier', 'quotaDimensions': {'model': 'gemini-2.5-flash-preview-image', 'location': 'global'}}, {'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-2.5-flash-preview-image', 'location': 'global'}}, {'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-2.5-flash-preview-image'}}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '15784s'}]}}
+Gemini [gemini-2.5-flash-image] rate limited (429) on attempt 3/8; retrying in 60.0s: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.5-flash-preview-image, description: Generate content input tokens per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.5-flash-preview-image, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.5-flash-preview-image, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 4h22m3.993582018s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content input tokens per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_input_token_count', 'quotaId': 'GenerateContentInputTokensPerModelPerMinute-FreeTier', 'quotaDimensions': {'model': 'gemini-2.5-flash-preview-image', 'location': 'global'}}, {'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-2.5-flash-preview-image', 'location': 'global'}}, {'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-2.5-flash-preview-image', 'location': 'global'}}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '15723s'}]}}
+Gemini [gemini-2.5-flash-image] rate limited (429) on attempt 4/8; retrying in 60.0s: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.5-flash-preview-image, description: Generate content input tokens per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.5-flash-preview-image, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.5-flash-preview-image, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 4h21m3.736613102s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content input tokens per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_input_token_count', 'quotaId': 'GenerateContentInputTokensPerModelPerMinute-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-2.5-flash-preview-image'}}, {'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-2.5-flash-preview-image', 'location': 'global'}}, {'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-2.5-flash-preview-image'}}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '15663s'}]}}
+Gemini [gemini-2.5-flash-image] rate limited (429) on attempt 5/8; retrying in 60.0s: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.5-flash-preview-image, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.5-flash-preview-image, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.5-flash-preview-image, description: Generate content input tokens per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 4h20m3.54232801s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-2.5-flash-preview-image'}}, {'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-2.5-flash-preview-image', 'location': 'global'}}, {'description': 'Generate content input tokens per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_input_token_count', 'quotaId': 'GenerateContentInputTokensPerModelPerMinute-FreeTier', 'quotaDimensions': {'model': 'gemini-2.5-flash-preview-image', 'location': 'global'}}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '15603s'}]}}
+Gemini [gemini-2.5-flash-image] rate limited (429) on attempt 6/8; retrying in 60.0s: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.5-flash-preview-image, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.5-flash-preview-image, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.5-flash-preview-image, description: Generate content input tokens per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 4h19m3.325800397s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-2.5-flash-preview-image', 'location': 'global'}}, {'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-2.5-flash-preview-image', 'location': 'global'}}, {'description': 'Generate content input tokens per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_input_token_count', 'quotaId': 'GenerateContentInputTokensPerModelPerMinute-FreeTier', 'quotaDimensions': {'model': 'gemini-2.5-flash-preview-image', 'location': 'global'}}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '15543s'}]}}
+Gemini [gemini-2.5-flash-image] rate limited (429) on attempt 7/8; retrying in 60.0s: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.5-flash-preview-image, description: Generate content input tokens per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.5-flash-preview-image, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.5-flash-preview-image, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 4h18m3.1182641s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content input tokens per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_input_token_count', 'quotaId': 'GenerateContentInputTokensPerModelPerMinute-FreeTier', 'quotaDimensions': {'model': 'gemini-2.5-flash-preview-image', 'location': 'global'}}, {'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-2.5-flash-preview-image', 'location': 'global'}}, {'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-2.5-flash-preview-image', 'location': 'global'}}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '15483s'}]}}
+Error executing job with overrides: ['root_dir=/workspace/SimFoundry/Data', 'scene_name=desk_yardstick_retry', 's1_video.video_fpath=/workspace/input/desk_yardstick_retry.mp4', 's3_ground.detection_model=gemini-3.5-flash', 's3_ground.frame_selection.vlm_model=gemini-3.5-flash', 's5_scene.detection_model=gemini-3.5-flash', 's8_pose.front_pick_model=gemini-3.5-flash', 's11_sim.vlm_model=gemini-3.5-flash', 's7_mesh.low_vram=false', 's5_scene.removal_model=gemini-2.5-flash-image', 's6_upsample.model=gemini-2.5-flash-image']
+Traceback (most recent call last):
+  File "/workspace/SimFoundry/simfoundry/models/vlm.py", line 762, in __call__
+    for chunk in self.client.models.generate_content_stream(
+  File "/workspace/miniforge3/envs/simfoundry/lib/python3.11/site-packages/google/genai/models.py", line 6569, in generate_content_stream
+    for chunk in response:
+  File "/workspace/miniforge3/envs/simfoundry/lib/python3.11/site-packages/google/genai/models.py", line 6238, in _generate_content_stream_with_continuation
+    if not state.end_hop(error):
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/miniforge3/envs/simfoundry/lib/python3.11/site-packages/google/genai/_extra_utils.py", line 1011, in end_hop
+    raise error
+  File "/workspace/miniforge3/envs/simfoundry/lib/python3.11/site-packages/google/genai/models.py", line 6232, in _generate_content_stream_with_continuation
+    for chunk in self._generate_content_stream(
+  File "/workspace/miniforge3/envs/simfoundry/lib/python3.11/site-packages/google/genai/models.py", line 4858, in _generate_content_stream
+    for response in self._api_client.request_streamed(
+  File "/workspace/miniforge3/envs/simfoundry/lib/python3.11/site-packages/google/genai/_api_client.py", line 2090, in request_streamed
+    session_response = self._request(http_request, http_options, stream=True)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/miniforge3/envs/simfoundry/lib/python3.11/site-packages/google/genai/_api_client.py", line 1849, in _request
+    return self._retry(self._request_once, http_request, stream)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/miniforge3/envs/simfoundry/lib/python3.11/site-packages/tenacity/__init__.py", line 470, in __call__
+    do = self.iter(retry_state=retry_state)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/miniforge3/envs/simfoundry/lib/python3.11/site-packages/tenacity/__init__.py", line 371, in iter
+    result = action(retry_state)
+             ^^^^^^^^^^^^^^^^^^^
+  File "/workspace/miniforge3/envs/simfoundry/lib/python3.11/site-packages/tenacity/__init__.py", line 413, in exc_check
+    raise retry_exc.reraise()
+          ^^^^^^^^^^^^^^^^^^^
+  File "/workspace/miniforge3/envs/simfoundry/lib/python3.11/site-packages/tenacity/__init__.py", line 184, in reraise
+    raise self.last_attempt.result()
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/miniforge3/envs/simfoundry/lib/python3.11/concurrent/futures/_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/workspace/miniforge3/envs/simfoundry/lib/python3.11/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+  File "/workspace/miniforge3/envs/simfoundry/lib/python3.11/site-packages/tenacity/__init__.py", line 473, in __call__
+    result = fn(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^
+  File "/workspace/miniforge3/envs/simfoundry/lib/python3.11/site-packages/google/genai/_api_client.py", line 1826, in _request_once
+    errors.APIError.raise_for_response(response)
+  File "/workspace/miniforge3/envs/simfoundry/lib/python3.11/site-packages/google/genai/errors.py", line 187, in raise_for_response
+    cls.raise_error(response.status_code, response_json, response)
+  File "/workspace/miniforge3/envs/simfoundry/lib/python3.11/site-packages/google/genai/errors.py", line 216, in raise_error
+    raise ClientError(status_code, response_json, response)
+google.genai.errors.ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.5-flash-preview-image, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.5-flash-preview-image, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.5-flash-preview-image, description: Generate content input tokens per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 4h17m2.907562561s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-2.5-flash-preview-image', 'location': 'global'}}, {'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-2.5-flash-preview-image'}}, {'description': 'Generate content input tokens per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_input_token_count', 'quotaId': 'GenerateContentInputTokensPerModelPerMinute-FreeTier', 'quotaDimensions': {'model': 'gemini-2.5-flash-preview-image', 'location': 'global'}}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '15422s'}]}}
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/workspace/SimFoundry/scripts/pipeline/A_reconstruction/stages/5_decompose_scene.py", line 1001, in main
+    result = removal_model(
+             ^^^^^^^^^^^^^^
+  File "/workspace/SimFoundry/simfoundry/models/vlm.py", line 780, in __call__
+    raise RemoteCallFailed(
+simfoundry.models.vlm.RemoteCallFailed: Gemini [gemini-2.5-flash-image] failed after 8 attempts: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.5-flash-preview-image, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.5-flash-preview-image, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.5-flash-preview-image, description: Generate content input tokens per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 4h17m2.907562561s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-2.5-flash-preview-image', 'location': 'global'}}, {'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-2.5-flash-preview-image'}}, {'description': 'Generate content input tokens per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_input_token_count', 'quotaId': 'GenerateContentInputTokensPerModelPerMinute-FreeTier', 'quotaDimensions': {'model': 'gemini-2.5-flash-preview-image', 'location': 'global'}}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '15422s'}]}}
+
+Set the environment variable HYDRA_FULL_ERROR=1 for a complete stack trace.
+[2026-12-24 03:43:04][58_stream_subsequence.py:329][INFO] - Streaming timing summary:
+[2026-12-24 03:43:04][58_stream_subsequence.py:334][INFO] -   Stage 5: 0.00s across 0 call(s), 0.00s waiting on resource budget
+[2026-12-24 03:43:04][58_stream_subsequence.py:334][INFO] -   Stage 6: 0.00s across 0 call(s), 0.00s waiting on resource budget
+[2026-12-24 03:43:04][58_stream_subsequence.py:334][INFO] -   Stage 7: 0.00s across 0 call(s), 0.00s waiting on resource budget
+[2026-12-24 03:43:04][58_stream_subsequence.py:334][INFO] -   Stage 8: 0.00s across 0 call(s), 0.00s waiting on resource budget
+[2026-12-24 03:43:04][58_stream_subsequence.py:348][INFO] -   Wall time: 9m 48.98s
+[2026-12-24 03:43:04][58_stream_subsequence.py:374][INFO] - Streaming resource report: /workspace/SimFoundry/Data/desk_yardstick_retry/streaming_resource_report.json
+Error executing job with overrides: ['root_dir=/workspace/SimFoundry/Data', 'scene_name=desk_yardstick_retry', 's1_video.video_fpath=/workspace/input/desk_yardstick_retry.mp4', 's3_ground.detection_model=gemini-3.5-flash', 's3_ground.frame_selection.vlm_model=gemini-3.5-flash', 's5_scene.detection_model=gemini-3.5-flash', 's8_pose.front_pick_model=gemini-3.5-flash', 's11_sim.vlm_model=gemini-3.5-flash', 's7_mesh.low_vram=false', 's5_scene.removal_model=gemini-2.5-flash-image', 's6_upsample.model=gemini-2.5-flash-image', 'stream_subseq.start_stage=5', 'stream_subseq.end_stage=8', 'stream_subseq.s5_cmd="mamba run -n simfoundry python scripts/pipeline/A_reconstruction/stages/5_decompose_scene.py root_dir=/workspace/SimFoundry/Data scene_name=desk_yardstick_retry s1_video.video_fpath=/workspace/input/desk_yardstick_retry.mp4 s3_ground.detection_model=gemini-3.5-flash s3_ground.frame_selection.vlm_model=gemini-3.5-flash s5_scene.detection_model=gemini-3.5-flash s8_pose.front_pick_model=gemini-3.5-flash s11_sim.vlm_model=gemini-3.5-flash s7_mesh.low_vram=false s5_scene.removal_model=gemini-2.5-flash-image s6_upsample.model=gemini-2.5-flash-image"', 'stream_subseq.s6_cmd="mamba run -n simfoundry python scripts/pipeline/A_reconstruction/stages/6_upsample_object_images.py root_dir=/workspace/SimFoundry/Data scene_name=desk_yardstick_retry s1_video.video_fpath=/workspace/input/desk_yardstick_retry.mp4 s3_ground.detection_model=gemini-3.5-flash s3_ground.frame_selection.vlm_model=gemini-3.5-flash s5_scene.detection_model=gemini-3.5-flash s8_pose.front_pick_model=gemini-3.5-flash s11_sim.vlm_model=gemini-3.5-flash s7_mesh.low_vram=false s5_scene.removal_model=gemini-2.5-flash-image s6_upsample.model=gemini-2.5-flash-image"', 'stream_subseq.s7_cmd="mamba run -n hunyuan python scripts/pipeline/A_reconstruction/stages/7_generate_object_meshes.py root_dir=/workspace/SimFoundry/Data scene_name=desk_yardstick_retry s1_video.video_fpath=/workspace/input/desk_yardstick_retry.mp4 s3_ground.detection_model=gemini-3.5-flash s3_ground.frame_selection.vlm_model=gemini-3.5-flash s5_scene.detection_model=gemini-3.5-flash s8_pose.front_pick_model=gemini-3.5-flash s11_sim.vlm_model=gemini-3.5-flash s7_mesh.low_vram=false s5_scene.removal_model=gemini-2.5-flash-image s6_upsample.model=gemini-2.5-flash-image"', 'stream_subseq.s8_cmd="mamba run -n simfoundry python scripts/pipeline/A_reconstruction/stages/8_match_object_poses.py root_dir=/workspace/SimFoundry/Data scene_name=desk_yardstick_retry s1_video.video_fpath=/workspace/input/desk_yardstick_retry.mp4 s3_ground.detection_model=gemini-3.5-flash s3_ground.frame_selection.vlm_model=gemini-3.5-flash s5_scene.detection_model=gemini-3.5-flash s8_pose.front_pick_model=gemini-3.5-flash s11_sim.vlm_model=gemini-3.5-flash s7_mesh.low_vram=false s5_scene.removal_model=gemini-2.5-flash-image s6_upsample.model=gemini-2.5-flash-image"']
+Traceback (most recent call last):
+  File "/workspace/SimFoundry/scripts/pipeline/A_reconstruction/stages/58_stream_subsequence.py", line 376, in main
+    raise producer_error
+  File "/workspace/SimFoundry/scripts/pipeline/A_reconstruction/stages/58_stream_subsequence.py", line 282, in main
+    _run_cmd(
+  File "/workspace/SimFoundry/scripts/pipeline/A_reconstruction/stages/58_stream_subsequence.py", line 101, in _run_cmd
+    subprocess.run(shlex.split(full_cmd), check=True, cwd=REPO_ROOT)
+  File "/workspace/miniforge3/envs/simfoundry/lib/python3.11/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['mamba', 'run', '-n', 'simfoundry', 'python', 'scripts/pipeline/A_reconstruction/stages/5_decompose_scene.py', 'root_dir=/workspace/SimFoundry/Data', 'scene_name=desk_yardstick_retry', 's1_video.video_fpath=/workspace/input/desk_yardstick_retry.mp4', 's3_ground.detection_model=gemini-3.5-flash', 's3_ground.frame_selection.vlm_model=gemini-3.5-flash', 's5_scene.detection_model=gemini-3.5-flash', 's8_pose.front_pick_model=gemini-3.5-flash', 's11_sim.vlm_model=gemini-3.5-flash', 's7_mesh.low_vram=false', 's5_scene.removal_model=gemini-2.5-flash-image', 's6_upsample.model=gemini-2.5-flash-image']' returned non-zero exit status 1.
+
+Set the environment variable HYDRA_FULL_ERROR=1 for a complete stack trace.
+[Stage 1b] previously completed successfully — skipping (--skip-successful)
+[Stage 2] previously completed successfully — skipping (--skip-successful)
+[Stage 3] previously completed successfully — skipping (--skip-successful)
+[Stage 4] previously completed successfully — skipping (--skip-successful)
+[Pipeline] total wall time: 10m 18.39s
+Traceback (most recent call last):
+  File "/workspace/SimFoundry/scripts/pipeline/A_reconstruction/run_reconstruction.py", line 72, in <module>
+    main()
+  File "/workspace/SimFoundry/scripts/pipeline/A_reconstruction/run_reconstruction.py", line 43, in main
+    run_pipeline(
+  File "/workspace/SimFoundry/simfoundry/pipeline/orchestrator.py", line 502, in run_pipeline
+    elapsed = run_stage_subsequence_streaming(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/SimFoundry/simfoundry/pipeline/orchestrator.py", line 445, in run_stage_subsequence_streaming
+    subprocess.run(cmd_stream, cwd=cwd, check=True, env=env)
+  File "/workspace/miniforge3/envs/simfoundry/lib/python3.11/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['mamba', 'run', '-n', 'simfoundry', 'python', 'scripts/pipeline/A_reconstruction/stages/58_stream_subsequence.py', 'root_dir=/workspace/SimFoundry/Data', 'scene_name=desk_yardstick_retry', 's1_video.video_fpath=/workspace/input/desk_yardstick_retry.mp4', 's3_ground.detection_model=gemini-3.5-flash', 's3_ground.frame_selection.vlm_model=gemini-3.5-flash', 's5_scene.detection_model=gemini-3.5-flash', 's8_pose.front_pick_model=gemini-3.5-flash', 's11_sim.vlm_model=gemini-3.5-flash', 's7_mesh.low_vram=false', 's5_scene.removal_model=gemini-2.5-flash-image', 's6_upsample.model=gemini-2.5-flash-image', 'stream_subseq.start_stage=5', 'stream_subseq.end_stage=8', 'stream_subseq.s5_cmd="mamba run -n simfoundry python scripts/pipeline/A_reconstruction/stages/5_decompose_scene.py root_dir=/workspace/SimFoundry/Data scene_name=desk_yardstick_retry s1_video.video_fpath=/workspace/input/desk_yardstick_retry.mp4 s3_ground.detection_model=gemini-3.5-flash s3_ground.frame_selection.vlm_model=gemini-3.5-flash s5_scene.detection_model=gemini-3.5-flash s8_pose.front_pick_model=gemini-3.5-flash s11_sim.vlm_model=gemini-3.5-flash s7_mesh.low_vram=false s5_scene.removal_model=gemini-2.5-flash-image s6_upsample.model=gemini-2.5-flash-image"', 'stream_subseq.s6_cmd="mamba run -n simfoundry python scripts/pipeline/A_reconstruction/stages/6_upsample_object_images.py root_dir=/workspace/SimFoundry/Data scene_name=desk_yardstick_retry s1_video.video_fpath=/workspace/input/desk_yardstick_retry.mp4 s3_ground.detection_model=gemini-3.5-flash s3_ground.frame_selection.vlm_model=gemini-3.5-flash s5_scene.detection_model=gemini-3.5-flash s8_pose.front_pick_model=gemini-3.5-flash s11_sim.vlm_model=gemini-3.5-flash s7_mesh.low_vram=false s5_scene.removal_model=gemini-2.5-flash-image s6_upsample.model=gemini-2.5-flash-image"', 'stream_subseq.s7_cmd="mamba run -n hunyuan python scripts/pipeline/A_reconstruction/stages/7_generate_object_meshes.py root_dir=/workspace/SimFoundry/Data scene_name=desk_yardstick_retry s1_video.video_fpath=/workspace/input/desk_yardstick_retry.mp4 s3_ground.detection_model=gemini-3.5-flash s3_ground.frame_selection.vlm_model=gemini-3.5-flash s5_scene.detection_model=gemini-3.5-flash s8_pose.front_pick_model=gemini-3.5-flash s11_sim.vlm_model=gemini-3.5-flash s7_mesh.low_vram=false s5_scene.removal_model=gemini-2.5-flash-image s6_upsample.model=gemini-2.5-flash-image"', 'stream_subseq.s8_cmd="mamba run -n simfoundry python scripts/pipeline/A_reconstruction/stages/8_match_object_poses.py root_dir=/workspace/SimFoundry/Data scene_name=desk_yardstick_retry s1_video.video_fpath=/workspace/input/desk_yardstick_retry.mp4 s3_ground.detection_model=gemini-3.5-flash s3_ground.frame_selection.vlm_model=gemini-3.5-flash s5_scene.detection_model=gemini-3.5-flash s8_pose.front_pick_model=gemini-3.5-flash s11_sim.vlm_model=gemini-3.5-flash s7_mesh.low_vram=false s5_scene.removal_model=gemini-2.5-flash-image s6_upsample.model=gemini-2.5-flash-image"']' returned non-zero exit status 1.
+2026-12-24T03:43:06Z PIPELINE_EXIT=1
+/workspace/SimFoundry/Data/desk_yardstick_retry:
+pipeline_timing.log
+s1_video
+s2_da
+s3_ground
+s4_frame
+s5_scene
+streaming_resource_report.json
+
+/workspace/SimFoundry/Data/desk_yardstick_retry/s1_video:
+frames_all
+frames_subsampled_15
+stage_info.json
+video
+
+/workspace/SimFoundry/Data/desk_yardstick_retry/s1_video/frames_all:
+frame_0001.png
+frame_0002.png
+frame_0003.png
+frame_0004.png
+frame_0005.png
+frame_0006.png
+frame_0007.png
+frame_0008.png
+frame_0009.png
+frame_0010.png
+frame_0011.png
+frame_0012.png
+frame_0013.png
+frame_0014.png
+frame_0015.png
+frame_0016.png
+frame_0017.png
+frame_0018.png
+frame_0019.png
+frame_0020.png
+frame_0021.png
+frame_0022.png
+frame_0023.png
+frame_0024.png
+frame_0025.png
+frame_0026.png
+frame_0027.png
+frame_0028.png
+frame_0029.png
+frame_0030.png
+frame_0031.png
+frame_0032.png
+frame_0033.png
+frame_0034.png
+frame_0035.png
+frame_0036.png
+frame_0037.png
+frame_0038.png
+frame_0039.png
+frame_0040.png
+frame_0041.png
+frame_0042.png
+frame_0043.png
+frame_0044.png
+frame_0045.png
+frame_0046.png
+frame_0047.png
+frame_0048.png
+frame_0049.png
+frame_0050.png
+frame_0051.png
+frame_0052.png
+frame_0053.png
+frame_0054.png
+frame_0055.png
+frame_0056.png
+frame_0057.png
+frame_0058.png
+frame_0059.png
+frame_0060.png
+frame_0061.png
+frame_0062.png
+frame_0063.png
+frame_0064.png
+frame_0065.png
+frame_0066.png
+frame_0067.png
+frame_0068.png
+frame_0069.png
+frame_0070.png
+frame_0071.png
+frame_0072.png
+frame_0073.png
+frame_0074.png
+frame_0075.png
+frame_0076.png
+frame_0077.png
+frame_0078.png
+frame_0079.png
+frame_0080.png
+frame_0081.png
+frame_0082.png
+frame_0083.png
+frame_0084.png
+frame_0085.png
+frame_0086.png
+frame_0087.png
+frame_0088.png
+frame_0089.png
+frame_0090.png
+frame_0091.png
+frame_0092.png
+frame_0093.png
+frame_0094.png
+frame_0095.png
+frame_0096.png
+frame_0097.png
+frame_0098.png
+frame_0099.png
+frame_0100.png
+frame_0101.png
+frame_0102.png
+frame_0103.png
+frame_0104.png
+frame_0105.png
+frame_0106.png
+frame_0107.png
+frame_0108.png
+frame_0109.png
+frame_0110.png
+frame_0111.png
+frame_0112.png
+frame_0113.png
+frame_0114.png
+frame_0115.png
+frame_0116.png
+frame_0117.png
+frame_0118.png
+frame_0119.png
+frame_0120.png
+frame_0121.png
+frame_0122.png
+frame_0123.png
+frame_0124.png
+frame_0125.png
+frame_0126.png
+frame_0127.png
+frame_0128.png
+frame_0129.png
+frame_0130.png
+frame_0131.png
+frame_0132.png
+frame_0133.png
+frame_0134.png
+frame_0135.png
+frame_0136.png
+frame_0137.png
+frame_0138.png
+frame_0139.png
+frame_0140.png
+frame_0141.png
+frame_0142.png
+frame_0143.png
+frame_0144.png
+frame_0145.png
+frame_0146.png
+frame_0147.png
+frame_0148.png
+frame_0149.png
+frame_0150.png
+frame_0151.png
+frame_0152.png
+frame_0153.png
+frame_0154.png
+frame_0155.png
+frame_0156.png
+frame_0157.png
+frame_0158.png
+frame_0159.png
+frame_0160.png
+frame_0161.png
+frame_0162.png
+frame_0163.png
+frame_0164.png
+frame_0165.png
+frame_0166.png
+frame_0167.png
+frame_0168.png
+frame_0169.png
+frame_0170.png
+frame_0171.png
+frame_0172.png
+frame_0173.png
+frame_0174.png
+frame_0175.png
+frame_0176.png
+frame_0177.png
+frame_0178.png
+frame_0179.png
+frame_0180.png
+frame_0181.png
+frame_0182.png
+frame_0183.png
+frame_0184.png
+ca-mtl-1-vast.runpod.net:/runpodfs/networkvolumes/83dob8euon  261G  154G  107G  60% /workspace
+2026-12-24T03:43:06Z PIPELINE_DONE rc=1

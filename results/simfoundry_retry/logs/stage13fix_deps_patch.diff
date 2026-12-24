@@ -1,0 +1,23 @@
+diff --git a/OmniGibson/omnigibson/omnigibson_5_1_0.kit b/OmniGibson/omnigibson/omnigibson_5_1_0.kit
+index 1c77d8226..462807903 100644
+--- a/OmniGibson/omnigibson/omnigibson_5_1_0.kit
++++ b/OmniGibson/omnigibson/omnigibson_5_1_0.kit
+@@ -46,3 +46,5 @@ registries = [
+ 
+ [settings.app.extensions]
+ pathStatCacheEnabled = false
++# STAGE13FIX 2026-12-24: librtx.scenedb SIGSEGV headless; exclude RTX rendering
++excluded = ["omni.hydra.rtx", "omni.rtx.settings.core", "omni.rtx.window.settings"]
+diff --git a/OmniGibson/omnigibson/simulator.py b/OmniGibson/omnigibson/simulator.py
+index 5ca77d78f..40a9dcba7 100644
+--- a/OmniGibson/omnigibson/simulator.py
++++ b/OmniGibson/omnigibson/simulator.py
+@@ -156,7 +156,7 @@ def _launch_app():
+     # If multi_gpu is used, og.sim.render() will cause a segfault when called during on_contact callbacks,
+     # e.g. when an attachment joint is being created due to contacts (create_joint calls og.sim.render() internally).
+     gpu_id = None if gm.GPU_ID is None else int(gm.GPU_ID)
+-    config_kwargs = {"headless": gm.HEADLESS or bool(gm.REMOTE_STREAMING), "multi_gpu": False}
++    config_kwargs = {"headless": gm.HEADLESS or bool(gm.REMOTE_STREAMING), "multi_gpu": False, "disable_viewport_updates": True}  # STAGE13FIX
+     if gpu_id is not None:
+         config_kwargs["active_gpu"] = gpu_id
+         config_kwargs["physics_gpu"] = gpu_id

@@ -1,0 +1,490 @@
+2026-12-24T02:58:47Z PIPELINE_START log=/workspace/logs/pipeline_20261224T025847Z.log scene=desk_yardstick_retry modified_gemini_config=vlm_detection_gemini-3.5-flash s7_mesh.low_vram=false image_models_unchanged=gemini-3-pro-image
+env_present HF_TOKEN=yes GEMINI_API_KEY=yes
+head=9e34ebefcd020583fbb755a8b57268dce78eca26
+/workspace/miniforge3/envs/simfoundry/lib/python3.11/site-packages/requests/__init__.py:113: RequestsDependencyWarning: urllib3 (2.8.1) or chardet (7.7.0)/charset_normalizer (3.3.2) doesn't match a supported version!
+  warnings.warn(
+[2026-12-24 02:59:22][1b_process_raw_video.py:140][INFO] - ============================================================
+[2026-12-24 02:59:22][1b_process_raw_video.py:141][INFO] - Copying input video file...
+[2026-12-24 02:59:22][1b_process_raw_video.py:142][INFO] - ============================================================
+ffmpeg version 7.1.1 Copyright (c) 2000-2025 the FFmpeg developers
+  built with gcc 14.3.0 (conda-forge gcc 14.3.0-5)
+  configuration: --prefix=/workspace/miniforge3/envs/simfoundry --cc=/home/conda/feedstock_root/build_artifacts/ffmpeg_1758923917305/_build_env/bin/x86_64-conda-linux-gnu-cc --cxx=/home/conda/feedstock_root/build_artifacts/ffmpeg_1758923917305/_build_env/bin/x86_64-conda-linux-gnu-c++ --nm=/home/conda/feedstock_root/build_artifacts/ffmpeg_1758923917305/_build_env/bin/x86_64-conda-linux-gnu-nm --ar=/home/conda/feedstock_root/build_artifacts/ffmpeg_1758923917305/_build_env/bin/x86_64-conda-linux-gnu-ar --disable-doc --enable-openssl --enable-demuxer=dash --enable-hardcoded-tables --enable-libfreetype --enable-libharfbuzz --enable-libfontconfig --enable-libopenh264 --enable-libdav1d --disable-gnutls --enable-libvpx --enable-libass --enable-pthreads --enable-alsa --enable-libpulse --enable-vaapi --enable-libvpl --enable-libopenvino --enable-gpl --enable-libx264 --enable-libx265 --enable-libmp3lame --enable-libaom --enable-libsvtav1 --enable-libxml2 --enable-pic --enable-shared --disable-static --enable-version3 --enable-zlib --enable-libvorbis --enable-libopus --enable-librsvg --enable-ffplay --pkg-config=/home/conda/feedstock_root/build_artifacts/ffmpeg_1758923917305/_build_env/bin/pkg-config
+  libavutil      59. 39.100 / 59. 39.100
+  libavcodec     61. 19.101 / 61. 19.101
+  libavformat    61.  7.100 / 61.  7.100
+  libavdevice    61.  3.100 / 61.  3.100
+  libavfilter    10.  4.100 / 10.  4.100
+  libswscale      8.  3.100 /  8.  3.100
+  libswresample   5.  3.100 /  5.  3.100
+  libpostproc    58.  3.100 / 58.  3.100
+Input #0, mov,mp4,m4a,3gp,3g2,mj2, from '/workspace/SimFoundry/Data/desk_yardstick_retry/s1_video/video/desk_yardstick_retry.mp4':
+  Metadata:
+    major_brand     : mp42
+    minor_version   : 1
+    compatible_brands: isommp41mp42
+    creation_time   : 2026-12-23T18:31:16.000000Z
+  Duration: 00:01:41.91, start: 0.000000, bitrate: 2075 kb/s
+  Stream #0:0[0x1](und): Video: hevc (Main 10) (hvc1 / 0x31637668), yuv420p10le(tv, bt2020nc/bt2020/arib-std-b67), 1280x720, 2004 kb/s, 30 fps, 30 tbr, 600 tbn (default)
+      Metadata:
+        creation_time   : 2026-12-23T18:31:16.000000Z
+        handler_name    : Core Media Video
+        vendor_id       : [0][0][0][0]
+  Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 44100 Hz, stereo, fltp, 65 kb/s (default)
+      Metadata:
+        creation_time   : 2026-12-23T18:31:16.000000Z
+        handler_name    : Core Media Audio
+        vendor_id       : [0][0][0][0]
+Stream mapping:
+  Stream #0:0 -> #0:0 (hevc (native) -> h264 (libx264))
+  Stream #0:1 -> #0:1 (aac (native) -> aac (native))
+Press [q] to stop, [?] for help
+[libx264 @ 0x62440ff05900] using cpu capabilities: MMX2 SSE2Fast SSSE3 SSE4.2 AVX FMA3 BMI2 AVX2
+[libx264 @ 0x62440ff05900] profile High 10, level 3.1, 4:2:0, 10-bit
+[libx264 @ 0x62440ff05900] 264 - core 164 r3095 baee400 - H.264/MPEG-4 AVC codec - Copyleft 2003-2022 - http://www.videolan.org/x264.html - options: cabac=1 ref=3 deblock=1:0:0 analyse=0x3:0x113 me=hex subme=7 psy=1 psy_rd=1.00:0.00 mixed_ref=1 me_range=16 chroma_me=1 trellis=1 8x8dct=1 cqm=0 deadzone=21,11 fast_pskip=1 chroma_qp_offset=-2 threads=22 lookahead_threads=3 sliced_threads=0 nr=0 decimate=1 interlaced=0 bluray_compat=0 constrained_intra=0 bframes=3 b_pyramid=2 b_adapt=1 b_bias=0 direct=1 weightb=1 open_gop=0 weightp=2 keyint=250 keyint_min=25 scenecut=40 intra_refresh=0 rc_lookahead=40 rc=crf mbtree=1 crf=23.0 qcomp=0.60 qpmin=0 qpmax=81 qpstep=4 ip_ratio=1.40 aq=1:1.00
+Output #0, mp4, to '/workspace/SimFoundry/Data/desk_yardstick_retry/s1_video/video/scene.mp4':
+  Metadata:
+    major_brand     : mp42
+    minor_version   : 1
+    compatible_brands: isommp41mp42
+    encoder         : Lavf61.7.100
+  Stream #0:0(und): Video: h264 (avc1 / 0x31637661), yuv420p10le(tv, bt2020nc/bt2020/arib-std-b67, progressive), 1280x720, q=2-31, 30 fps, 15360 tbn (default)
+      Metadata:
+        creation_time   : 2026-12-23T18:31:16.000000Z
+        handler_name    : Core Media Video
+        vendor_id       : [0][0][0][0]
+        encoder         : Lavc61.19.101 libx264
+      Side data:
+        cpb: bitrate max/min/avg: 0/0/0 buffer size: 0 vbv_delay: N/A
+  Stream #0:1(und): Audio: aac (LC) (mp4a / 0x6134706D), 44100 Hz, stereo, fltp, 128 kb/s (default)
+      Metadata:
+        creation_time   : 2026-12-23T18:31:16.000000Z
+        handler_name    : Core Media Audio
+        vendor_id       : [0][0][0][0]
+        encoder         : Lavc61.19.101 aac
+frame=    0 fps=0.0 q=0.0 size=       0KiB time=N/A bitrate=N/A speed=N/A    frame=    4 fps=4.0 q=41.0 size=       0KiB time=00:00:00.06 bitrate=   5.8kbits/s speed=0.0666x    frame=   24 fps= 16 q=41.0 size=       0KiB time=00:00:00.73 bitrate=   0.5kbits/s speed=0.489x    frame=   44 fps= 22 q=41.0 size=       0KiB time=00:00:01.40 bitrate=   0.3kbits/s speed=0.689x    frame=   64 fps= 25 q=41.0 size=     256KiB time=00:00:02.06 bitrate=1014.9kbits/s speed=0.816x    frame=   84 fps= 28 q=41.0 size=     256KiB time=00:00:02.73 bitrate= 767.4kbits/s speed=0.902x    frame=  104 fps= 29 q=41.0 size=     512KiB time=00:00:03.40 bitrate=1233.7kbits/s speed=0.963x    frame=  125 fps= 31 q=41.0 size=     512KiB time=00:00:04.10 bitrate=1023.1kbits/s speed=1.02x    frame=  144 fps= 32 q=41.0 size=     512KiB time=00:00:04.73 bitrate= 886.2kbits/s speed=1.04x    frame=  164 fps= 33 q=41.0 size=     768KiB time=00:00:05.40 bitrate=1165.2kbits/s speed=1.07x    frame=  188 fps= 34 q=41.0 size=     768KiB time=00:00:06.20 bitrate=1014.8kbits/s speed=1.12x    frame=  204 fps= 34 q=41.0 size=    1024KiB time=00:00:06.73 bitrate=1245.9kbits/s speed=1.12x    frame=  226 fps= 35 q=41.0 size=    1024KiB time=00:00:07.46 bitrate=1123.5kbits/s speed=1.14x    frame=  243 fps= 35 q=41.0 size=    1280KiB time=00:00:08.03 bitrate=1305.3kbits/s speed=1.14x    frame=  266 fps= 35 q=41.0 size=    1280KiB time=00:00:08.80 bitrate=1191.6kbits/s speed=1.17x    frame=  282 fps= 35 q=41.0 size=    1280KiB time=00:00:09.33 bitrate=1123.5kbits/s speed=1.16x    frame=  298 fps= 35 q=41.0 size=    1536KiB time=00:00:09.86 bitrate=1275.3kbits/s speed=1.16x    frame=  317 fps= 35 q=41.0 size=    1536KiB time=00:00:10.50 bitrate=1198.4kbits/s speed=1.16x    frame=  338 fps= 35 q=41.0 size=    1792KiB time=00:00:11.20 bitrate=1310.8kbits/s speed=1.17x    frame=  354 fps= 35 q=41.0 size=    1792KiB time=00:00:11.73 bitrate=1251.2kbits/s speed=1.17x    frame=  374 fps= 35 q=41.0 size=    2048KiB time=00:00:12.40 bitrate=1353.0kbits/s speed=1.18x    frame=  390 fps= 35 q=41.0 size=    2048KiB time=00:00:12.93 bitrate=1297.2kbits/s speed=1.17x    frame=  413 fps= 36 q=41.0 size=    2304KiB time=00:00:13.70 bitrate=1377.7kbits/s speed=1.19x    frame=  433 fps= 36 q=41.0 size=    2304KiB time=00:00:14.36 bitrate=1313.8kbits/s speed=1.19x    frame=  454 fps= 36 q=41.0 size=    2560KiB time=00:00:15.06 bitrate=1391.9kbits/s speed= 1.2x    frame=  474 fps= 36 q=41.0 size=    2560KiB time=00:00:15.73 bitrate=1333.0kbits/s speed=1.21x    frame=  498 fps= 37 q=41.0 size=    2816KiB time=00:00:16.53 bitrate=1395.3kbits/s speed=1.22x    frame=  516 fps= 37 q=41.0 size=    2816KiB time=00:00:17.13 bitrate=1346.4kbits/s speed=1.22x    frame=  536 fps= 37 q=41.0 size=    3072KiB time=00:00:17.80 bitrate=1413.8kbits/s speed=1.22x    frame=  555 fps= 37 q=41.0 size=    3072KiB time=00:00:18.43 bitrate=1365.3kbits/s speed=1.23x    frame=  575 fps= 37 q=41.0 size=    3328KiB time=00:00:19.10 bitrate=1427.4kbits/s speed=1.23x    frame=  595 fps= 37 q=41.0 size=    3328KiB time=00:00:19.76 bitrate=1379.3kbits/s speed=1.23x    frame=  617 fps= 37 q=41.0 size=    3584KiB time=00:00:20.50 bitrate=1432.2kbits/s speed=1.24x    frame=  638 fps= 37 q=41.0 size=    3584KiB time=00:00:21.20 bitrate=1384.9kbits/s speed=1.24x    frame=  659 fps= 38 q=41.0 size=    3584KiB time=00:00:21.90 bitrate=1340.7kbits/s speed=1.25x    frame=  683 fps= 38 q=41.0 size=    3840KiB time=00:00:22.70 bitrate=1385.8kbits/s speed=1.26x    frame=  703 fps= 38 q=41.0 size=    3840KiB time=00:00:23.36 bitrate=1346.3kbits/s speed=1.26x    frame=  727 fps= 38 q=41.0 size=    4096KiB time=00:00:24.16 bitrate=1388.5kbits/s speed=1.27x    frame=  746 fps= 38 q=41.0 size=    4096KiB time=00:00:24.80 bitrate=1353.0kbits/s speed=1.27x    frame=  762 fps= 38 q=41.0 size=    4096KiB time=00:00:25.33 bitrate=1324.5kbits/s speed=1.26x    frame=  782 fps= 38 q=41.0 size=    4352KiB time=00:00:26.00 bitrate=1371.2kbits/s speed=1.27x    frame=  801 fps= 38 q=41.0 size=    4352KiB time=00:00:26.63 bitrate=1338.6kbits/s speed=1.27x    frame=  822 fps= 38 q=41.0 size=    4608KiB time=00:00:27.33 bitrate=1381.1kbits/s speed=1.27x    frame=  846 fps= 38 q=41.0 size=    4608KiB time=00:00:28.13 bitrate=1341.8kbits/s speed=1.28x    frame=  862 fps= 38 q=41.0 size=    4608KiB time=00:00:28.66 bitrate=1316.8kbits/s speed=1.27x    frame=  882 fps= 38 q=41.0 size=    4864KiB time=00:00:29.33 bitrate=1358.4kbits/s speed=1.27x    frame=  898 fps= 38 q=41.0 size=    4864KiB time=00:00:29.86 bitrate=1334.1kbits/s speed=1.27x    frame=  918 fps= 38 q=41.0 size=    5120KiB time=00:00:30.53 bitrate=1373.7kbits/s speed=1.27x    frame=  938 fps= 38 q=41.0 size=    5120KiB time=00:00:31.20 bitrate=1344.3kbits/s speed=1.27x    frame=  958 fps= 38 q=41.0 size=    5376KiB time=00:00:31.86 bitrate=1382.0kbits/s speed=1.27x    frame=  978 fps= 38 q=41.0 size=    5376KiB time=00:00:32.53 bitrate=1353.7kbits/s speed=1.27x    frame= 1000 fps= 38 q=41.0 size=    5632KiB time=00:00:33.26 bitrate=1386.9kbits/s speed=1.28x    frame= 1018 fps= 38 q=41.0 size=    5888KiB time=00:00:33.86 bitrate=1424.3kbits/s speed=1.28x    frame= 1038 fps= 38 q=41.0 size=    5888KiB time=00:00:34.53 bitrate=1396.8kbits/s speed=1.28x    frame= 1058 fps= 38 q=41.0 size=    6144KiB time=00:00:35.20 bitrate=1429.9kbits/s speed=1.28x    frame= 1078 fps= 38 q=41.0 size=    6144KiB time=00:00:35.86 bitrate=1403.3kbits/s speed=1.28x    frame= 1098 fps= 38 q=41.0 size=    6400KiB time=00:00:36.53 bitrate=1435.1kbits/s speed=1.28x    frame= 1120 fps= 39 q=41.0 size=    6400KiB time=00:00:37.26 bitrate=1406.9kbits/s speed=1.28x    frame= 1142 fps= 39 q=41.0 size=    6400KiB time=00:00:38.00 bitrate=1379.7kbits/s speed=1.29x    frame= 1158 fps= 39 q=41.0 size=    6656KiB time=00:00:38.53 bitrate=1415.0kbits/s speed=1.28x    frame= 1178 fps= 39 q=41.0 size=    6656KiB time=00:00:39.20 bitrate=1391.0kbits/s speed=1.28x    frame= 1198 fps= 39 q=41.0 size=    6912KiB time=00:00:39.86 bitrate=1420.3kbits/s speed=1.28x    frame= 1218 fps= 39 q=41.0 size=    6912KiB time=00:00:40.53 bitrate=1397.0kbits/s speed=1.28x    frame= 1238 fps= 39 q=41.0 size=    6912KiB time=00:00:41.20 bitrate=1374.4kbits/s speed=1.29x    frame= 1260 fps= 39 q=41.0 size=    7168KiB time=00:00:41.93 bitrate=1400.3kbits/s speed=1.29x    frame= 1280 fps= 39 q=41.0 size=    7168KiB time=00:00:42.60 bitrate=1378.4kbits/s speed=1.29x    frame= 1299 fps= 39 q=41.0 size=    7424KiB time=00:00:43.23 bitrate=1406.7kbits/s speed=1.29x    frame= 1317 fps= 39 q=41.0 size=    7424KiB time=00:00:43.83 bitrate=1387.5kbits/s speed=1.29x    frame= 1341 fps= 39 q=41.0 size=    7680KiB time=00:00:44.63 bitrate=1409.6kbits/s speed=1.29x    frame= 1357 fps= 39 q=41.0 size=    7680KiB time=00:00:45.16 bitrate=1393.0kbits/s speed=1.29x    frame= 1377 fps= 39 q=41.0 size=    7680KiB time=00:00:45.83 bitrate=1372.7kbits/s speed=1.29x    frame= 1397 fps= 39 q=41.0 size=    7936KiB time=00:00:46.50 bitrate=1398.1kbits/s speed=1.29x    frame= 1417 fps= 39 q=41.0 size=    7936KiB time=00:00:47.16 bitrate=1378.3kbits/s speed=1.29x    frame= 1441 fps= 39 q=41.0 size=    8192KiB time=00:00:47.96 bitrate=1399.1kbits/s speed=1.29x    frame= 1459 fps= 39 q=41.0 size=    8192KiB time=00:00:48.56 bitrate=1381.8kbits/s speed=1.29x    frame= 1479 fps= 39 q=41.0 size=    8448KiB time=00:00:49.23 bitrate=1405.7kbits/s speed=1.29x    frame= 1504 fps= 39 q=41.0 size=    8448KiB time=00:00:50.06 bitrate=1382.3kbits/s speed= 1.3x    frame= 1522 fps= 39 q=41.0 size=    8704KiB time=00:00:50.66 bitrate=1407.3kbits/s speed= 1.3x    frame= 1544 fps= 39 q=41.0 size=    8704KiB time=00:00:51.40 bitrate=1387.2kbits/s speed= 1.3x    frame= 1580 fps= 39 q=41.0 size=    8960KiB time=00:00:52.60 bitrate=1395.5kbits/s speed=1.31x    frame= 1612 fps= 40 q=41.0 size=    9216KiB time=00:00:53.66 bitrate=1406.8kbits/s speed=1.32x    frame= 1641 fps= 40 q=41.0 size=    9216KiB time=00:00:54.63 bitrate=1381.9kbits/s speed=1.33x    frame= 1664 fps= 40 q=41.0 size=    9472KiB time=00:00:55.40 bitrate=1400.6kbits/s speed=1.33x    frame= 1691 fps= 40 q=41.0 size=    9472KiB time=00:00:56.30 bitrate=1378.2kbits/s speed=1.34x    frame= 1716 fps= 40 q=41.0 size=    9728KiB time=00:00:57.13 bitrate=1394.8kbits/s speed=1.34x    frame= 1729 fps= 40 q=41.0 size=    9728KiB time=00:00:57.56 bitrate=1384.3kbits/s speed=1.34x    frame= 1754 fps= 40 q=41.0 size=    9984KiB time=00:00:58.40 bitrate=1400.5kbits/s speed=1.34x    frame= 1770 fps= 40 q=41.0 size=   10240KiB time=00:00:58.93 bitrate=1423.4kbits/s speed=1.34x    frame= 1790 fps= 40 q=41.0 size=   10240KiB time=00:00:59.60 bitrate=1407.5kbits/s speed=1.34x    frame= 1808 fps= 40 q=41.0 size=   10496KiB time=00:01:00.20 bitrate=1428.3kbits/s speed=1.34x    frame= 1828 fps= 40 q=41.0 size=   10496KiB time=00:01:00.86 bitrate=1412.7kbits/s speed=1.34x    frame= 1845 fps= 40 q=41.0 size=   10752KiB time=00:01:01.43 bitrate=1433.8kbits/s speed=1.33x    frame= 1866 fps= 40 q=41.0 size=   10752KiB time=00:01:02.13 bitrate=1417.6kbits/s speed=1.33x    frame= 1882 fps= 40 q=41.0 size=   11008KiB time=00:01:02.66 bitrate=1439.0kbits/s speed=1.33x    frame= 1898 fps= 40 q=41.0 size=   11008KiB time=00:01:03.20 bitrate=1426.9kbits/s speed=1.33x    frame= 1918 fps= 40 q=41.0 size=   11264KiB time=00:01:03.86 bitrate=1444.8kbits/s speed=1.33x    frame= 1942 fps= 40 q=41.0 size=   11264KiB time=00:01:04.66 bitrate=1426.9kbits/s speed=1.33x    frame= 1960 fps= 40 q=41.0 size=   11264KiB time=00:01:05.26 bitrate=1413.8kbits/s speed=1.33x    frame= 1988 fps= 40 q=41.0 size=   11520KiB time=00:01:06.20 bitrate=1425.6kbits/s speed=1.34x    frame= 2008 fps= 40 q=41.0 size=   11776KiB time=00:01:06.86 bitrate=1442.7kbits/s speed=1.34x    frame= 2032 fps= 40 q=41.0 size=   11776KiB time=00:01:07.66 bitrate=1425.7kbits/s speed=1.34x    frame= 2052 fps= 40 q=41.0 size=   12032KiB time=00:01:08.33 bitrate=1442.4kbits/s speed=1.34x    frame= 2072 fps= 40 q=41.0 size=   12032KiB time=00:01:09.03 bitrate=1427.8kbits/s speed=1.34x    frame= 2092 fps= 40 q=41.0 size=   12032KiB time=00:01:09.66 bitrate=1414.8kbits/s speed=1.34x    frame= 2111 fps= 40 q=41.0 size=   12288KiB time=00:01:10.30 bitrate=1431.9kbits/s speed=1.34x    frame= 2127 fps= 40 q=41.0 size=   12288KiB time=00:01:10.83 bitrate=1421.1kbits/s speed=1.34x    frame= 2149 fps= 40 q=41.0 size=   12544KiB time=00:01:11.56 bitrate=1435.9kbits/s speed=1.34x    frame= 2165 fps= 40 q=41.0 size=   12800KiB time=00:01:12.10 bitrate=1454.3kbits/s speed=1.33x    frame= 2185 fps= 40 q=41.0 size=   12800KiB time=00:01:12.76 bitrate=1441.0kbits/s speed=1.33x    frame= 2209 fps= 40 q=41.0 size=   13056KiB time=00:01:13.56 bitrate=1453.9kbits/s speed=1.34x    frame= 2230 fps= 40 q=38.0 size=   13056KiB time=00:01:14.26 bitrate=1440.1kbits/s speed=1.34x    frame= 2250 fps= 40 q=41.0 size=   13312KiB time=00:01:14.93 bitrate=1455.3kbits/s speed=1.34x    frame= 2270 fps= 40 q=41.0 size=   13312KiB time=00:01:15.60 bitrate=1442.5kbits/s speed=1.34x    frame= 2293 fps= 40 q=41.0 size=   13568KiB time=00:01:16.36 bitrate=1455.5kbits/s speed=1.34x    frame= 2310 fps= 40 q=41.0 size=   13824KiB time=00:01:16.93 bitrate=1472.0kbits/s speed=1.34x    frame= 2330 fps= 40 q=41.0 size=   13824KiB time=00:01:17.60 bitrate=1459.4kbits/s speed=1.34x    frame= 2350 fps= 40 q=41.0 size=   14080KiB time=00:01:18.26 bitrate=1473.7kbits/s speed=1.34x    frame= 2371 fps= 40 q=41.0 size=   14080KiB time=00:01:18.96 bitrate=1460.7kbits/s speed=1.34x    frame= 2386 fps= 40 q=41.0 size=   14336KiB time=00:01:19.46 bitrate=1477.9kbits/s speed=1.33x    frame= 2402 fps= 40 q=41.0 size=   14336KiB time=00:01:20.00 bitrate=1468.0kbits/s speed=1.33x    frame= 2423 fps= 40 q=41.0 size=   14592KiB time=00:01:20.70 bitrate=1481.3kbits/s speed=1.33x    frame= 2444 fps= 40 q=41.0 size=   14592KiB time=00:01:21.40 bitrate=1468.5kbits/s speed=1.33x    frame= 2465 fps= 40 q=41.0 size=   14848KiB time=00:01:22.10 bitrate=1481.5kbits/s speed=1.33x    frame= 2487 fps= 40 q=41.0 size=   14848KiB time=00:01:22.83 bitrate=1468.4kbits/s speed=1.33x    frame= 2510 fps= 40 q=41.0 size=   15104KiB time=00:01:23.60 bitrate=1480.1kbits/s speed=1.34x    frame= 2531 fps= 40 q=41.0 size=   15104KiB time=00:01:24.30 bitrate=1467.8kbits/s speed=1.34x    frame= 2551 fps= 40 q=41.0 size=   15360KiB time=00:01:24.96 bitrate=1480.9kbits/s speed=1.34x    frame= 2569 fps= 40 q=41.0 size=   15360KiB time=00:01:25.56 bitrate=1470.5kbits/s speed=1.34x    frame= 2591 fps= 40 q=41.0 size=   15616KiB time=00:01:26.30 bitrate=1482.3kbits/s speed=1.34x    frame= 2611 fps= 40 q=41.0 size=   15616KiB time=00:01:26.96 bitrate=1471.0kbits/s speed=1.34x    frame= 2631 fps= 40 q=41.0 size=   15872KiB time=00:01:27.63 bitrate=1483.7kbits/s speed=1.34x    frame= 2649 fps= 40 q=41.0 size=   15872KiB time=00:01:28.23 bitrate=1473.6kbits/s speed=1.34x    frame= 2671 fps= 40 q=41.0 size=   16128KiB time=00:01:28.96 bitrate=1485.1kbits/s speed=1.34x    frame= 2689 fps= 40 q=41.0 size=   16128KiB time=00:01:29.56 bitrate=1475.1kbits/s speed=1.34x    frame= 2710 fps= 40 q=41.0 size=   16384KiB time=00:01:30.26 bitrate=1486.9kbits/s speed=1.34x    frame= 2729 fps= 40 q=41.0 size=   16384KiB time=00:01:30.90 bitrate=1476.5kbits/s speed=1.34x    frame= 2752 fps= 40 q=41.0 size=   16640KiB time=00:01:31.66 bitrate=1487.1kbits/s speed=1.34x    frame= 2770 fps= 40 q=41.0 size=   16896KiB time=00:01:32.26 bitrate=1500.1kbits/s speed=1.34x    frame= 2788 fps= 40 q=41.0 size=   16896KiB time=00:01:32.86 bitrate=1490.4kbits/s speed=1.34x    frame= 2812 fps= 40 q=41.0 size=   17152KiB time=00:01:33.66 bitrate=1500.1kbits/s speed=1.34x    frame= 2830 fps= 40 q=41.0 size=   17152KiB time=00:01:34.26 bitrate=1490.6kbits/s speed=1.34x    frame= 2852 fps= 40 q=41.0 size=   17408KiB time=00:01:35.00 bitrate=1501.1kbits/s speed=1.34x    frame= 2872 fps= 40 q=41.0 size=   17408KiB time=00:01:35.66 bitrate=1490.7kbits/s speed=1.34x    frame= 2890 fps= 40 q=41.0 size=   17664KiB time=00:01:36.26 bitrate=1503.2kbits/s speed=1.34x    frame= 2908 fps= 40 q=41.0 size=   17664KiB time=00:01:36.86 bitrate=1493.8kbits/s speed=1.33x    frame= 2929 fps= 40 q=41.0 size=   17920KiB time=00:01:37.56 bitrate=1504.6kbits/s speed=1.34x    frame= 2951 fps= 40 q=41.0 size=   17920KiB time=00:01:38.30 bitrate=1493.4kbits/s speed=1.34x    frame= 2973 fps= 40 q=41.0 size=   18176KiB time=00:01:39.03 bitrate=1503.5kbits/s speed=1.34x    frame= 2992 fps= 40 q=41.0 size=   18176KiB time=N/A bitrate=N/A speed=N/A    frame= 3026 fps= 40 q=41.0 size=   18432KiB time=N/A bitrate=N/A speed=N/A    [out#0/mp4 @ 0x62440ff58e40] video:17149KiB audio:1597KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 0.583674%
+frame= 3058 fps= 41 q=-1.0 Lsize=   18856KiB time=00:01:41.86 bitrate=1516.3kbits/s speed=1.35x    
+[libx264 @ 0x62440ff05900] frame I:13    Avg QP:31.29  size: 41264
+[libx264 @ 0x62440ff05900] frame P:778   Avg QP:33.84  size: 13977
+[libx264 @ 0x62440ff05900] frame B:2267  Avg QP:37.91  size:  2713
+[libx264 @ 0x62440ff05900] consecutive B-frames:  0.6%  1.2%  1.3% 96.9%
+[libx264 @ 0x62440ff05900] mb I  I16..4: 18.7% 63.2% 18.1%
+[libx264 @ 0x62440ff05900] mb P  I16..4:  4.0%  5.6%  0.7%  P16..4: 50.0% 13.0%  5.4%  0.0%  0.0%    skip:21.4%
+[libx264 @ 0x62440ff05900] mb B  I16..4:  0.1%  0.1%  0.0%  B16..8: 37.5%  2.0%  0.2%  direct: 0.4%  skip:59.7%  L0:38.7% L1:57.8% BI: 3.5%
+[libx264 @ 0x62440ff05900] 8x8 transform intra:55.5% inter:82.3%
+[libx264 @ 0x62440ff05900] coded y,uvDC,uvAC intra: 38.3% 44.4% 6.9% inter: 8.7% 7.8% 0.1%
+[libx264 @ 0x62440ff05900] i16 v,h,dc,p: 13% 32%  9% 46%
+[libx264 @ 0x62440ff05900] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 13% 19% 22%  6%  8%  7% 10%  6%  8%
+[libx264 @ 0x62440ff05900] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 17% 23% 18%  5%  9%  8% 10%  5%  5%
+[libx264 @ 0x62440ff05900] i8c dc,h,v,p: 66% 19% 12%  4%
+[libx264 @ 0x62440ff05900] Weighted P-Frames: Y:1.8% UV:0.8%
+[libx264 @ 0x62440ff05900] ref P L0: 74.9% 19.7%  5.3%  0.0%
+[libx264 @ 0x62440ff05900] ref B L0: 95.2%  4.3%  0.6%
+[libx264 @ 0x62440ff05900] ref B L1: 98.3%  1.7%
+[libx264 @ 0x62440ff05900] kb/s:1378.16
+[aac @ 0x624410be91c0] Qavg: 757.846
+[2026-12-24 03:00:38][1b_process_raw_video.py:150][INFO] - ============================================================
+[2026-12-24 03:00:38][1b_process_raw_video.py:151][INFO] - Extracting frames...
+[2026-12-24 03:00:38][1b_process_raw_video.py:152][INFO] - ============================================================
+ffmpeg version 7.1.1 Copyright (c) 2000-2025 the FFmpeg developers
+  built with gcc 14.3.0 (conda-forge gcc 14.3.0-5)
+  configuration: --prefix=/workspace/miniforge3/envs/simfoundry --cc=/home/conda/feedstock_root/build_artifacts/ffmpeg_1758923917305/_build_env/bin/x86_64-conda-linux-gnu-cc --cxx=/home/conda/feedstock_root/build_artifacts/ffmpeg_1758923917305/_build_env/bin/x86_64-conda-linux-gnu-c++ --nm=/home/conda/feedstock_root/build_artifacts/ffmpeg_1758923917305/_build_env/bin/x86_64-conda-linux-gnu-nm --ar=/home/conda/feedstock_root/build_artifacts/ffmpeg_1758923917305/_build_env/bin/x86_64-conda-linux-gnu-ar --disable-doc --enable-openssl --enable-demuxer=dash --enable-hardcoded-tables --enable-libfreetype --enable-libharfbuzz --enable-libfontconfig --enable-libopenh264 --enable-libdav1d --disable-gnutls --enable-libvpx --enable-libass --enable-pthreads --enable-alsa --enable-libpulse --enable-vaapi --enable-libvpl --enable-libopenvino --enable-gpl --enable-libx264 --enable-libx265 --enable-libmp3lame --enable-libaom --enable-libsvtav1 --enable-libxml2 --enable-pic --enable-shared --disable-static --enable-version3 --enable-zlib --enable-libvorbis --enable-libopus --enable-librsvg --enable-ffplay --pkg-config=/home/conda/feedstock_root/build_artifacts/ffmpeg_1758923917305/_build_env/bin/pkg-config
+  libavutil      59. 39.100 / 59. 39.100
+  libavcodec     61. 19.101 / 61. 19.101
+  libavformat    61.  7.100 / 61.  7.100
+  libavdevice    61.  3.100 / 61.  3.100
+  libavfilter    10.  4.100 / 10.  4.100
+  libswscale      8.  3.100 /  8.  3.100
+  libswresample   5.  3.100 /  5.  3.100
+  libpostproc    58.  3.100 / 58.  3.100
+Input #0, mov,mp4,m4a,3gp,3g2,mj2, from '/workspace/SimFoundry/Data/desk_yardstick_retry/s1_video/video/scene.mp4':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2avc1mp41
+    encoder         : Lavf61.7.100
+  Duration: 00:01:41.93, start: 0.000000, bitrate: 1515 kb/s
+  Stream #0:0[0x1](und): Video: h264 (High 10) (avc1 / 0x31637661), yuv420p10le(tv, bt2020nc/bt2020/arib-std-b67, progressive), 1280x720, 1378 kb/s, 30 fps, 30 tbr, 15360 tbn (default)
+      Metadata:
+        handler_name    : Core Media Video
+        vendor_id       : [0][0][0][0]
+        encoder         : Lavc61.19.101 libx264
+  Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 44100 Hz, stereo, fltp, 128 kb/s (default)
+      Metadata:
+        handler_name    : Core Media Audio
+        vendor_id       : [0][0][0][0]
+Stream mapping:
+  Stream #0:0 -> #0:0 (h264 (native) -> png (native))
+Press [q] to stop, [?] for help
+Output #0, image2, to '/workspace/SimFoundry/Data/desk_yardstick_retry/s1_video/frames_all/frame_%04d.png':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2avc1mp41
+    encoder         : Lavf61.7.100
+  Stream #0:0(und): Video: png, rgb48be(pc, gbr/bt2020/arib-std-b67, progressive), 1280x720, q=2-31, 200 kb/s, 30 fps, 30 tbn (default)
+      Metadata:
+        handler_name    : Core Media Video
+        vendor_id       : [0][0][0][0]
+        encoder         : Lavc61.19.101 png
+frame=    0 fps=0.0 q=0.0 size=       0KiB time=N/A bitrate=N/A speed=N/A    frame=    5 fps=4.9 q=-0.0 size=N/A time=00:00:00.16 bitrate=N/A speed=0.164x    frame=    8 fps=5.3 q=-0.0 size=N/A time=00:00:00.30 bitrate=N/A speed=0.198x    frame=    9 fps=4.5 q=-0.0 size=N/A time=00:00:00.30 bitrate=N/A speed=0.149x    frame=   12 fps=4.8 q=-0.0 size=N/A time=00:00:00.46 bitrate=N/A speed=0.185x    frame=   14 fps=4.6 q=-0.0 size=N/A time=00:00:00.46 bitrate=N/A speed=0.155x    frame=   15 fps=4.3 q=-0.0 size=N/A time=00:00:00.60 bitrate=N/A speed=0.17x    frame=   21 fps=5.2 q=-0.0 size=N/A time=00:00:00.76 bitrate=N/A speed=0.191x    frame=   29 fps=6.4 q=-0.0 size=N/A time=00:00:01.13 bitrate=N/A speed=0.251x    frame=   37 fps=7.4 q=-0.0 size=N/A time=00:00:01.46 bitrate=N/A speed=0.292x    frame=   50 fps=9.1 q=-0.0 size=N/A time=00:00:01.93 bitrate=N/A speed=0.35x    frame=   65 fps= 11 q=-0.0 size=N/A time=00:00:02.43 bitrate=N/A speed=0.404x    frame=   83 fps= 13 q=-0.0 size=N/A time=00:00:03.03 bitrate=N/A speed=0.465x    frame=   98 fps= 14 q=-0.0 size=N/A time=00:00:03.53 bitrate=N/A speed=0.503x    frame=  115 fps= 15 q=-0.0 size=N/A time=00:00:04.10 bitrate=N/A speed=0.545x    frame=  131 fps= 16 q=-0.0 size=N/A time=00:00:04.63 bitrate=N/A speed=0.578x    frame=  146 fps= 17 q=-0.0 size=N/A time=00:00:05.13 bitrate=N/A speed=0.602x    frame=  163 fps= 18 q=-0.0 size=N/A time=00:00:05.70 bitrate=N/A speed=0.632x    frame=  180 fps= 19 q=-0.0 size=N/A time=00:00:06.26 bitrate=N/A speed=0.658x    frame=  194 fps= 19 q=-0.0 size=N/A time=00:00:06.73 bitrate=N/A speed=0.672x    frame=  211 fps= 20 q=-0.0 size=N/A time=00:00:07.30 bitrate=N/A speed=0.694x    frame=  227 fps= 21 q=-0.0 size=N/A time=00:00:07.83 bitrate=N/A speed=0.711x    frame=  243 fps= 21 q=-0.0 size=N/A time=00:00:08.36 bitrate=N/A speed=0.726x    frame=  258 fps= 21 q=-0.0 size=N/A time=00:00:08.86 bitrate=N/A speed=0.738x    frame=  274 fps= 22 q=-0.0 size=N/A time=00:00:09.40 bitrate=N/A speed=0.751x    frame=  288 fps= 22 q=-0.0 size=N/A time=00:00:09.86 bitrate=N/A speed=0.758x    frame=  306 fps= 23 q=-0.0 size=N/A time=00:00:10.46 bitrate=N/A speed=0.774x    frame=  321 fps= 23 q=-0.0 size=N/A time=00:00:10.96 bitrate=N/A speed=0.782x    frame=  334 fps= 23 q=-0.0 size=N/A time=00:00:11.40 bitrate=N/A speed=0.785x    frame=  349 fps= 23 q=-0.0 size=N/A time=00:00:11.90 bitrate=N/A speed=0.792x    frame=  365 fps= 24 q=-0.0 size=N/A time=00:00:12.43 bitrate=N/A speed=0.801x    frame=  380 fps= 24 q=-0.0 size=N/A time=00:00:12.93 bitrate=N/A speed=0.807x    frame=  395 fps= 24 q=-0.0 size=N/A time=00:00:13.43 bitrate=N/A speed=0.813x    frame=  408 fps= 24 q=-0.0 size=N/A time=00:00:13.86 bitrate=N/A speed=0.815x    frame=  425 fps= 24 q=-0.0 size=N/A time=00:00:14.43 bitrate=N/A speed=0.824x    frame=  440 fps= 24 q=-0.0 size=N/A time=00:00:14.93 bitrate=N/A speed=0.829x    frame=  455 fps= 25 q=-0.0 size=N/A time=00:00:15.43 bitrate=N/A speed=0.833x    frame=  472 fps= 25 q=-0.0 size=N/A time=00:00:16.00 bitrate=N/A speed=0.841x    frame=  487 fps= 25 q=-0.0 size=N/A time=00:00:16.50 bitrate=N/A speed=0.845x    frame=  501 fps= 25 q=-0.0 size=N/A time=00:00:16.96 bitrate=N/A speed=0.847x    frame=  516 fps= 25 q=-0.0 size=N/A time=00:00:17.46 bitrate=N/A speed=0.851x    frame=  531 fps= 25 q=-0.0 size=N/A time=00:00:17.96 bitrate=N/A speed=0.855x    frame=  545 fps= 25 q=-0.0 size=N/A time=00:00:18.43 bitrate=N/A speed=0.856x    frame=  558 fps= 25 q=-0.0 size=N/A time=00:00:18.86 bitrate=N/A speed=0.857x    frame=  572 fps= 25 q=-0.0 size=N/A time=00:00:19.33 bitrate=N/A speed=0.858x    frame=  588 fps= 26 q=-0.0 size=N/A time=00:00:19.86 bitrate=N/A speed=0.863x    frame=  603 fps= 26 q=-0.0 size=N/A time=00:00:20.36 bitrate=N/A speed=0.866x    frame=  620 fps= 26 q=-0.0 size=N/A time=00:00:20.93 bitrate=N/A speed=0.871x    frame=  635 fps= 26 q=-0.0 size=N/A time=00:00:21.43 bitrate=N/A speed=0.874x    frame=  649 fps= 26 q=-0.0 size=N/A time=00:00:21.86 bitrate=N/A speed=0.874x    frame=  664 fps= 26 q=-0.0 size=N/A time=00:00:22.40 bitrate=N/A speed=0.877x    frame=  678 fps= 26 q=-0.0 size=N/A time=00:00:22.86 bitrate=N/A speed=0.879x    frame=  693 fps= 26 q=-0.0 size=N/A time=00:00:23.36 bitrate=N/A speed=0.881x    frame=  708 fps= 26 q=-0.0 size=N/A time=00:00:23.86 bitrate=N/A speed=0.883x    frame=  723 fps= 26 q=-0.0 size=N/A time=00:00:24.36 bitrate=N/A speed=0.885x    frame=  738 fps= 26 q=-0.0 size=N/A time=00:00:24.86 bitrate=N/A speed=0.887x    frame=  754 fps= 26 q=-0.0 size=N/A time=00:00:25.40 bitrate=N/A speed=0.89x    frame=  767 fps= 26 q=-0.0 size=N/A time=00:00:25.83 bitrate=N/A speed=0.89x    frame=  782 fps= 26 q=-0.0 size=N/A time=00:00:26.33 bitrate=N/A speed=0.892x    frame=  797 fps= 27 q=-0.0 size=N/A time=00:00:26.83 bitrate=N/A speed=0.894x    frame=  811 fps= 27 q=-0.0 size=N/A time=00:00:27.30 bitrate=N/A speed=0.894x    frame=  825 fps= 27 q=-0.0 size=N/A time=00:00:27.76 bitrate=N/A speed=0.895x    frame=  841 fps= 27 q=-0.0 size=N/A time=00:00:28.30 bitrate=N/A speed=0.898x    frame=  856 fps= 27 q=-0.0 size=N/A time=00:00:28.80 bitrate=N/A speed=0.899x    frame=  869 fps= 27 q=-0.0 size=N/A time=00:00:29.23 bitrate=N/A speed=0.899x    frame=  885 fps= 27 q=-0.0 size=N/A time=00:00:29.76 bitrate=N/A speed=0.901x    frame=  898 fps= 27 q=-0.0 size=N/A time=00:00:30.20 bitrate=N/A speed=0.901x    frame=  911 fps= 27 q=-0.0 size=N/A time=00:00:30.63 bitrate=N/A speed= 0.9x    frame=  929 fps= 27 q=-0.0 size=N/A time=00:00:31.23 bitrate=N/A speed=0.905x    frame=  944 fps= 27 q=-0.0 size=N/A time=00:00:31.73 bitrate=N/A speed=0.906x    frame=  959 fps= 27 q=-0.0 size=N/A time=00:00:32.23 bitrate=N/A speed=0.907x    frame=  974 fps= 27 q=-0.0 size=N/A time=00:00:32.73 bitrate=N/A speed=0.908x    frame=  987 fps= 27 q=-0.0 size=N/A time=00:00:33.16 bitrate=N/A speed=0.908x    frame= 1002 fps= 27 q=-0.0 size=N/A time=00:00:33.66 bitrate=N/A speed=0.909x    frame= 1017 fps= 27 q=-0.0 size=N/A time=00:00:34.16 bitrate=N/A speed=0.91x    frame= 1030 fps= 27 q=-0.0 size=N/A time=00:00:34.60 bitrate=N/A speed=0.91x    frame= 1047 fps= 27 q=-0.0 size=N/A time=00:00:35.16 bitrate=N/A speed=0.913x    frame= 1060 fps= 27 q=-0.0 size=N/A time=00:00:35.60 bitrate=N/A speed=0.912x    frame= 1075 fps= 27 q=-0.0 size=N/A time=00:00:36.10 bitrate=N/A speed=0.913x    frame= 1090 fps= 27 q=-0.0 size=N/A time=00:00:36.60 bitrate=N/A speed=0.914x    frame= 1105 fps= 27 q=-0.0 size=N/A time=00:00:37.10 bitrate=N/A speed=0.915x    frame= 1120 fps= 27 q=-0.0 size=N/A time=00:00:37.60 bitrate=N/A speed=0.916x    frame= 1135 fps= 27 q=-0.0 size=N/A time=00:00:38.10 bitrate=N/A speed=0.917x    frame= 1149 fps= 27 q=-0.0 size=N/A time=00:00:38.56 bitrate=N/A speed=0.918x    frame= 1165 fps= 27 q=-0.0 size=N/A time=00:00:39.10 bitrate=N/A speed=0.919x    frame= 1179 fps= 27 q=-0.0 size=N/A time=00:00:39.56 bitrate=N/A speed=0.919x    frame= 1193 fps= 27 q=-0.0 size=N/A time=00:00:40.03 bitrate=N/A speed=0.92x    frame= 1208 fps= 27 q=-0.0 size=N/A time=00:00:40.53 bitrate=N/A speed=0.92x    frame= 1222 fps= 27 q=-0.0 size=N/A time=00:00:41.00 bitrate=N/A speed=0.921x    frame= 1238 fps= 27 q=-0.0 size=N/A time=00:00:41.53 bitrate=N/A speed=0.922x    frame= 1251 fps= 27 q=-0.0 size=N/A time=00:00:41.96 bitrate=N/A speed=0.922x    frame= 1267 fps= 28 q=-0.0 size=N/A time=00:00:42.50 bitrate=N/A speed=0.923x    frame= 1282 fps= 28 q=-0.0 size=N/A time=00:00:43.00 bitrate=N/A speed=0.924x    frame= 1298 fps= 28 q=-0.0 size=N/A time=00:00:43.53 bitrate=N/A speed=0.926x    frame= 1313 fps= 28 q=-0.0 size=N/A time=00:00:44.03 bitrate=N/A speed=0.926x    frame= 1328 fps= 28 q=-0.0 size=N/A time=00:00:44.53 bitrate=N/A speed=0.927x    frame= 1344 fps= 28 q=-0.0 size=N/A time=00:00:45.06 bitrate=N/A speed=0.929x    frame= 1359 fps= 28 q=-0.0 size=N/A time=00:00:45.56 bitrate=N/A speed=0.929x    frame= 1374 fps= 28 q=-0.0 size=N/A time=00:00:46.06 bitrate=N/A speed=0.93x    frame= 1390 fps= 28 q=-0.0 size=N/A time=00:00:46.60 bitrate=N/A speed=0.931x    frame= 1405 fps= 28 q=-0.0 size=N/A time=00:00:47.10 bitrate=N/A speed=0.932x    frame= 1419 fps= 28 q=-0.0 size=N/A time=00:00:47.56 bitrate=N/A speed=0.932x    frame= 1433 fps= 28 q=-0.0 size=N/A time=00:00:48.03 bitrate=N/A speed=0.932x    frame= 1449 fps= 28 q=-0.0 size=N/A time=00:00:48.56 bitrate=N/A speed=0.933x    frame= 1465 fps= 28 q=-0.0 size=N/A time=00:00:49.10 bitrate=N/A speed=0.935x    frame= 1480 fps= 28 q=-0.0 size=N/A time=00:00:49.60 bitrate=N/A speed=0.935x    frame= 1496 fps= 28 q=-0.0 size=N/A time=00:00:50.13 bitrate=N/A speed=0.936x    frame= 1511 fps= 28 q=-0.0 size=N/A time=00:00:50.63 bitrate=N/A speed=0.937x    frame= 1526 fps= 28 q=-0.0 size=N/A time=00:00:51.13 bitrate=N/A speed=0.938x    frame= 1541 fps= 28 q=-0.0 size=N/A time=00:00:51.63 bitrate=N/A speed=0.938x    frame= 1556 fps= 28 q=-0.0 size=N/A time=00:00:52.13 bitrate=N/A speed=0.939x    frame= 1571 fps= 28 q=-0.0 size=N/A time=00:00:52.63 bitrate=N/A speed=0.939x    frame= 1585 fps= 28 q=-0.0 size=N/A time=00:00:53.10 bitrate=N/A speed=0.939x    frame= 1600 fps= 28 q=-0.0 size=N/A time=00:00:53.60 bitrate=N/A speed=0.94x    frame= 1615 fps= 28 q=-0.0 size=N/A time=00:00:54.10 bitrate=N/A speed=0.94x    frame= 1630 fps= 28 q=-0.0 size=N/A time=00:00:54.60 bitrate=N/A speed=0.941x    frame= 1644 fps= 28 q=-0.0 size=N/A time=00:00:55.06 bitrate=N/A speed=0.941x    frame= 1660 fps= 28 q=-0.0 size=N/A time=00:00:55.60 bitrate=N/A speed=0.942x    frame= 1676 fps= 28 q=-0.0 size=N/A time=00:00:56.13 bitrate=N/A speed=0.943x    frame= 1691 fps= 28 q=-0.0 size=N/A time=00:00:56.63 bitrate=N/A speed=0.943x    frame= 1706 fps= 28 q=-0.0 size=N/A time=00:00:57.13 bitrate=N/A speed=0.944x    frame= 1721 fps= 28 q=-0.0 size=N/A time=00:00:57.63 bitrate=N/A speed=0.944x    frame= 1737 fps= 28 q=-0.0 size=N/A time=00:00:58.16 bitrate=N/A speed=0.945x    frame= 1752 fps= 28 q=-0.0 size=N/A time=00:00:58.66 bitrate=N/A speed=0.946x    frame= 1767 fps= 28 q=-0.0 size=N/A time=00:00:59.16 bitrate=N/A speed=0.946x    frame= 1781 fps= 28 q=-0.0 size=N/A time=00:00:59.63 bitrate=N/A speed=0.946x    frame= 1796 fps= 28 q=-0.0 size=N/A time=00:01:00.13 bitrate=N/A speed=0.946x    frame= 1811 fps= 28 q=-0.0 size=N/A time=00:01:00.63 bitrate=N/A speed=0.947x    frame= 1826 fps= 28 q=-0.0 size=N/A time=00:01:01.13 bitrate=N/A speed=0.947x    frame= 1842 fps= 28 q=-0.0 size=N/A time=00:01:01.66 bitrate=N/A speed=0.948x    frame= 1858 fps= 28 q=-0.0 size=N/A time=00:01:02.20 bitrate=N/A speed=0.949x    frame= 1873 fps= 28 q=-0.0 size=N/A time=00:01:02.70 bitrate=N/A speed=0.949x    frame= 1888 fps= 28 q=-0.0 size=N/A time=00:01:03.20 bitrate=N/A speed=0.95x    frame= 1903 fps= 28 q=-0.0 size=N/A time=00:01:03.70 bitrate=N/A speed=0.95x    frame= 1917 fps= 28 q=-0.0 size=N/A time=00:01:04.16 bitrate=N/A speed=0.95x    frame= 1932 fps= 28 q=-0.0 size=N/A time=00:01:04.66 bitrate=N/A speed=0.95x    frame= 1948 fps= 28 q=-0.0 size=N/A time=00:01:05.20 bitrate=N/A speed=0.951x    frame= 1963 fps= 28 q=-0.0 size=N/A time=00:01:05.70 bitrate=N/A speed=0.952x    frame= 1977 fps= 28 q=-0.0 size=N/A time=00:01:06.16 bitrate=N/A speed=0.951x    frame= 1992 fps= 28 q=-0.0 size=N/A time=00:01:06.66 bitrate=N/A speed=0.952x    frame= 2007 fps= 28 q=-0.0 size=N/A time=00:01:07.16 bitrate=N/A speed=0.952x    frame= 2022 fps= 28 q=-0.0 size=N/A time=00:01:07.66 bitrate=N/A speed=0.952x    frame= 2035 fps= 28 q=-0.0 size=N/A time=00:01:08.10 bitrate=N/A speed=0.952x    frame= 2050 fps= 28 q=-0.0 size=N/A time=00:01:08.60 bitrate=N/A speed=0.952x    frame= 2066 fps= 28 q=-0.0 size=N/A time=00:01:09.13 bitrate=N/A speed=0.953x    frame= 2081 fps= 28 q=-0.0 size=N/A time=00:01:09.63 bitrate=N/A speed=0.953x    frame= 2096 fps= 28 q=-0.0 size=N/A time=00:01:10.13 bitrate=N/A speed=0.954x    frame= 2112 fps= 29 q=-0.0 size=N/A time=00:01:10.66 bitrate=N/A speed=0.954x    frame= 2127 fps= 29 q=-0.0 size=N/A time=00:01:11.16 bitrate=N/A speed=0.955x    frame= 2143 fps= 29 q=-0.0 size=N/A time=00:01:11.70 bitrate=N/A speed=0.955x    frame= 2158 fps= 29 q=-0.0 size=N/A time=00:01:12.20 bitrate=N/A speed=0.956x    frame= 2173 fps= 29 q=-0.0 size=N/A time=00:01:12.70 bitrate=N/A speed=0.956x    frame= 2189 fps= 29 q=-0.0 size=N/A time=00:01:13.23 bitrate=N/A speed=0.957x    frame= 2205 fps= 29 q=-0.0 size=N/A time=00:01:13.76 bitrate=N/A speed=0.957x    frame= 2218 fps= 29 q=-0.0 size=N/A time=00:01:14.20 bitrate=N/A speed=0.957x    frame= 2233 fps= 29 q=-0.0 size=N/A time=00:01:14.70 bitrate=N/A speed=0.957x    frame= 2245 fps= 29 q=-0.0 size=N/A time=00:01:15.10 bitrate=N/A speed=0.956x    frame= 2260 fps= 29 q=-0.0 size=N/A time=00:01:15.60 bitrate=N/A speed=0.956x    frame= 2274 fps= 29 q=-0.0 size=N/A time=00:01:16.06 bitrate=N/A speed=0.956x    frame= 2289 fps= 29 q=-0.0 size=N/A time=00:01:16.56 bitrate=N/A speed=0.957x    frame= 2302 fps= 29 q=-0.0 size=N/A time=00:01:17.00 bitrate=N/A speed=0.956x    frame= 2316 fps= 29 q=-0.0 size=N/A time=00:01:17.46 bitrate=N/A speed=0.956x    frame= 2334 fps= 29 q=-0.0 size=N/A time=00:01:18.06 bitrate=N/A speed=0.957x    frame= 2352 fps= 29 q=-0.0 size=N/A time=00:01:18.66 bitrate=N/A speed=0.959x    frame= 2367 fps= 29 q=-0.0 size=N/A time=00:01:19.16 bitrate=N/A speed=0.959x    frame= 2382 fps= 29 q=-0.0 size=N/A time=00:01:19.66 bitrate=N/A speed=0.959x    frame= 2398 fps= 29 q=-0.0 size=N/A time=00:01:20.20 bitrate=N/A speed=0.96x    frame= 2413 fps= 29 q=-0.0 size=N/A time=00:01:20.70 bitrate=N/A speed=0.96x    frame= 2428 fps= 29 q=-0.0 size=N/A time=00:01:21.20 bitrate=N/A speed=0.96x    frame= 2443 fps= 29 q=-0.0 size=N/A time=00:01:21.70 bitrate=N/A speed=0.961x    frame= 2459 fps= 29 q=-0.0 size=N/A time=00:01:22.23 bitrate=N/A speed=0.961x    frame= 2473 fps= 29 q=-0.0 size=N/A time=00:01:22.70 bitrate=N/A speed=0.961x    frame= 2488 fps= 29 q=-0.0 size=N/A time=00:01:23.20 bitrate=N/A speed=0.961x    frame= 2501 fps= 29 q=-0.0 size=N/A time=00:01:23.63 bitrate=N/A speed=0.961x    frame= 2515 fps= 29 q=-0.0 size=N/A time=00:01:24.10 bitrate=N/A speed=0.961x    frame= 2532 fps= 29 q=-0.0 size=N/A time=00:01:24.66 bitrate=N/A speed=0.962x    frame= 2545 fps= 29 q=-0.0 size=N/A time=00:01:25.10 bitrate=N/A speed=0.961x    frame= 2560 fps= 29 q=-0.0 size=N/A time=00:01:25.60 bitrate=N/A speed=0.961x    frame= 2575 fps= 29 q=-0.0 size=N/A time=00:01:26.10 bitrate=N/A speed=0.961x    frame= 2591 fps= 29 q=-0.0 size=N/A time=00:01:26.63 bitrate=N/A speed=0.962x    frame= 2605 fps= 29 q=-0.0 size=N/A time=00:01:27.10 bitrate=N/A speed=0.962x    frame= 2621 fps= 29 q=-0.0 size=N/A time=00:01:27.63 bitrate=N/A speed=0.962x    frame= 2636 fps= 29 q=-0.0 size=N/A time=00:01:28.13 bitrate=N/A speed=0.963x    frame= 2652 fps= 29 q=-0.0 size=N/A time=00:01:28.66 bitrate=N/A speed=0.963x    frame= 2667 fps= 29 q=-0.0 size=N/A time=00:01:29.16 bitrate=N/A speed=0.963x    frame= 2683 fps= 29 q=-0.0 size=N/A time=00:01:29.70 bitrate=N/A speed=0.964x    frame= 2698 fps= 29 q=-0.0 size=N/A time=00:01:30.20 bitrate=N/A speed=0.964x    frame= 2713 fps= 29 q=-0.0 size=N/A time=00:01:30.70 bitrate=N/A speed=0.964x    frame= 2727 fps= 29 q=-0.0 size=N/A time=00:01:31.16 bitrate=N/A speed=0.964x    frame= 2741 fps= 29 q=-0.0 size=N/A time=00:01:31.63 bitrate=N/A speed=0.964x    frame= 2756 fps= 29 q=-0.0 size=N/A time=00:01:32.13 bitrate=N/A speed=0.964x    frame= 2769 fps= 29 q=-0.0 size=N/A time=00:01:32.56 bitrate=N/A speed=0.964x    frame= 2783 fps= 29 q=-0.0 size=N/A time=00:01:33.03 bitrate=N/A speed=0.964x    frame= 2796 fps= 29 q=-0.0 size=N/A time=00:01:33.46 bitrate=N/A speed=0.963x    frame= 2810 fps= 29 q=-0.0 size=N/A time=00:01:33.93 bitrate=N/A speed=0.963x    frame= 2825 fps= 29 q=-0.0 size=N/A time=00:01:34.43 bitrate=N/A speed=0.963x    frame= 2839 fps= 29 q=-0.0 size=N/A time=00:01:34.90 bitrate=N/A speed=0.963x    frame= 2856 fps= 29 q=-0.0 size=N/A time=00:01:35.46 bitrate=N/A speed=0.964x    frame= 2871 fps= 29 q=-0.0 size=N/A time=00:01:35.96 bitrate=N/A speed=0.964x    frame= 2886 fps= 29 q=-0.0 size=N/A time=00:01:36.46 bitrate=N/A speed=0.964x    frame= 2901 fps= 29 q=-0.0 size=N/A time=00:01:36.96 bitrate=N/A speed=0.964x    frame= 2916 fps= 29 q=-0.0 size=N/A time=00:01:37.46 bitrate=N/A speed=0.965x    frame= 2931 fps= 29 q=-0.0 size=N/A time=00:01:37.96 bitrate=N/A speed=0.965x    frame= 2945 fps= 29 q=-0.0 size=N/A time=00:01:38.43 bitrate=N/A speed=0.965x    frame= 2961 fps= 29 q=-0.0 size=N/A time=00:01:38.96 bitrate=N/A speed=0.965x    frame= 2976 fps= 29 q=-0.0 size=N/A time=00:01:39.46 bitrate=N/A speed=0.965x    frame= 2998 fps= 29 q=-0.0 size=N/A time=00:01:40.20 bitrate=N/A speed=0.968x    frame= 3034 fps= 29 q=-0.0 size=N/A time=00:01:41.40 bitrate=N/A speed=0.974x    [out#0/image2 @ 0x64a068bc3f00] video:11798993KiB audio:0KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
+frame= 3058 fps= 29 q=-0.0 Lsize=N/A time=00:01:41.93 bitrate=N/A speed=0.976x    
+Copied frame_0001.png
+Copied frame_0204.png
+Copied frame_0407.png
+Copied frame_0610.png
+Copied frame_0813.png
+Copied frame_1016.png
+Copied frame_1219.png
+Copied frame_1422.png
+Copied frame_1625.png
+Copied frame_1828.png
+Copied frame_2031.png
+Copied frame_2234.png
+Copied frame_2437.png
+Copied frame_2640.png
+Copied frame_2843.png
+
+Image subsampling complete!
+[2026-12-24 03:02:49][2_run_depth.py:36][INFO] - ============================================================
+[2026-12-24 03:02:49][2_run_depth.py:37][INFO] - Starting stage-2 depth pipeline with backend: da3
+[2026-12-24 03:02:49][2_run_depth.py:38][INFO] - ============================================================
+[97m[INFO ] using SwiGLU layer as FFN[0m
+[97m[INFO ] using MLP layer as FFN[0m
+[97m[INFO ] Processed Images Done taking 0.44653940200805664 seconds. Shape:  torch.Size([15, 3, 252, 448])[0m
+[97m[INFO ] Selecting reference view using strategy: saddle_balanced[0m
+[97m[INFO ] Model Forward Pass Done. Time: 4.654283285140991 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.022918224334716797 seconds[0m
+[97m[INFO ] Export Results Done. Time: 0.000652313232421875 seconds[0m
+[2026-12-24 03:04:07][2_run_depth.py:40][INFO] - Completed backend=da3 with 15 inputs
+[2026-12-24 03:04:07][2_run_depth.py:41][INFO] - ============================================================
+/workspace/miniforge3/envs/simfoundry/lib/python3.11/site-packages/requests/__init__.py:113: RequestsDependencyWarning: urllib3 (2.8.1) or chardet (7.7.0)/charset_normalizer (3.3.2) doesn't match a supported version!
+  warnings.warn(
+/workspace/miniforge3/envs/simfoundry/lib/python3.11/site-packages/timm/models/layers/__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+Exception ignored in: <function BaseFileLock.__del__ at 0x75836f51d120>
+Traceback (most recent call last):
+  File "/workspace/miniforge3/envs/simfoundry/lib/python3.11/site-packages/filelock/_api.py", line 317, in __del__
+    self.release(force=True)
+  File "/workspace/miniforge3/envs/simfoundry/lib/python3.11/site-packages/filelock/_api.py", line 280, in release
+    if self.is_locked:
+       ^^^^^^^^^^^^^^
+  File "/workspace/miniforge3/envs/simfoundry/lib/python3.11/site-packages/filelock/_api.py", line 190, in is_locked
+    return self._context.lock_file_fd is not None
+           ^^^^^^^^^^^^^
+AttributeError: 'UnixFileLock' object has no attribute '_context'
+Exception ignored in: <function BaseFileLock.__del__ at 0x75836f51d120>
+Traceback (most recent call last):
+  File "/workspace/miniforge3/envs/simfoundry/lib/python3.11/site-packages/filelock/_api.py", line 317, in __del__
+    self.release(force=True)
+  File "/workspace/miniforge3/envs/simfoundry/lib/python3.11/site-packages/filelock/_api.py", line 280, in release
+    if self.is_locked:
+       ^^^^^^^^^^^^^^
+  File "/workspace/miniforge3/envs/simfoundry/lib/python3.11/site-packages/filelock/_api.py", line 190, in is_locked
+    return self._context.lock_file_fd is not None
+           ^^^^^^^^^^^^^
+AttributeError: 'UnixFileLock' object has no attribute '_context'
+Exception ignored in: <function BaseFileLock.__del__ at 0x75836f51d120>
+Traceback (most recent call last):
+  File "/workspace/miniforge3/envs/simfoundry/lib/python3.11/site-packages/filelock/_api.py", line 317, in __del__
+    self.release(force=True)
+  File "/workspace/miniforge3/envs/simfoundry/lib/python3.11/site-packages/filelock/_api.py", line 280, in release
+    if self.is_locked:
+       ^^^^^^^^^^^^^^
+  File "/workspace/miniforge3/envs/simfoundry/lib/python3.11/site-packages/filelock/_api.py", line 190, in is_locked
+    return self._context.lock_file_fd is not None
+           ^^^^^^^^^^^^^
+AttributeError: 'UnixFileLock' object has no attribute '_context'
+Error importing diffusers, due to error: 
+
+Failed to import diffusers.pipelines.flux.pipeline_flux_kontext because of the following error (look up to see its traceback):
+Failed to import diffusers.loaders.ip_adapter because of the following error (look up to see its traceback):
+Requires Flash-Attention version >=2.7.1,<=2.7.4 but got 2.8.3.
+
+[2026-12-24 03:06:11][3_segment_ground_plane.py:202][INFO] - Wrote frame selection to /workspace/SimFoundry/Data/desk_yardstick_retry/s3_ground/frame_selection.json
+[2026-12-24 03:06:11][3_segment_ground_plane.py:219][INFO] - Using Depth Anything output
+Found inverted floor z plane normal, un-inverting so that it points upwards
+Estimated z-direction computed from floor point cloud: [ 0.05463918 -0.56633528 -0.82236179]
+/workspace/miniforge3/envs/simfoundry/lib/python3.11/site-packages/requests/__init__.py:113: RequestsDependencyWarning: urllib3 (2.8.1) or chardet (7.7.0)/charset_normalizer (3.3.2) doesn't match a supported version!
+  warnings.warn(
+[2026-12-24 03:06:38][4_unify_world_frame.py:64][INFO] - Using Depth Anything output
+[2026-12-24 03:06:39][4_unify_world_frame.py:84][INFO] - PCL saved to /workspace/SimFoundry/Data/desk_yardstick_retry/s4_frame
+/workspace/miniforge3/envs/simfoundry/lib/python3.11/site-packages/requests/__init__.py:113: RequestsDependencyWarning: urllib3 (2.8.1) or chardet (7.7.0)/charset_normalizer (3.3.2) doesn't match a supported version!
+  warnings.warn(
+[2026-12-24 03:07:03][58_stream_subsequence.py:211][INFO] - Streaming subsequence: [5, 6, 7, 8]
+[2026-12-24 03:07:03][58_stream_subsequence.py:92][INFO] - Running: mamba run -n simfoundry python scripts/pipeline/A_reconstruction/stages/5_decompose_scene.py root_dir=/workspace/SimFoundry/Data scene_name=desk_yardstick_retry s1_video.video_fpath=/workspace/input/desk_yardstick_retry.mp4 s3_ground.detection_model=gemini-3.5-flash s3_ground.frame_selection.vlm_model=gemini-3.5-flash s5_scene.detection_model=gemini-3.5-flash s8_pose.front_pick_model=gemini-3.5-flash s11_sim.vlm_model=gemini-3.5-flash s7_mesh.low_vram=false
+[2026-12-24 03:07:03][58_stream_subsequence.py:100][INFO] - Stage 5 waited 0.03s for GPU memory budget
+/workspace/miniforge3/envs/simfoundry/lib/python3.11/site-packages/requests/__init__.py:113: RequestsDependencyWarning: urllib3 (2.8.1) or chardet (7.7.0)/charset_normalizer (3.3.2) doesn't match a supported version!
+  warnings.warn(
+/workspace/miniforge3/envs/simfoundry/lib/python3.11/site-packages/timm/models/layers/__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+WARNING:dinov2:xFormers not available
+WARNING:dinov2:xFormers not available
+Error importing diffusers, due to error: 
+
+Failed to import diffusers.pipelines.flux.pipeline_flux_kontext because of the following error (look up to see its traceback):
+Failed to import diffusers.loaders.ip_adapter because of the following error (look up to see its traceback):
+Requires Flash-Attention version >=2.7.1,<=2.7.4 but got 2.8.3.
+
+[2026-12-24 03:08:10][5_decompose_scene.py:849][INFO] - ============================================================
+[2026-12-24 03:08:10][5_decompose_scene.py:850][INFO] - Starting scene decomposition pipeline...
+[2026-12-24 03:08:10][5_decompose_scene.py:851][INFO] - Output directory: /workspace/SimFoundry/Data/desk_yardstick_retry/s5_scene
+[2026-12-24 03:08:10][5_decompose_scene.py:852][INFO] - ============================================================
+Error executing job with overrides: ['root_dir=/workspace/SimFoundry/Data', 'scene_name=desk_yardstick_retry', 's1_video.video_fpath=/workspace/input/desk_yardstick_retry.mp4', 's3_ground.detection_model=gemini-3.5-flash', 's3_ground.frame_selection.vlm_model=gemini-3.5-flash', 's5_scene.detection_model=gemini-3.5-flash', 's8_pose.front_pick_model=gemini-3.5-flash', 's11_sim.vlm_model=gemini-3.5-flash', 's7_mesh.low_vram=false']
+Traceback (most recent call last):
+  File "/workspace/SimFoundry/scripts/pipeline/A_reconstruction/stages/5_decompose_scene.py", line 865, in main
+    assert_valid_key(key=detection_model_name, valid_keys=DETECTION_MODELS, name="detection model")
+  File "/workspace/SimFoundry/simfoundry/utils/python_utils.py", line 78, in assert_valid_key
+    assert key in valid_keys, "Invalid {} received! Valid options are: {}, got: {}".format(
+           ^^^^^^^^^^^^^^^^^
+AssertionError: Invalid detection model received! Valid options are: {'gemini-2.5-flash', 'gemini-3-pro-preview', 'gemini-3.1-pro-preview', 'gemini-2.5-pro', 'gemini-3-flash-preview'}, got: gemini-3.5-flash
+
+Set the environment variable HYDRA_FULL_ERROR=1 for a complete stack trace.
+[2026-12-24 03:08:36][58_stream_subsequence.py:329][INFO] - Streaming timing summary:
+[2026-12-24 03:08:36][58_stream_subsequence.py:334][INFO] -   Stage 5: 0.00s across 0 call(s), 0.00s waiting on resource budget
+[2026-12-24 03:08:36][58_stream_subsequence.py:334][INFO] -   Stage 6: 0.00s across 0 call(s), 0.00s waiting on resource budget
+[2026-12-24 03:08:36][58_stream_subsequence.py:334][INFO] -   Stage 7: 0.00s across 0 call(s), 0.00s waiting on resource budget
+[2026-12-24 03:08:36][58_stream_subsequence.py:334][INFO] -   Stage 8: 0.00s across 0 call(s), 0.00s waiting on resource budget
+[2026-12-24 03:08:37][58_stream_subsequence.py:348][INFO] -   Wall time: 1m 33.33s
+[2026-12-24 03:08:37][58_stream_subsequence.py:374][INFO] - Streaming resource report: /workspace/SimFoundry/Data/desk_yardstick_retry/streaming_resource_report.json
+Error executing job with overrides: ['root_dir=/workspace/SimFoundry/Data', 'scene_name=desk_yardstick_retry', 's1_video.video_fpath=/workspace/input/desk_yardstick_retry.mp4', 's3_ground.detection_model=gemini-3.5-flash', 's3_ground.frame_selection.vlm_model=gemini-3.5-flash', 's5_scene.detection_model=gemini-3.5-flash', 's8_pose.front_pick_model=gemini-3.5-flash', 's11_sim.vlm_model=gemini-3.5-flash', 's7_mesh.low_vram=false', 'stream_subseq.start_stage=5', 'stream_subseq.end_stage=8', 'stream_subseq.s5_cmd="mamba run -n simfoundry python scripts/pipeline/A_reconstruction/stages/5_decompose_scene.py root_dir=/workspace/SimFoundry/Data scene_name=desk_yardstick_retry s1_video.video_fpath=/workspace/input/desk_yardstick_retry.mp4 s3_ground.detection_model=gemini-3.5-flash s3_ground.frame_selection.vlm_model=gemini-3.5-flash s5_scene.detection_model=gemini-3.5-flash s8_pose.front_pick_model=gemini-3.5-flash s11_sim.vlm_model=gemini-3.5-flash s7_mesh.low_vram=false"', 'stream_subseq.s6_cmd="mamba run -n simfoundry python scripts/pipeline/A_reconstruction/stages/6_upsample_object_images.py root_dir=/workspace/SimFoundry/Data scene_name=desk_yardstick_retry s1_video.video_fpath=/workspace/input/desk_yardstick_retry.mp4 s3_ground.detection_model=gemini-3.5-flash s3_ground.frame_selection.vlm_model=gemini-3.5-flash s5_scene.detection_model=gemini-3.5-flash s8_pose.front_pick_model=gemini-3.5-flash s11_sim.vlm_model=gemini-3.5-flash s7_mesh.low_vram=false"', 'stream_subseq.s7_cmd="mamba run -n hunyuan python scripts/pipeline/A_reconstruction/stages/7_generate_object_meshes.py root_dir=/workspace/SimFoundry/Data scene_name=desk_yardstick_retry s1_video.video_fpath=/workspace/input/desk_yardstick_retry.mp4 s3_ground.detection_model=gemini-3.5-flash s3_ground.frame_selection.vlm_model=gemini-3.5-flash s5_scene.detection_model=gemini-3.5-flash s8_pose.front_pick_model=gemini-3.5-flash s11_sim.vlm_model=gemini-3.5-flash s7_mesh.low_vram=false"', 'stream_subseq.s8_cmd="mamba run -n simfoundry python scripts/pipeline/A_reconstruction/stages/8_match_object_poses.py root_dir=/workspace/SimFoundry/Data scene_name=desk_yardstick_retry s1_video.video_fpath=/workspace/input/desk_yardstick_retry.mp4 s3_ground.detection_model=gemini-3.5-flash s3_ground.frame_selection.vlm_model=gemini-3.5-flash s5_scene.detection_model=gemini-3.5-flash s8_pose.front_pick_model=gemini-3.5-flash s11_sim.vlm_model=gemini-3.5-flash s7_mesh.low_vram=false"']
+Traceback (most recent call last):
+  File "/workspace/SimFoundry/scripts/pipeline/A_reconstruction/stages/58_stream_subsequence.py", line 376, in main
+    raise producer_error
+  File "/workspace/SimFoundry/scripts/pipeline/A_reconstruction/stages/58_stream_subsequence.py", line 282, in main
+    _run_cmd(
+  File "/workspace/SimFoundry/scripts/pipeline/A_reconstruction/stages/58_stream_subsequence.py", line 101, in _run_cmd
+    subprocess.run(shlex.split(full_cmd), check=True, cwd=REPO_ROOT)
+  File "/workspace/miniforge3/envs/simfoundry/lib/python3.11/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['mamba', 'run', '-n', 'simfoundry', 'python', 'scripts/pipeline/A_reconstruction/stages/5_decompose_scene.py', 'root_dir=/workspace/SimFoundry/Data', 'scene_name=desk_yardstick_retry', 's1_video.video_fpath=/workspace/input/desk_yardstick_retry.mp4', 's3_ground.detection_model=gemini-3.5-flash', 's3_ground.frame_selection.vlm_model=gemini-3.5-flash', 's5_scene.detection_model=gemini-3.5-flash', 's8_pose.front_pick_model=gemini-3.5-flash', 's11_sim.vlm_model=gemini-3.5-flash', 's7_mesh.low_vram=false']' returned non-zero exit status 1.
+
+Set the environment variable HYDRA_FULL_ERROR=1 for a complete stack trace.
+[Stage 1b] Process raw video
+[Stage 1b] cmd: mamba run -n simfoundry python scripts/pipeline/A_reconstruction/stages/1b_process_raw_video.py root_dir=/workspace/SimFoundry/Data scene_name=desk_yardstick_retry s1_video.video_fpath=/workspace/input/desk_yardstick_retry.mp4 s3_ground.detection_model=gemini-3.5-flash s3_ground.frame_selection.vlm_model=gemini-3.5-flash s5_scene.detection_model=gemini-3.5-flash s8_pose.front_pick_model=gemini-3.5-flash s11_sim.vlm_model=gemini-3.5-flash s7_mesh.low_vram=false
+[Stage 1b] completed in 216.46s
+[Stage 2] Run depth backend
+[Stage 2] cmd: mamba run -n da3 python scripts/pipeline/A_reconstruction/stages/2_run_depth.py root_dir=/workspace/SimFoundry/Data scene_name=desk_yardstick_retry s1_video.video_fpath=/workspace/input/desk_yardstick_retry.mp4 s3_ground.detection_model=gemini-3.5-flash s3_ground.frame_selection.vlm_model=gemini-3.5-flash s5_scene.detection_model=gemini-3.5-flash s8_pose.front_pick_model=gemini-3.5-flash s11_sim.vlm_model=gemini-3.5-flash s7_mesh.low_vram=false
+[Stage 2] completed in 104.89s
+[Stage 3] Segment ground plane
+[Stage 3] cmd: mamba run -n simfoundry python scripts/pipeline/A_reconstruction/stages/3_segment_ground_plane.py root_dir=/workspace/SimFoundry/Data scene_name=desk_yardstick_retry s1_video.video_fpath=/workspace/input/desk_yardstick_retry.mp4 s3_ground.detection_model=gemini-3.5-flash s3_ground.frame_selection.vlm_model=gemini-3.5-flash s5_scene.detection_model=gemini-3.5-flash s8_pose.front_pick_model=gemini-3.5-flash s11_sim.vlm_model=gemini-3.5-flash s7_mesh.low_vram=false
+[Stage 3] completed in 125.48s
+[Stage 4] Unify world frame
+[Stage 4] cmd: mamba run -n simfoundry python scripts/pipeline/A_reconstruction/stages/4_unify_world_frame.py root_dir=/workspace/SimFoundry/Data scene_name=desk_yardstick_retry s1_video.video_fpath=/workspace/input/desk_yardstick_retry.mp4 s3_ground.detection_model=gemini-3.5-flash s3_ground.frame_selection.vlm_model=gemini-3.5-flash s5_scene.detection_model=gemini-3.5-flash s8_pose.front_pick_model=gemini-3.5-flash s11_sim.vlm_model=gemini-3.5-flash s7_mesh.low_vram=false
+[Stage 4] completed in 25.84s
+[Pipeline] total wall time: 9m 50.25s
+Traceback (most recent call last):
+  File "/workspace/SimFoundry/scripts/pipeline/A_reconstruction/run_reconstruction.py", line 72, in <module>
+    main()
+  File "/workspace/SimFoundry/scripts/pipeline/A_reconstruction/run_reconstruction.py", line 43, in main
+    run_pipeline(
+  File "/workspace/SimFoundry/simfoundry/pipeline/orchestrator.py", line 502, in run_pipeline
+    elapsed = run_stage_subsequence_streaming(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/SimFoundry/simfoundry/pipeline/orchestrator.py", line 445, in run_stage_subsequence_streaming
+    subprocess.run(cmd_stream, cwd=cwd, check=True, env=env)
+  File "/workspace/miniforge3/envs/simfoundry/lib/python3.11/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['mamba', 'run', '-n', 'simfoundry', 'python', 'scripts/pipeline/A_reconstruction/stages/58_stream_subsequence.py', 'root_dir=/workspace/SimFoundry/Data', 'scene_name=desk_yardstick_retry', 's1_video.video_fpath=/workspace/input/desk_yardstick_retry.mp4', 's3_ground.detection_model=gemini-3.5-flash', 's3_ground.frame_selection.vlm_model=gemini-3.5-flash', 's5_scene.detection_model=gemini-3.5-flash', 's8_pose.front_pick_model=gemini-3.5-flash', 's11_sim.vlm_model=gemini-3.5-flash', 's7_mesh.low_vram=false', 'stream_subseq.start_stage=5', 'stream_subseq.end_stage=8', 'stream_subseq.s5_cmd="mamba run -n simfoundry python scripts/pipeline/A_reconstruction/stages/5_decompose_scene.py root_dir=/workspace/SimFoundry/Data scene_name=desk_yardstick_retry s1_video.video_fpath=/workspace/input/desk_yardstick_retry.mp4 s3_ground.detection_model=gemini-3.5-flash s3_ground.frame_selection.vlm_model=gemini-3.5-flash s5_scene.detection_model=gemini-3.5-flash s8_pose.front_pick_model=gemini-3.5-flash s11_sim.vlm_model=gemini-3.5-flash s7_mesh.low_vram=false"', 'stream_subseq.s6_cmd="mamba run -n simfoundry python scripts/pipeline/A_reconstruction/stages/6_upsample_object_images.py root_dir=/workspace/SimFoundry/Data scene_name=desk_yardstick_retry s1_video.video_fpath=/workspace/input/desk_yardstick_retry.mp4 s3_ground.detection_model=gemini-3.5-flash s3_ground.frame_selection.vlm_model=gemini-3.5-flash s5_scene.detection_model=gemini-3.5-flash s8_pose.front_pick_model=gemini-3.5-flash s11_sim.vlm_model=gemini-3.5-flash s7_mesh.low_vram=false"', 'stream_subseq.s7_cmd="mamba run -n hunyuan python scripts/pipeline/A_reconstruction/stages/7_generate_object_meshes.py root_dir=/workspace/SimFoundry/Data scene_name=desk_yardstick_retry s1_video.video_fpath=/workspace/input/desk_yardstick_retry.mp4 s3_ground.detection_model=gemini-3.5-flash s3_ground.frame_selection.vlm_model=gemini-3.5-flash s5_scene.detection_model=gemini-3.5-flash s8_pose.front_pick_model=gemini-3.5-flash s11_sim.vlm_model=gemini-3.5-flash s7_mesh.low_vram=false"', 'stream_subseq.s8_cmd="mamba run -n simfoundry python scripts/pipeline/A_reconstruction/stages/8_match_object_poses.py root_dir=/workspace/SimFoundry/Data scene_name=desk_yardstick_retry s1_video.video_fpath=/workspace/input/desk_yardstick_retry.mp4 s3_ground.detection_model=gemini-3.5-flash s3_ground.frame_selection.vlm_model=gemini-3.5-flash s5_scene.detection_model=gemini-3.5-flash s8_pose.front_pick_model=gemini-3.5-flash s11_sim.vlm_model=gemini-3.5-flash s7_mesh.low_vram=false"']' returned non-zero exit status 1.
+2026-12-24T03:08:38Z PIPELINE_EXIT=1
+/workspace/SimFoundry/Data/desk_yardstick_retry:
+pipeline_timing.log
+s1_video
+s2_da
+s3_ground
+s4_frame
+s5_scene
+streaming_resource_report.json
+
+/workspace/SimFoundry/Data/desk_yardstick_retry/s1_video:
+frames_all
+frames_subsampled_15
+stage_info.json
+video
+
+/workspace/SimFoundry/Data/desk_yardstick_retry/s1_video/frames_all:
+frame_0001.png
+frame_0002.png
+frame_0003.png
+frame_0004.png
+frame_0005.png
+frame_0006.png
+frame_0007.png
+frame_0008.png
+frame_0009.png
+frame_0010.png
+frame_0011.png
+frame_0012.png
+frame_0013.png
+frame_0014.png
+frame_0015.png
+frame_0016.png
+frame_0017.png
+frame_0018.png
+frame_0019.png
+frame_0020.png
+frame_0021.png
+frame_0022.png
+frame_0023.png
+frame_0024.png
+frame_0025.png
+frame_0026.png
+frame_0027.png
+frame_0028.png
+frame_0029.png
+frame_0030.png
+frame_0031.png
+frame_0032.png
+frame_0033.png
+frame_0034.png
+frame_0035.png
+frame_0036.png
+frame_0037.png
+frame_0038.png
+frame_0039.png
+frame_0040.png
+frame_0041.png
+frame_0042.png
+frame_0043.png
+frame_0044.png
+frame_0045.png
+frame_0046.png
+frame_0047.png
+frame_0048.png
+frame_0049.png
+frame_0050.png
+frame_0051.png
+frame_0052.png
+frame_0053.png
+frame_0054.png
+frame_0055.png
+frame_0056.png
+frame_0057.png
+frame_0058.png
+frame_0059.png
+frame_0060.png
+frame_0061.png
+frame_0062.png
+frame_0063.png
+frame_0064.png
+frame_0065.png
+frame_0066.png
+frame_0067.png
+frame_0068.png
+frame_0069.png
+frame_0070.png
+frame_0071.png
+frame_0072.png
+frame_0073.png
+frame_0074.png
+frame_0075.png
+frame_0076.png
+frame_0077.png
+frame_0078.png
+frame_0079.png
+frame_0080.png
+frame_0081.png
+frame_0082.png
+frame_0083.png
+frame_0084.png
+frame_0085.png
+frame_0086.png
+frame_0087.png
+frame_0088.png
+frame_0089.png
+frame_0090.png
+frame_0091.png
+frame_0092.png
+frame_0093.png
+frame_0094.png
+frame_0095.png
+frame_0096.png
+frame_0097.png
+frame_0098.png
+frame_0099.png
+frame_0100.png
+frame_0101.png
+frame_0102.png
+frame_0103.png
+frame_0104.png
+frame_0105.png
+frame_0106.png
+frame_0107.png
+frame_0108.png
+frame_0109.png
+frame_0110.png
+frame_0111.png
+frame_0112.png
+frame_0113.png
+frame_0114.png
+frame_0115.png
+frame_0116.png
+frame_0117.png
+frame_0118.png
+frame_0119.png
+frame_0120.png
+frame_0121.png
+frame_0122.png
+frame_0123.png
+frame_0124.png
+frame_0125.png
+frame_0126.png
+frame_0127.png
+frame_0128.png
+frame_0129.png
+frame_0130.png
+frame_0131.png
+frame_0132.png
+frame_0133.png
+frame_0134.png
+frame_0135.png
+frame_0136.png
+frame_0137.png
+frame_0138.png
+frame_0139.png
+frame_0140.png
+frame_0141.png
+frame_0142.png
+frame_0143.png
+frame_0144.png
+frame_0145.png
+frame_0146.png
+frame_0147.png
+frame_0148.png
+frame_0149.png
+frame_0150.png
+frame_0151.png
+frame_0152.png
+frame_0153.png
+frame_0154.png
+frame_0155.png
+frame_0156.png
+frame_0157.png
+frame_0158.png
+frame_0159.png
+frame_0160.png
+frame_0161.png
+frame_0162.png
+frame_0163.png
+frame_0164.png
+frame_0165.png
+frame_0166.png
+frame_0167.png
+frame_0168.png
+frame_0169.png
+frame_0170.png
+frame_0171.png
+frame_0172.png
+frame_0173.png
+frame_0174.png
+frame_0175.png
+frame_0176.png
+frame_0177.png
+frame_0178.png
+frame_0179.png
+frame_0180.png
+frame_0181.png
+frame_0182.png
+frame_0183.png
+frame_0184.png
+ca-mtl-1-vast.runpod.net:/runpodfs/networkvolumes/83dob8euon  261G  152G  109G  59% /workspace
+2026-12-24T03:08:38Z PIPELINE_DONE rc=1

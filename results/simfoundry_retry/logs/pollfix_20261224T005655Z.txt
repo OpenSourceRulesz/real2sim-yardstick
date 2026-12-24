@@ -1,0 +1,50 @@
+Thu Dec 24 00:56:57 UTC 2026
+root        8035  0.0  0.0   4752  1992 ?        S    Dec23   0:00 bash /workspace/fix_install.sh
+root        9358  0.0  0.0   4884  2120 ?        S    Dec23   0:00 bash scripts/installation/install_everything.sh --only hunyuan any6d da3
+root       10327  0.0  0.0   5144  2416 ?        S    00:15   0:00 bash /workspace/SimFoundry/scripts/installation/install_any6d.sh --project-root /workspace/SimFoundry --env-name any6d --default
+---TAIL---
+Searching for pypng==0.20220715.0
+Best match: pypng 0.20220715.0
+Adding pypng 0.20220715.0 to easy-install.pth file
+detected new path './hsluv-5.0.5-py3.10.egg'
+
+Using /workspace/miniforge3/envs/any6d/lib/python3.10/site-packages
+Searching for pyopengl==3.1.0
+Best match: pyopengl 3.1.0
+Adding pyopengl 3.1.0 to easy-install.pth file
+
+Using /workspace/miniforge3/envs/any6d/lib/python3.10/site-packages
+Searching for pytz==2026.6
+Best match: pytz 2026.6
+Adding pytz 2026.6 to easy-install.pth file
+
+Using /workspace/miniforge3/envs/any6d/lib/python3.10/site-packages
+Searching for packaging==26.4
+Best match: packaging 26.4
+Adding packaging 26.4 to easy-install.pth file
+
+Using /workspace/miniforge3/envs/any6d/lib/python3.10/site-packages
+Searching for numpy==1.26.4
+Best match: numpy 1.26.4
+Adding numpy 1.26.4 to easy-install.pth file
+Installing f2py script to /workspace/miniforge3/envs/any6d/lib/bop_toolkit_lib
+
+Using /workspace/miniforge3/envs/any6d/lib/python3.10/site-packages
+Searching for kiwisolver==1.5.1
+Best match: kiwisolver 1.5.1
+Adding kiwisolver 1.5.1 to easy-install.pth file
+
+Using /workspace/miniforge3/envs/any6d/lib/python3.10/site-packages
+Searching for freetype-py==2.5.1
+Best match: freetype-py 2.5.1
+Adding freetype-py 2.5.1 to easy-install.pth file
+
+Using /workspace/miniforge3/envs/any6d/lib/python3.10/site-packages
+Finished processing dependencies for bop-toolkit-lib==1.0
+Installed bop_toolkit
+  DEPRECATION: Building 'torch_cluster' using the legacy setup.py bdist_wheel mechanism, which will be removed in a future version. pip 25.3 will enforce this behaviour change. A possible replacement is to use the standardized build interface by setting the `--use-pep517` option, (possibly combined with `--no-build-isolation`), or adding a `pyproject.toml` file to the source tree of 'torch_cluster'. Discussion can be found at https://github.com/pypa/pip/issues/6334
+---DF---
+ca-mtl-1-vast.runpod.net:/runpodfs/networkvolumes/83dob8euon  261G  121G  141G  47% /workspace
+any6d
+hunyuan
+simfoundry

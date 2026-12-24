@@ -1,0 +1,18 @@
+diff --git a/simfoundry/utils/og_asset_import.py b/simfoundry/utils/og_asset_import.py
+index 265a92a..9167ec8 100644
+--- a/simfoundry/utils/og_asset_import.py
++++ b/simfoundry/utils/og_asset_import.py
+@@ -203,6 +203,13 @@ def main(argv=None):
+     if not (len(args.model) == 6 and args.model.isalpha()):
+         raise SystemExit(f"--model must be 6 alphabetic characters, got: {args.model!r}")
+ 
++    # STAGE13FIX_RTX_EXCLUDED (2026-12-24, labelled intervention):
++    # librtx.scenedb carbOnPluginStartup SIGSEGV headless; disable RTX rendering.
++    import os as _os
++    _os.environ["OMNIGIBSON_HEADLESS"] = "1"
++    sys.argv.append('--/app/extensions/excluded=["omni.hydra.rtx","omni.rtx.settings.core","omni.rtx.window.settings"]')
++    sys.argv.append("--/app/window/hideUi=true")
++    sys.argv.append("--/renderer/enabled=false")
+     import omnigibson as og
+     from omnigibson.utils.asset_conversion_utils import import_og_asset_from_urdf
+ 

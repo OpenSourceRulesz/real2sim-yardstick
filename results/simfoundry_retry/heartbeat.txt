@@ -1,0 +1,185 @@
+2026-12-23T22:17:45Z
+install_started pod=q7gg62uvglkmb5 volume=83dob8euon
+2026-12-23T22:21:49Z poll 1 ca-mtl-1-vast.runpod.net:/runpodfs/networkvolumes/83dob8euon  261G  740M  261G   1% /workspace
+2026-12-23T22:22:01Z install_rerun MAMBA_ROOT_PREFIX fix
+2026-12-23T22:26:03Z poll1
+2026-12-23T22:30:05Z poll2
+2026-12-23T22:30:26Z poll_install 1
+2026-12-23T22:34:28Z poll_install 2
+2026-12-23T22:38:31Z poll_install 3
+2026-12-23T22:42:33Z poll_install 4
+2026-12-23T22:46:35Z poll_install 5
+2026-12-23T22:50:38Z poll_install 6
+2026-12-23T22:54:41Z poll_install 7
+2026-12-23T22:58:44Z poll_install 8
+2026-12-23T23:02:47Z poll_install 9
+2026-12-23T23:06:49Z poll_install 10
+2026-12-23T23:10:52Z poll_install 11
+2026-12-23T23:14:55Z poll_install 12
+2026-12-23T23:18:58Z poll_install 13
+2026-12-23T23:23:00Z poll_install 14
+2026-12-23T23:27:02Z poll_install 15
+2026-12-23T23:31:05Z poll_install 16
+2026-12-23T23:31:40Z override_received do_not_terminate setup_cutoff_overridden preserve_install flag_before_8.50_total
+2026-12-23T23:35:07Z poll_install 17
+2026-12-23T23:39:10Z poll_install 18
+2026-12-23T23:43:12Z poll_install 19
+2026-12-23T23:47:15Z poll_install 20
+2026-12-23T23:44:38Z install_done_masked_failure simfoundry_env_only pyarrow_numpy_conflict hunyuan_any6d_da3_missing
+2026-12-23T23:48:11Z fix_install_started pyarrow17_robot_assets_faiss_remaining_envs log=fix_install_20261223T234811Z.log
+2026-12-23T23:48:28Z poll_fix 1
+2026-12-23T23:52:30Z poll_fix 2
+2026-12-23T23:56:33Z poll_fix 3
+2026-12-24T00:00:35Z poll_fix 4
+2026-12-24T00:04:38Z poll_fix 5
+2026-12-24T00:08:42Z poll_fix 6
+2026-12-24T00:12:23Z poll_restarted tmp_cleared hunyuan_in_progress volume105G
+2026-12-24T00:12:25Z poll_fix2 1
+2026-12-24T00:16:27Z poll_fix2 2
+2026-12-24T00:20:30Z poll_fix2 3
+2026-12-24T00:24:32Z poll_fix2 4
+2026-12-24T00:28:35Z poll_fix2 5
+2026-12-24T00:32:38Z poll_fix2 6
+2026-12-24T00:36:41Z poll_fix2 7
+2026-12-24T00:40:44Z poll_fix2 8
+2026-12-24T00:44:46Z poll_fix2 9
+2026-12-24T00:48:49Z poll_fix2 10
+2026-12-24T00:52:52Z poll_fix2 11
+2026-12-24T00:56:55Z poll_fix2 12
+2026-12-24T01:00:58Z poll_fix2 13
+2026-12-24T01:05:01Z poll_fix2 14
+2026-12-24T01:09:05Z poll_fix2 15
+2026-12-24T01:13:07Z poll_fix2 16
+2026-12-24T01:17:11Z poll_fix2 17
+2026-12-24T01:21:14Z poll_fix2 18
+2026-12-24T01:25:17Z poll_fix2 19
+2026-12-24T01:29:19Z poll_fix2 20
+2026-12-24T01:33:21Z poll_fix2 21
+2026-12-24T01:37:24Z poll_fix2 22
+2026-12-24T01:41:27Z poll_fix2 23
+2026-12-24T01:45:29Z poll_fix2 24
+2026-12-24T01:49:31Z poll_fix2 25
+2026-12-24T01:53:34Z poll_fix2 26
+2026-12-24T01:57:36Z poll_fix2 27
+2026-12-24T02:01:39Z poll_fix2 28
+2026-12-24T02:05:42Z poll_fix2 29
+2026-12-24T02:08:07Z poll_restarted2 da3_in_progress envs_all4 volume128G est_cumulative_4.08
+2026-12-24T02:08:09Z poll_fix2 1
+2026-12-24T02:12:11Z poll_fix2 2
+2026-12-24T02:16:16Z poll_fix2 3
+2026-12-24T02:20:18Z poll_fix2 4
+2026-12-24T02:24:21Z poll_fix2 5
+2026-12-24T02:28:25Z poll_fix2 6
+2026-12-24T02:32:29Z poll_fix2 7
+2026-12-24T02:36:32Z poll_fix2 8
+2026-12-24T02:40:35Z poll_fix2 9
+2026-12-24T02:44:39Z poll_fix2 10
+2026-12-24T02:48:41Z poll_fix2 11
+2026-12-24T02:52:44Z poll_fix2 12
+2026-12-24T02:53:41Z pipeline_started scene=desk_yardstick_retry modified_gemini_flash video_sha256=2bd97eeae69c213b0f2d824aa67fd4ace680f0fb1f2e7e748e440141685def3f
+2026-12-24T02:53:42Z poll_pipeline 1
+2026-12-24T02:57:46Z poll_pipeline 2
+2026-12-24T02:58:45Z pipeline_attempt1_failed_stage2_libEGL apt_libegl1_installed open3d_ok_all_envs pipeline_attempt2_full_rerun
+2026-12-24T02:58:55Z poll_pipeline 1
+2026-12-24T03:02:58Z poll_pipeline 2
+2026-12-24T03:07:02Z poll_pipeline 3
+2026-12-24T03:11:06Z poll_pipeline 4
+2026-12-24T03:11:30Z pipeline_attempt2_failed_stage5_whitelist_gemini35 patched_vlm_versions_and_detection_models full_rerun_attempt3
+2026-12-24T03:11:40Z poll_pipeline 1
+2026-12-24T03:15:44Z poll_pipeline 2
+2026-12-24T03:19:47Z poll_pipeline 3
+2026-12-24T03:20:00Z pipeline_attempt3_failed_stale_s5_frame7_vs_frame0 removed_s5 resume_skip_successful_attempt4
+2026-12-24T03:20:10Z poll_pipeline 1
+2026-12-24T03:24:14Z poll_pipeline 2
+2026-12-24T03:28:18Z poll_pipeline 3
+2026-12-24T03:32:22Z poll_pipeline 4
+2026-12-24T03:32:43Z pipeline_attempt4_failed_stage5_gemini3pro_image_429_quota0 switch_image_models_gemini25_flash_image resume_attempt5
+2026-12-24T03:32:54Z poll_pipeline 1
+2026-12-24T03:36:58Z poll_pipeline 2
+2026-12-24T03:41:01Z poll_pipeline 3
+2026-12-24T03:45:04Z poll_pipeline 4
+2026-12-24T03:46:29Z BLOCKER_gemini_image_quota0_both_models pod_preserved_not_terminated partial_copied_sha256_8ea957eb est_cumulative_5.10 cap850_at_approx_0910Z
+2026-12-24T03:49Z pod_stopped_EXITED volume_preserved switch_paid_gemini_instead_flux resume_script_gemini_paid_sha256_19644917 est_cumulative_5.10
+2026-12-24T03:53:02Z resume_paid_gemini_billing_on_pod_start_requested est_cumulative_5.10 cap850
+2026-12-24T04:03:44Z pod_start_retry_0 status=400 host_no_free_gpu
+2026-12-24T04:05:17Z new_pod_o98guzs40mce98_volume_mounted_old_host_no_gpu awaiting_dallas_env_HF_TOKEN_GEMINI_API_KEY est_cumulative_5.10
+2026-12-24T04:41:14Z resume_paid_gemini_keys_verified_names_only pod=o98guzs40mce98 launching_stage5plus est_cumulative_5.10_plus_podtime cap850
+2026-12-24T04:41:22Z poll_pipeline 1
+2026-12-24T04:45:25Z poll_pipeline 2
+2026-12-24T04:49:29Z poll_pipeline 3
+2026-12-24T04:53:33Z poll_pipeline 4
+2026-12-24T04:57:39Z poll_pipeline 5
+2026-12-24T05:01:42Z poll_pipeline 6
+2026-12-24T05:05:46Z poll_pipeline 7
+2026-12-24T05:09:50Z poll_pipeline 8
+2026-12-24T05:13:54Z poll_pipeline 9
+2026-12-24T05:18:00Z poll_pipeline 10
+2026-12-24T05:22:03Z poll_pipeline 11
+2026-12-24T05:26:08Z poll_pipeline 12
+2026-12-24T05:30:12Z poll_pipeline 13
+2026-12-24T05:31:26Z pipeline_rc1_stage13_og_import_sigsegv_libXt_libGLU_missing s11_urdf_all5_frozen_sha256_24447c8a fix_apt_libs_resume_skip_successful_no_s5_delete
+2026-12-24T05:31:32Z poll_pipeline 1
+2026-12-24T05:35:37Z poll_pipeline 2
+2026-12-24T05:36:55Z raw_output_frozen_local_tgz_excl_s1video sha256=c75b0a1c57f1ed158c03061759ebf8b466ad53480a035e66c8132d0f849d9d55 stage13_sigsegv_persists_after_libs
+2026-12-24T05:37:18Z scored_dims_mass_separation_positions report=reports/SIMFOUNDRY_DESK_SCORE.md est_cumulative_runpod_6.15 cap850_not_imminent pod_still_running_not_terminated
+2026-12-24T14:03:31Z stage13fix_resume_start_old_pod q7gg62uvglkmb5 volume=83dob8euon est_cumulative_6.15 cap850_flag
+2026-12-24T14:04:18Z stage13fix_BLOCKED_runpod_402_balance_too_low old_pod_start_failed volume_preserved_not_terminated est_cumulative_6.15 cap850
+2026-12-24T14:06:23Z stage13fix_funded10_start_old_pod q7gg62uvglkmb5 volume=83dob8euon est_cumulative_6.15 cap850_flag
+2026-12-24T14:06:34Z stage13fix_old_host_no_gpu_new_pod_create_attempt volume=83dob8euon
+2026-12-24T14:06:37Z poll_stage13fix_pod 1
+2026-12-24T14:09:17Z stage13fix_launched pod=ti2fycmv4v7axj rtx_excluded_xvfb est_cumulative_6.15_plus_podtime cap850_flag
+2026-12-24T14:10:05Z poll_stage13fix 1
+2026-12-24T14:10:51Z poll_stage13fix 2
+2026-12-24T14:11:37Z poll_stage13fix 3
+2026-12-24T14:12:24Z poll_stage13fix 4
+2026-12-24T14:12:52Z stage13fix_attempt2 kit_excluded_disable_viewport pod=ti2fycmv4v7axj
+2026-12-24T14:13:35Z poll_stage13fix2 1
+2026-12-24T14:14:16Z poll_stage13fix2 2
+2026-12-24T14:14:57Z poll_stage13fix2 3
+2026-12-24T14:15:38Z poll_stage13fix2 4
+2026-12-24T14:15:47Z stage13fix_attempt3 excluded_hydra_rtx_only_keep_viewport
+2026-12-24T14:16:41Z poll_stage13fix3 1
+2026-12-24T14:17:22Z poll_stage13fix3 2
+2026-12-24T14:18:04Z poll_stage13fix3 3
+2026-12-24T14:18:07Z stage13fix_bottle_test_exit0_full_running
+2026-12-24T14:18:45Z poll_stage13fix3 4
+2026-12-24T14:18:53Z poll_stage13full 1
+2026-12-24T14:19:26Z poll_stage13fix3 5
+2026-12-24T14:19:39Z poll_stage13full 2
+2026-12-24T14:20:07Z poll_stage13fix3 6
+2026-12-24T14:20:25Z poll_stage13full 3
+2026-12-24T14:20:48Z poll_stage13fix3 7
+2026-12-24T14:21:12Z poll_stage13full 4
+2026-12-24T14:21:30Z poll_stage13fix3 8
+2026-12-24T14:21:58Z poll_stage13full 5
+2026-12-24T14:22:12Z poll_stage13fix3 9
+2026-12-24T14:22:44Z poll_stage13full 6
+2026-12-24T14:22:53Z poll_stage13fix3 10
+2026-12-24T14:23:30Z poll_stage13full 7
+2026-12-24T14:24:17Z poll_stage13full 8
+2026-12-24T14:25:03Z poll_stage13full 9
+2026-12-24T14:25:49Z poll_stage13full 10
+2026-12-24T14:25:53Z stage13fix_DONE_rc0_all5_usd freezing_hashing
+2026-12-24T14:27:21Z stage13_usd_frozen_local sha256=7a4861dd usd_vs_urdf_compared addendum_written est_cumulative_6.40 cap850 pod_running_volume_preserved
+2026-12-24T14:54:27Z stage14_start pod=ti2fycmv4v7axj volume=83dob8euon est_cumulative_6.40 cap850_flag
+2026-12-24T14:54:59Z stage14_launched pod=ti2fycmv4v7axj capture_image=false rtx_excluded est_cumulative_6.40 cap850
+2026-12-24T14:55:47Z poll_stage14 1 RUNNING
+2026-12-24T14:56:33Z poll_stage14 2 RUNNING
+2026-12-24T14:57:20Z stage14_relaunched script_sha256=1bd18525 upload_verified_2795B
+2026-12-24T14:58:08Z poll_stage14 1 RUNNING
+2026-12-24T14:58:53Z poll_stage14 2 RUNNING
+2026-12-24T14:59:40Z poll_stage14 3 RUNNING
+2026-12-24T15:00:27Z poll_stage14 4 RUNNING
+2026-12-24T15:01:13Z poll_stage14 5 NOT_RUNNING
+2026-12-24T15:01:24Z stage14_attempt1_FAILED_exit139 robot_vision_obs_replicator_none attempt2_proprio_only
+2026-12-24T15:02:17Z poll_stage14_attempt2 1 RUNNING
+2026-12-24T15:03:04Z poll_stage14_attempt2 2 RUNNING
+2026-12-24T15:03:50Z poll_stage14_attempt2 3 RUNNING
+2026-12-24T15:04:37Z poll_stage14_attempt2 4 NOT_RUNNING
+2026-12-24T15:04:49Z stage14_attempt2_FAILED_exit139 external_vision_sensors attempt3_none_headless_sensors
+2026-12-24T15:05:42Z poll_stage14_attempt3 1 RUNNING
+2026-12-24T15:06:29Z poll_stage14_attempt3 2 RUNNING
+2026-12-24T15:07:15Z poll_stage14_attempt3 3 RUNNING
+2026-12-24T15:08:01Z poll_stage14_attempt3 4 NOT_RUNNING
+2026-12-24T15:08:06Z stage14_attempt3_DONE_rc0 freezing_hashing
+2026-12-24T15:08:40Z stage14_frozen sha256=fa6b639f addendum_written pod_ti2fycmv4v7axj_STOPPED_EXITED volume_preserved_pending_decision est_cumulative_6.55 cap850

@@ -1,0 +1,50 @@
+Thu Dec 24 00:48:51 UTC 2026
+root        8035  0.0  0.0   4752  1992 ?        S    Dec23   0:00 bash /workspace/fix_install.sh
+root        9358  0.0  0.0   4884  2120 ?        S    Dec23   0:00 bash scripts/installation/install_everything.sh --only hunyuan any6d da3
+root       10327  0.0  0.0   5144  2396 ?        S    00:15   0:00 bash /workspace/SimFoundry/scripts/installation/install_any6d.sh --project-root /workspace/SimFoundry --env-name any6d --default
+---TAIL---
+  /workspace/miniforge3/envs/any6d/lib/python3.10/site-packages/pybind11/share/cmake/pybind11/pybind11Tools.cmake:44 (find_package)
+  /workspace/miniforge3/envs/any6d/lib/python3.10/site-packages/pybind11/share/cmake/pybind11/pybind11Common.cmake:243 (include)
+  /workspace/miniforge3/envs/any6d/lib/python3.10/site-packages/pybind11/share/cmake/pybind11/pybind11Config.cmake:257 (include)
+  CMakeLists.txt:13 (find_package)
+This warning is for project developers.  Use -Wno-author to suppress it.
+
+CMake Warning (deprecated) at /workspace/miniforge3/envs/any6d/lib/python3.10/site-packages/pybind11/share/cmake/pybind11/FindPythonLibsNew.cmake:110 (cmake_policy):
+  The OLD behavior for policy CMP0148 will be removed from a future version
+  of CMake.
+
+  The cmake-policies(7) manual explains that the OLD behaviors of all
+  policies are deprecated and that a policy should be set to OLD only under
+  specific short-term circumstances.  Projects should be ported to the NEW
+  behavior and not rely on setting a policy to OLD.
+Call Stack (most recent call first):
+  /workspace/miniforge3/envs/any6d/lib/python3.10/site-packages/pybind11/share/cmake/pybind11/pybind11Tools.cmake:44 (find_package)
+  /workspace/miniforge3/envs/any6d/lib/python3.10/site-packages/pybind11/share/cmake/pybind11/pybind11Common.cmake:243 (include)
+  /workspace/miniforge3/envs/any6d/lib/python3.10/site-packages/pybind11/share/cmake/pybind11/pybind11Config.cmake:257 (include)
+  CMakeLists.txt:13 (find_package)
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+-- Found PythonInterp: /workspace/miniforge3/envs/any6d/bin/python (found suitable version "3.10.22", minimum required is "3.9")
+-- Found PythonLibs: /workspace/miniforge3/envs/any6d/lib/libpython3.10.so
+-- Performing Test HAS_FLTO_AUTO
+-- Performing Test HAS_FLTO_AUTO - Success
+-- Found pybind11: /workspace/miniforge3/envs/any6d/lib/python3.10/site-packages/pybind11/include (found version "3.1.0")
+-- Configuring done (8.9s)
+-- Generating done (0.2s)
+-- Build files have been written to: /workspace/SimFoundry/deps/Any6D/foundationpose/mycpp/build
+[ 33%] Building CXX object CMakeFiles/mycpp.dir/src/Utils.cpp.o
+[ 66%] Building CXX object CMakeFiles/mycpp.dir/src/app/pybind_api.cpp.o
+[100%] Linking CXX shared module mycpp.cpython-310-x86_64-linux-gnu.so
+[100%] Built target mycpp
+Obtaining file:///workspace/SimFoundry/deps/Any6D/foundationpose/bundlesdf/mycuda
+  Preparing metadata (setup.py): started
+  Preparing metadata (setup.py): finished with status 'done'
+Installing collected packages: common
+  DEPRECATION: Legacy editable install of common==0.0.0 from file:///workspace/SimFoundry/deps/Any6D/foundationpose/bundlesdf/mycuda (setup.py develop) is deprecated. pip 25.3 will enforce this behaviour change. A possible replacement is to add a pyproject.toml or enable --use-pep517, and use setuptools >= 64. If the resulting installation is not behaving as expected, try using --config-settings editable_mode=compat. Please consult the setuptools documentation for more information. Discussion can be found at https://github.com/pypa/pip/issues/11457
+  Running setup.py develop for common
+---DF---
+ca-mtl-1-vast.runpod.net:/runpodfs/networkvolumes/83dob8euon  261G  118G  144G  46% /workspace
+any6d
+hunyuan
+simfoundry

@@ -17,10 +17,10 @@
   "occlusion": "Robot arms (declared excluded) occlude the bottle-end corner in some frames; no scored item is occluded in all views. Translucent bottle/box and soft hat remain hard cases as labelled.",
   "blur": "Contact-sheet frames sharp, item edges/labels readable; ffmpeg blurdetect mean 7.15 at 1 fps (reported, not thresholded). No sampled frame unusable.",
   "protocol_compliance": [
-    "bottle upright in video (was on side in top-down still), full per Dallas",
+    "bottle upright and full in video, lying on side in top-down still: state mismatch, not measurement noise; converter scoring uses the video pose",
     "tape removed for orbit",
     "box fully on desk, contents inside",
-    "items otherwise unmoved vs top-down still",
+    "other items unmoved vs top-down still (bottle state change excepted, above)",
     "duration 101.9 s, longer than 30-60 s ask (more coverage, no harm)"
   ],
   "verdict": "PASS - usable capture, no reshoot needed",

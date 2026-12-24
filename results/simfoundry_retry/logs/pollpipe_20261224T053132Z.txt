@@ -1,0 +1,86 @@
+Thu Dec 24 05:31:36 UTC 2026
+root       10744  0.0  0.0   4752  1976 ?        S    05:31   0:00 bash /workspace/run_pipeline_resume_stage13fix.sh
+root       11033  1.8  0.0 152876 11480 ?        Sl   05:31   0:00 mamba run -n simfoundry python scripts/pipeline/A_reconstruction/run_reconstruction.py --input-mode video --exec-mode mamba --python-bin python --env-simfoundry simfoundry --env-nerfstudio nerfstudio_simfoundry --env-da3 da3 --env-mesh hunyuan --env-b1k simfoundry --stream-5-8 --stream-start-stage 5 --stream-end-stage 8 --skip-successful root_dir=/workspace/SimFoundry/Data scene_name=desk_yardstick_retry s1_video.video_fpath=/workspace/input/desk_yardstick_retry.mp4 -- s3_ground.detection_model=gemini-3.5-flash s3_ground.frame_selection.vlm_model=gemini-3.5-flash s5_scene.detection_model=gemini-3.5-flash s8_pose.front_pick_model=gemini-3.5-flash s11_sim.vlm_model=gemini-3.5-flash s7_mesh.low_vram=false s5_scene.removal_model=gemini-3-pro-image s6_upsample.model=gemini-3-pro-image
+root       11038 22.7  0.0  35800 23252 ?        S    05:31   0:00 python scripts/pipeline/A_reconstruction/run_reconstruction.py --input-mode video --exec-mode mamba --python-bin python --env-simfoundry simfoundry --env-nerfstudio nerfstudio_simfoundry --env-da3 da3 --env-mesh hunyuan --env-b1k simfoundry --stream-5-8 --stream-start-stage 5 --stream-end-stage 8 --skip-successful root_dir=/workspace/SimFoundry/Data scene_name=desk_yardstick_retry s1_video.video_fpath=/workspace/input/desk_yardstick_retry.mp4 -- s3_ground.detection_model=gemini-3.5-flash s3_ground.frame_selection.vlm_model=gemini-3.5-flash s5_scene.detection_model=gemini-3.5-flash s8_pose.front_pick_model=gemini-3.5-flash s11_sim.vlm_model=gemini-3.5-flash s7_mesh.low_vram=false s5_scene.removal_model=gemini-3-pro-image s6_upsample.model=gemini-3-pro-image
+root       11060  1.6  0.0 152860 11536 ?        Sl   05:31   0:00 mamba run -n simfoundry python scripts/pipeline/A_reconstruction/stages/13_import_usd.py root_dir=/workspace/SimFoundry/Data scene_name=desk_yardstick_retry s1_video.video_fpath=/workspace/input/desk_yardstick_retry.mp4 s3_ground.detection_model=gemini-3.5-flash s3_ground.frame_selection.vlm_model=gemini-3.5-flash s5_scene.detection_model=gemini-3.5-flash s8_pose.front_pick_model=gemini-3.5-flash s11_sim.vlm_model=gemini-3.5-flash s7_mesh.low_vram=false s5_scene.removal_model=gemini-3-pro-image s6_upsample.model=gemini-3-pro-image
+root       11062 30.1  0.0  21532 12560 ?        R    05:31   0:00 python scripts/pipeline/A_reconstruction/stages/13_import_usd.py root_dir=/workspace/SimFoundry/Data scene_name=desk_yardstick_retry s1_video.video_fpath=/workspace/input/desk_yardstick_retry.mp4 s3_ground.detection_model=gemini-3.5-flash s3_ground.frame_selection.vlm_model=gemini-3.5-flash s5_scene.detection_model=gemini-3.5-flash s8_pose.front_pick_model=gemini-3.5-flash s11_sim.vlm_model=gemini-3.5-flash s7_mesh.low_vram=false s5_scene.removal_model=gemini-3-pro-image s6_upsample.model=gemini-3-pro-image
+---TAIL---
+2026-12-24T05:31:29Z PIPELINE_START log=/workspace/logs/pipeline_gemini_paid_20261224T053129Z.log scene=desk_yardstick_retry modified_gemini_config=vlm_detection_gemini-3.5-flash shipped_image_model=gemini-3-pro-image s5_scene.removal_model=gemini-3-pro-image s6_upsample.model=gemini-3-pro-image s7_mesh.low_vram=false
+env_present HF_TOKEN=yes GEMINI_API_KEY=yes
+debconf: unable to initialize frontend: Dialog
+debconf: (TERM is not set, so the dialog frontend is not usable.)
+debconf: falling back to frontend: Readline
+debconf: unable to initialize frontend: Readline
+debconf: (This frontend requires a controlling tty.)
+debconf: falling back to frontend: Teletype
+dpkg-preconfigure: unable to re-open stdin: 
+Selecting previously unselected package libxt6t64:amd64.
+(Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 50250 files and directories currently installed.)
+Preparing to unpack .../libxt6t64_1%3a1.2.1-1.2build1_amd64.deb ...
+Unpacking libxt6t64:amd64 (1:1.2.1-1.2build1) ...
+Selecting previously unselected package libopengl0:amd64.
+Preparing to unpack .../libopengl0_1.7.0-1build1_amd64.deb ...
+Unpacking libopengl0:amd64 (1.7.0-1build1) ...
+Selecting previously unselected package libglu1-mesa:amd64.
+Preparing to unpack .../libglu1-mesa_9.0.2-1.1build1_amd64.deb ...
+Unpacking libglu1-mesa:amd64 (9.0.2-1.1build1) ...
+Setting up libopengl0:amd64 (1.7.0-1build1) ...
+Setting up libxt6t64:amd64 (1:1.2.1-1.2build1) ...
+Setting up libglu1-mesa:amd64 (9.0.2-1.1build1) ...
+Processing triggers for libc-bin (2.39-0ubuntu8.13) ...
+head=9e34ebefcd020583fbb755a8b57268dce78eca26
+keeping_s5_resume_stage13fix
+---DF---
+ca-mtl-1-vast.runpod.net:/runpodfs/networkvolumes/83dob8euon  261G  173G   88G  67% /workspace
+pipeline_timing.log
+s10_compile
+s11_sim
+s12_physics
+s13_usd
+s1_video
+s2_da
+s3_ground
+s4_frame
+s5_scene
+s6_upsample
+s7_mesh
+s8_pose
+streaming_resource_report.json
+2026-12-24 02:57:15 | stage=1b | status=completed | elapsed_s=221.823951 | elapsed=3m 41.82s | Process raw video
+2026-12-24 03:02:24 | stage=1b | status=completed | elapsed_s=216.462227 | elapsed=3m 36.46s | Process raw video
+2026-12-24 03:04:09 | stage=2 | status=completed | elapsed_s=104.886898 | elapsed=1m 44.89s | Run depth backend
+2026-12-24 03:06:15 | stage=3 | status=completed | elapsed_s=125.476892 | elapsed=2m 5.48s | Segment ground plane
+2026-12-24 03:06:41 | stage=4 | status=completed | elapsed_s=25.836912 | elapsed=25.84s | Unify world frame
+2026-12-24 03:08:36 | stage=5 | status=completed | elapsed_s=0.000000 | elapsed=0.00s | Streaming stage 5 cumulative runtime across 0 call(s)
+2026-12-24 03:08:36 | stage=6 | status=completed | elapsed_s=0.000000 | elapsed=0.00s | Streaming stage 6 cumulative runtime across 0 call(s)
+2026-12-24 03:08:36 | stage=7 | status=completed | elapsed_s=0.000000 | elapsed=0.00s | Streaming stage 7 cumulative runtime across 0 call(s)
+2026-12-24 03:08:36 | stage=8 | status=completed | elapsed_s=0.000000 | elapsed=0.00s | Streaming stage 8 cumulative runtime across 0 call(s)
+2026-12-24 03:08:37 | stage=58_WALL | status=completed | elapsed_s=93.330598 | elapsed=1m 33.33s | Streaming stages 5->8 wall time
+2026-12-24 03:14:58 | stage=1b | status=completed | elapsed_s=205.306779 | elapsed=3m 25.31s | Process raw video
+2026-12-24 03:15:46 | stage=2 | status=completed | elapsed_s=47.099759 | elapsed=47.10s | Run depth backend
+2026-12-24 03:17:38 | stage=3 | status=completed | elapsed_s=112.048356 | elapsed=1m 52.05s | Segment ground plane
+2026-12-24 03:18:03 | stage=4 | status=completed | elapsed_s=25.625356 | elapsed=25.63s | Unify world frame
+2026-12-24 03:19:34 | stage=5 | status=completed | elapsed_s=0.000000 | elapsed=0.00s | Streaming stage 5 cumulative runtime across 0 call(s)
+2026-12-24 03:19:34 | stage=6 | status=completed | elapsed_s=0.000000 | elapsed=0.00s | Streaming stage 6 cumulative runtime across 0 call(s)
+2026-12-24 03:19:34 | stage=7 | status=completed | elapsed_s=0.000000 | elapsed=0.00s | Streaming stage 7 cumulative runtime across 0 call(s)
+2026-12-24 03:19:34 | stage=8 | status=completed | elapsed_s=0.000000 | elapsed=0.00s | Streaming stage 8 cumulative runtime across 0 call(s)
+2026-12-24 03:19:34 | stage=58_WALL | status=completed | elapsed_s=69.169565 | elapsed=1m 9.17s | Streaming stages 5->8 wall time
+2026-12-24 03:30:02 | stage=5 | status=completed | elapsed_s=0.000000 | elapsed=0.00s | Streaming stage 5 cumulative runtime across 0 call(s)
+2026-12-24 03:30:02 | stage=6 | status=completed | elapsed_s=0.000000 | elapsed=0.00s | Streaming stage 6 cumulative runtime across 0 call(s)
+2026-12-24 03:30:02 | stage=7 | status=completed | elapsed_s=0.000000 | elapsed=0.00s | Streaming stage 7 cumulative runtime across 0 call(s)
+2026-12-24 03:30:02 | stage=8 | status=completed | elapsed_s=0.000000 | elapsed=0.00s | Streaming stage 8 cumulative runtime across 0 call(s)
+2026-12-24 03:30:02 | stage=58_WALL | status=completed | elapsed_s=573.827913 | elapsed=9m 33.83s | Streaming stages 5->8 wall time
+2026-12-24 03:43:04 | stage=5 | status=completed | elapsed_s=0.000000 | elapsed=0.00s | Streaming stage 5 cumulative runtime across 0 call(s)
+2026-12-24 03:43:04 | stage=6 | status=completed | elapsed_s=0.000000 | elapsed=0.00s | Streaming stage 6 cumulative runtime across 0 call(s)
+2026-12-24 03:43:04 | stage=7 | status=completed | elapsed_s=0.000000 | elapsed=0.00s | Streaming stage 7 cumulative runtime across 0 call(s)
+2026-12-24 03:43:04 | stage=8 | status=completed | elapsed_s=0.000000 | elapsed=0.00s | Streaming stage 8 cumulative runtime across 0 call(s)
+2026-12-24 03:43:04 | stage=58_WALL | status=completed | elapsed_s=588.981646 | elapsed=9m 48.98s | Streaming stages 5->8 wall time
+2026-12-24 05:18:23 | stage=5 | status=completed | elapsed_s=296.852434 | elapsed=4m 56.85s | Streaming stage 5 cumulative runtime across 1 call(s)
+2026-12-24 05:18:23 | stage=6 | status=completed | elapsed_s=789.954501 | elapsed=13m 9.95s | Streaming stage 6 cumulative runtime across 5 call(s)
+2026-12-24 05:18:23 | stage=7 | status=completed | elapsed_s=1627.509316 | elapsed=27m 7.51s | Streaming stage 7 cumulative runtime across 5 call(s)
+2026-12-24 05:18:23 | stage=8 | status=completed | elapsed_s=813.156096 | elapsed=13m 33.16s | Streaming stage 8 cumulative runtime across 5 call(s)
+2026-12-24 05:18:23 | stage=58_WALL | status=completed | elapsed_s=2169.745779 | elapsed=36m 9.75s | Streaming stages 5->8 wall time
+2026-12-24 05:18:24 | stage=58 | status=completed | elapsed_s=2219.551907 | elapsed=36m 59.55s | Streaming stages 5->8
+2026-12-24 05:18:50 | stage=10 | status=completed | elapsed_s=25.435410 | elapsed=25.44s | Compile scene
+2026-12-24 05:23:42 | stage=11 | status=completed | elapsed_s=292.790901 | elapsed=4m 52.79s | Make sim-ready objects
+2026-12-24 05:24:12 | stage=12 | status=completed | elapsed_s=29.196203 | elapsed=29.20s | Stabilize physics

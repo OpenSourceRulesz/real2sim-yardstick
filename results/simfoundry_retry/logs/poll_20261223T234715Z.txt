@@ -1,0 +1,95 @@
+Wed Dec 23 23:47:17 UTC 2026
+---TAIL---
+    if self.is_locked:
+       ^^^^^^^^^^^^^^
+  File "/workspace/miniforge3/envs/simfoundry/lib/python3.11/site-packages/filelock/_api.py", line 190, in is_locked
+    return self._context.lock_file_fd is not None
+           ^^^^^^^^^^^^^
+AttributeError: 'UnixFileLock' object has no attribute '_context'
+Exception ignored in: <function BaseFileLock.__del__ at 0x766c90f73a60>
+Traceback (most recent call last):
+  File "/workspace/miniforge3/envs/simfoundry/lib/python3.11/site-packages/filelock/_api.py", line 317, in __del__
+    self.release(force=True)
+  File "/workspace/miniforge3/envs/simfoundry/lib/python3.11/site-packages/filelock/_api.py", line 280, in release
+    if self.is_locked:
+       ^^^^^^^^^^^^^^
+  File "/workspace/miniforge3/envs/simfoundry/lib/python3.11/site-packages/filelock/_api.py", line 190, in is_locked
+    return self._context.lock_file_fd is not None
+           ^^^^^^^^^^^^^
+AttributeError: 'UnixFileLock' object has no attribute '_context'
+[32m✓ Downloaded[0m
+  path: /workspace/SimFoundry/deps/void-model/void_pass1.safetensors
+Downloading VOID Pass 2 transformer...
+Exception ignored in: <function BaseFileLock.__del__ at 0x703dea4e7a60>
+Traceback (most recent call last):
+  File "/workspace/miniforge3/envs/simfoundry/lib/python3.11/site-packages/filelock/_api.py", line 317, in __del__
+    self.release(force=True)
+  File "/workspace/miniforge3/envs/simfoundry/lib/python3.11/site-packages/filelock/_api.py", line 280, in release
+    if self.is_locked:
+       ^^^^^^^^^^^^^^
+  File "/workspace/miniforge3/envs/simfoundry/lib/python3.11/site-packages/filelock/_api.py", line 190, in is_locked
+    return self._context.lock_file_fd is not None
+           ^^^^^^^^^^^^^
+AttributeError: 'UnixFileLock' object has no attribute '_context'
+Exception ignored in: <function BaseFileLock.__del__ at 0x703dea4e7a60>
+Traceback (most recent call last):
+  File "/workspace/miniforge3/envs/simfoundry/lib/python3.11/site-packages/filelock/_api.py", line 317, in __del__
+    self.release(force=True)
+  File "/workspace/miniforge3/envs/simfoundry/lib/python3.11/site-packages/filelock/_api.py", line 280, in release
+    if self.is_locked:
+       ^^^^^^^^^^^^^^
+  File "/workspace/miniforge3/envs/simfoundry/lib/python3.11/site-packages/filelock/_api.py", line 190, in is_locked
+    return self._context.lock_file_fd is not None
+           ^^^^^^^^^^^^^
+AttributeError: 'UnixFileLock' object has no attribute '_context'
+[32m✓ Downloaded[0m
+  path: /workspace/SimFoundry/deps/void-model/void_pass2.safetensors
+
+=== Checkpoint download summary ===
+Downloaded (9):
+  - FoundationStereo checkpoint
+  - FoundationPose Refiner checkpoint
+  - FoundationPose Scorer checkpoint
+  - SAM2.1 checkpoint
+  - DepthPro checkpoint
+  - RealESRGAN_x4plus checkpoint
+  - CogVideoX-Fun-V1.5-5b-InP (VOID base model)
+  - VOID Pass 1 transformer
+  - VOID Pass 2 transformer
+All checkpoints accounted for.
+2026-12-23T23:44:38Z CHECKPOINTS_EXIT=0
+2026-12-23T23:44:38Z INSTALL_DONE
+ca-mtl-1-vast.runpod.net:/runpodfs/networkvolumes/83dob8euon  261G   77G  185G  30% /workspace
+---DF---
+ca-mtl-1-vast.runpod.net:/runpodfs/networkvolumes/83dob8euon  261G   87G  175G  34% /workspace
+simfoundry
+AttributeError: 'UnixFileLock' object has no attribute '_context'
+AttributeError: 'UnixFileLock' object has no attribute '_context'
+AttributeError: 'UnixFileLock' object has no attribute '_context'
+AttributeError: 'UnixFileLock' object has no attribute '_context'
+AttributeError: 'UnixFileLock' object has no attribute '_context'
+AttributeError: 'UnixFileLock' object has no attribute '_context'
+AttributeError: 'UnixFileLock' object has no attribute '_context'
+AttributeError: 'UnixFileLock' object has no attribute '_context'
+AttributeError: 'UnixFileLock' object has no attribute '_context'
+AttributeError: 'UnixFileLock' object has no attribute '_context'
+AttributeError: 'UnixFileLock' object has no attribute '_context'
+AttributeError: 'UnixFileLock' object has no attribute '_context'
+AttributeError: 'UnixFileLock' object has no attribute '_context'
+AttributeError: 'UnixFileLock' object has no attribute '_context'
+AttributeError: 'UnixFileLock' object has no attribute '_context'
+AttributeError: 'UnixFileLock' object has no attribute '_context'
+AttributeError: 'UnixFileLock' object has no attribute '_context'
+AttributeError: 'UnixFileLock' object has no attribute '_context'
+AttributeError: 'UnixFileLock' object has no attribute '_context'
+AttributeError: 'UnixFileLock' object has no attribute '_context'
+AttributeError: 'UnixFileLock' object has no attribute '_context'
+AttributeError: 'UnixFileLock' object has no attribute '_context'
+AttributeError: 'UnixFileLock' object has no attribute '_context'
+AttributeError: 'UnixFileLock' object has no attribute '_context'
+AttributeError: 'UnixFileLock' object has no attribute '_context'
+AttributeError: 'UnixFileLock' object has no attribute '_context'
+AttributeError: 'UnixFileLock' object has no attribute '_context'
+AttributeError: 'UnixFileLock' object has no attribute '_context'
+2026-12-23T23:44:38Z CHECKPOINTS_EXIT=0
+2026-12-23T23:44:38Z INSTALL_DONE

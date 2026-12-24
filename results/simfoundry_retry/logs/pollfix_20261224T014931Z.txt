@@ -1,0 +1,51 @@
+Thu Dec 24 01:49:33 UTC 2026
+root        8035  0.0  0.0   4752  1992 ?        S    Dec23   0:00 bash /workspace/fix_install.sh
+root        9358  0.0  0.0   4884  2120 ?        S    Dec23   0:00 bash scripts/installation/install_everything.sh --only hunyuan any6d da3
+root       12913  0.0  0.0   5016  2308 ?        S    01:26   0:00 bash /workspace/SimFoundry/scripts/installation/install_da3.sh --project-root /workspace/SimFoundry --env-name da3 --default
+---TAIL---
+      0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+  ptxas info    : Used 29 registers, used 0 barriers, 385 bytes cmem[0]
+  ptxas info    : Compile time = 65.338 ms
+  ptxas info    : Compiling entry function '_ZN56_GLOBAL__N__1b6edf62_17_sparseNM_dense_cu_188bc1c4_1411121sparseNM_dense_kernelILi2ELi4EN7cutlass10bfloat16_tEZNS_14sparseNM_denseILb1EEEN2at6TensorES5_NSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEEllEUlT_E_EEvPKT1_lPSE_lT2_' for 'sm_86'
+  ptxas info    : Function properties for _ZN56_GLOBAL__N__1b6edf62_17_sparseNM_dense_cu_188bc1c4_1411121sparseNM_dense_kernelILi2ELi4EN7cutlass10bfloat16_tEZNS_14sparseNM_denseILb1EEEN2at6TensorES5_NSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEEllEUlT_E_EEvPKT1_lPSE_lT2_
+      0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+  ptxas info    : Used 32 registers, used 0 barriers, 385 bytes cmem[0]
+  ptxas info    : Compile time = 61.662 ms
+  ptxas info    : Compiling entry function '_ZN56_GLOBAL__N__1b6edf62_17_sparseNM_dense_cu_188bc1c4_1411121sparseNM_dense_kernelILi2ELi8EN7cutlass10bfloat16_tEZNS_14sparseNM_denseILb1EEEN2at6TensorES5_NSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEEllEUlT_E0_EEvPKT1_lPSE_lT2_' for 'sm_86'
+  ptxas info    : Function properties for _ZN56_GLOBAL__N__1b6edf62_17_sparseNM_dense_cu_188bc1c4_1411121sparseNM_dense_kernelILi2ELi8EN7cutlass10bfloat16_tEZNS_14sparseNM_denseILb1EEEN2at6TensorES5_NSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEEllEUlT_E0_EEvPKT1_lPSE_lT2_
+      0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+  ptxas info    : Used 36 registers, used 0 barriers, 385 bytes cmem[0]
+  ptxas info    : Compile time = 74.125 ms
+  ptxas info    : Compiling entry function '_ZN56_GLOBAL__N__1b6edf62_17_sparseNM_dense_cu_188bc1c4_1411121sparseNM_dense_kernelILi2ELi8EN7cutlass10bfloat16_tEZNS_14sparseNM_denseILb1EEEN2at6TensorES5_NSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEEllEUlT_E_EEvPKT1_lPSE_lT2_' for 'sm_86'
+  ptxas info    : Function properties for _ZN56_GLOBAL__N__1b6edf62_17_sparseNM_dense_cu_188bc1c4_1411121sparseNM_dense_kernelILi2ELi8EN7cutlass10bfloat16_tEZNS_14sparseNM_denseILb1EEEN2at6TensorES5_NSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEEllEUlT_E_EEvPKT1_lPSE_lT2_
+      0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+  ptxas info    : Used 38 registers, used 0 barriers, 385 bytes cmem[0]
+  ptxas info    : Compile time = 73.166 ms
+  ptxas info    : Compiling entry function '_ZN56_GLOBAL__N__1b6edf62_17_sparseNM_dense_cu_188bc1c4_1411121sparseNM_dense_kernelILi2ELi4EN7cutlass10bfloat16_tEZNS_14sparseNM_denseILb0EEEN2at6TensorES5_NSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEEllEUlT_E0_EEvPKT1_lPSE_lT2_' for 'sm_86'
+  ptxas info    : Function properties for _ZN56_GLOBAL__N__1b6edf62_17_sparseNM_dense_cu_188bc1c4_1411121sparseNM_dense_kernelILi2ELi4EN7cutlass10bfloat16_tEZNS_14sparseNM_denseILb0EEEN2at6TensorES5_NSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEEllEUlT_E0_EEvPKT1_lPSE_lT2_
+      0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+  ptxas info    : Used 29 registers, used 0 barriers, 385 bytes cmem[0]
+  ptxas info    : Compile time = 62.997 ms
+  ptxas info    : Compiling entry function '_ZN56_GLOBAL__N__1b6edf62_17_sparseNM_dense_cu_188bc1c4_1411121sparseNM_dense_kernelILi2ELi4EN7cutlass10bfloat16_tEZNS_14sparseNM_denseILb0EEEN2at6TensorES5_NSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEEllEUlT_E_EEvPKT1_lPSE_lT2_' for 'sm_86'
+  ptxas info    : Function properties for _ZN56_GLOBAL__N__1b6edf62_17_sparseNM_dense_cu_188bc1c4_1411121sparseNM_dense_kernelILi2ELi4EN7cutlass10bfloat16_tEZNS_14sparseNM_denseILb0EEEN2at6TensorES5_NSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEEllEUlT_E_EEvPKT1_lPSE_lT2_
+      0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+  ptxas info    : Used 32 registers, used 0 barriers, 385 bytes cmem[0]
+  ptxas info    : Compile time = 63.254 ms
+  ptxas info    : Compiling entry function '_ZN56_GLOBAL__N__1b6edf62_17_sparseNM_dense_cu_188bc1c4_1411121sparseNM_dense_kernelILi2ELi8EN7cutlass10bfloat16_tEZNS_14sparseNM_denseILb0EEEN2at6TensorES5_NSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEEllEUlT_E0_EEvPKT1_lPSE_lT2_' for 'sm_86'
+  ptxas info    : Function properties for _ZN56_GLOBAL__N__1b6edf62_17_sparseNM_dense_cu_188bc1c4_1411121sparseNM_dense_kernelILi2ELi8EN7cutlass10bfloat16_tEZNS_14sparseNM_denseILb0EEEN2at6TensorES5_NSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEEllEUlT_E0_EEvPKT1_lPSE_lT2_
+      0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+  ptxas info    : Used 36 registers, used 0 barriers, 385 bytes cmem[0]
+  ptxas info    : Compile time = 75.142 ms
+  ptxas info    : Compiling entry function '_ZN56_GLOBAL__N__1b6edf62_17_sparseNM_dense_cu_188bc1c4_1411121sparseNM_dense_kernelILi2ELi8EN7cutlass10bfloat16_tEZNS_14sparseNM_denseILb0EEEN2at6TensorES5_NSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEEllEUlT_E_EEvPKT1_lPSE_lT2_' for 'sm_86'
+  ptxas info    : Function properties for _ZN56_GLOBAL__N__1b6edf62_17_sparseNM_dense_cu_188bc1c4_1411121sparseNM_dense_kernelILi2ELi8EN7cutlass10bfloat16_tEZNS_14sparseNM_denseILb0EEEN2at6TensorES5_NSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEEllEUlT_E_EEvPKT1_lPSE_lT2_
+      0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+  ptxas info    : Used 38 registers, used 0 barriers, 385 bytes cmem[0]
+  ptxas info    : Compile time = 75.576 ms
+  /workspace/miniforge3/envs/da3/bin/nvcc -I/tmp/pip-install-dyiefv9j/xformers_5e842dd456e04df786935b096cd0c0a2/xformers/csrc -I/tmp/pip-install-dyiefv9j/xformers_5e842dd456e04df786935b096cd0c0a2/third_party/sputnik -I/tmp/pip-install-dyiefv9j/xformers_5e842dd456e04df786935b096cd0c0a2/third_party/cutlass/include -I/tmp/pip-install-dyiefv9j/xformers_5e842dd456e04df786935b096cd0c0a2/third_party/cutlass/tools/util/include -I/tmp/pip-install-dyiefv9j/xformers_5e842dd456e04df786935b096cd0c0a2/third_party/cutlass/examples -I/workspace/miniforge3/envs/da3/lib/python3.11/site-packages/torch/include -I/workspace/miniforge3/envs/da3/lib/python3.11/site-packages/torch/include/torch/csrc/api/include -I/workspace/miniforge3/envs/da3/include -I/workspace/miniforge3/envs/da3/include/python3.11 -c xformers/csrc/swiglu/cuda/dual_gemm_silu_identity_mul.cu -o build/temp.linux-x86_64-cpython-311/xformers/csrc/swiglu/cuda/dual_gemm_silu_identity_mul.o -D__CUDA_NO_HALF_OPERATORS__ -D__CUDA_NO_HALF_CONVERSIONS__ -D__CUDA_NO_BFLOAT16_CONVERSIONS__ -D__CUDA_NO_HALF2_OPERATORS__ --expt-relaxed-constexpr --compiler-options '-fPIC' -DHAS_PYTORCH --use_fast_math -U__CUDA_NO_HALF_OPERATORS__ -U__CUDA_NO_HALF_CONVERSIONS__ --extended-lambda -D_ENABLE_EXTENDED_ALIGNED_STORAGE -std=c++17 --generate-line-info -DNDEBUG --threads 4 --ptxas-options=-v --ptxas-options=-O2 --ptxas-options=-allow-expensive-optimizations=true -DTORCH_API_INCLUDE_EXTENSION_H -DPYBIND11_COMPILER_TYPE=\"_gcc\" -DPYBIND11_STDLIB=\"_libstdcpp\" -DPYBIND11_BUILD_ABI=\"_cxxabi1016\" -DTORCH_EXTENSION_NAME=_C -D_GLIBCXX_USE_CXX11_ABI=1 -gencode=arch=compute_86,code=sm_86 -ccbin /workspace/miniforge3/envs/da3/bin/x86_64-conda-linux-gnu-cc
+  nvcc warning : incompatible redefinition for option 'compiler-bindir', the last value of this option was used
+---DF---
+ca-mtl-1-vast.runpod.net:/runpodfs/networkvolumes/83dob8euon  261G  128G  133G  50% /workspace
+any6d
+da3
+hunyuan
+simfoundry

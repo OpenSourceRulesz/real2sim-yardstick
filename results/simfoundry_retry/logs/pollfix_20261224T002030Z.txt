@@ -1,0 +1,50 @@
+Thu Dec 24 00:20:32 UTC 2026
+root        8035  0.0  0.0   4752  1992 ?        S    Dec23   0:00 bash /workspace/fix_install.sh
+root        9358  0.0  0.0   4884  2120 ?        S    Dec23   0:00 bash scripts/installation/install_everything.sh --only hunyuan any6d da3
+root       10327  0.0  0.0   5144  2356 ?        S    00:15   0:00 bash /workspace/SimFoundry/scripts/installation/install_any6d.sh --project-root /workspace/SimFoundry --env-name any6d --default
+---TAIL---
+Linking tk-8.6.13-noxft_h1df4ec4_4
+Linking readline-8.3-h45f7bd0_2
+Linking tzdata-2026e-h5d301ff_0
+Linking ca-certificates-2026.11.20-hbd8a1cb_0
+Linking openssl-3.6.5-h781a0a9_0
+Linking python-3.10.22-h267e890_0_cpython
+Linking packaging-26.4-pyhc364b38_0
+Linking setuptools-84.0.0-pyh332efcf_0
+Linking wheel-0.48.0-pyhd8ed1ab_0
+Linking pip-25.2-pyh8b19718_0
+
+Transaction finished
+
+
+To activate this environment, use:
+
+    mamba activate any6d
+
+Or to execute a single command in this environment, use:
+
+    mamba run -n any6d mycommand
+
+nvcc was not found at /usr/local/cuda-12.8/bin/nvcc; installing CUDA toolkit 12.8 into any6d
+warning  libmamba Security Warning: This transaction includes executing package scripts (pre/post-link/unlink) if present. These scripts can contain arbitrary code. Please ensure you trust the package sources.
+warning  libmamba Executing post-link script for package 'cuda-version'.
+warning  libmamba [cuda-sanitizer-api-12.8.93-0] The following files were already present in the environment:
+    - LICENSE
+warning  libmamba [cuda-cuxxfilt-12.8.90-0] The following files were already present in the environment:
+    - LICENSE
+warning  libmamba [cuda-nvprune-12.8.90-0] The following files were already present in the environment:
+    - LICENSE
+warning  libmamba [cuda-cuobjdump-12.8.90-0] The following files were already present in the environment:
+    - LICENSE
+warning  libmamba [cuda-nvprof-12.8.90-0] The following files were already present in the environment:
+    - LICENSE
+warning  libmamba [cuda-nvvp-12.8.93-0] The following files were already present in the environment:
+    - LICENSE
+Using CUDA_HOME=/workspace/miniforge3/envs/any6d
+Auto-detecting GPU compute capabilities...
+Auto-detected TORCH_CUDA_ARCH_LIST: 8.6
+---DF---
+ca-mtl-1-vast.runpod.net:/runpodfs/networkvolumes/83dob8euon  261G  110G  152G  43% /workspace
+any6d
+hunyuan
+simfoundry

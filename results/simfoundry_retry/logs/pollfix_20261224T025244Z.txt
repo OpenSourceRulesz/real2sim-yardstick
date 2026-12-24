@@ -1,0 +1,48 @@
+Thu Dec 24 02:52:47 UTC 2026
+---TAIL---
+warning  libmamba Security Warning: This transaction includes executing package scripts (pre/post-link/unlink) if present. These scripts can contain arbitrary code. Please ensure you trust the package sources.
+
+Transaction starting
+Unlinking _openmp_mutex-4.5-20_gnu
+Linking python_abi-3.11-9_cp311
+Linking llvm-openmp-23.1.7-h7148c6a_0
+Linking libgfortran5-16.2.0-h6b99dfc_10
+Linking libhwloc-2.15.0-default_hd7c4d0c_1001
+Linking _openmp_mutex-4.5-8_kmp_llvm
+Linking libgfortran-16.2.0-h69a702a_10
+Linking tbb-2021.13.0-haa8c3ee_11
+Linking libopenblas-0.3.34-pthreads_hf13c14d_2
+Linking mkl-2023.0.0-h84fe81f_26648
+Linking libblas-3.11.0-12_h4a7cf45_openblas
+Linking liblapack-3.11.0-12_h47877c9_openblas
+Linking libcblas-3.11.0-12_h0358290_openblas
+Linking libfaiss-1.12.0-ha3bacd1_0_cuda12.4.0
+Linking faiss-gpu-1.12.0-py3.11_ha3bacd1_0_cuda12.4.0
+
+Transaction finished
+
+Validated FAISS GPU in da3: version=1.12.0, gpus=1, file=/workspace/miniforge3/envs/da3/lib/python3.11/site-packages/faiss/__init__.py
+Completed installation of Depth Anything 3 environment: da3
+
+============================================================
+install_everything.sh: DONE
+  Verify:  mamba env list
+
+  Checkpoints were NOT downloaded (opt-in via --checkpoints). Next steps:
+    1) bash scripts/installation/login_services.sh       # huggingface-cli login (gated VOID weights)
+    2) bash scripts/installation/download_checkpoints.sh # download model checkpoints
+  Then run the pipeline: see README.md and INSTALL.md
+============================================================
+2026-12-24T02:50:08Z REMAINING_ENVS_EXIT=0
+any6d
+da3
+hunyuan
+simfoundry
+ca-mtl-1-vast.runpod.net:/runpodfs/networkvolumes/83dob8euon  261G  131G  130G  51% /workspace
+2026-12-24T02:50:08Z FIX_INSTALL_DONE rc=0
+---DF---
+ca-mtl-1-vast.runpod.net:/runpodfs/networkvolumes/83dob8euon  261G  131G  130G  51% /workspace
+any6d
+da3
+hunyuan
+simfoundry

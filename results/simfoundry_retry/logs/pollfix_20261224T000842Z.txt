@@ -1,0 +1,49 @@
+Thu Dec 24 00:08:44 UTC 2026
+root        8035  0.0  0.0   4752  1992 ?        S    Dec23   0:00 bash /workspace/fix_install.sh
+root        9358  0.0  0.0   4884  2120 ?        S    Dec23   0:00 bash scripts/installation/install_everything.sh --only hunyuan any6d da3
+root        9371  0.0  0.0   5668  2888 ?        S    Dec23   0:00 bash /workspace/SimFoundry/scripts/installation/install_hunyuan.sh --project-root /workspace/SimFoundry --env-name hunyuan --default
+---TAIL---
+  Updating specs:
+
+   - gcc=13
+   - gxx=13
+
+
+  Package            Version  Build        Channel           Size
+───────────────────────────────────────────────────────────────────
+  Install:
+───────────────────────────────────────────────────────────────────
+
+  + conda-gcc-specs   13.4.0  h109b0d3_20  conda-forge     Cached
+  + gcc               13.4.0  hc6a0c74_20  conda-forge     Cached
+  + gxx               13.4.0  h7467c50_7   conda-forge     Cached
+
+  Summary:
+
+  Install: 3 packages
+
+  Total download: 0 B
+
+───────────────────────────────────────────────────────────────────
+
+
+warning  libmamba Security Warning: This transaction includes executing package scripts (pre/post-link/unlink) if present. These scripts can contain arbitrary code. Please ensure you trust the package sources.
+
+Transaction starting
+Linking conda-gcc-specs-13.4.0-h109b0d3_20
+Linking gcc-13.4.0-hc6a0c74_20
+Linking gxx-13.4.0-h7467c50_7
+
+Transaction finished
+
+Installed gcc for hunyuan
+Obtaining file:///workspace/SimFoundry/deps/Hunyuan3D-2.1/hy3dpaint/custom_rasterizer
+  Preparing metadata (setup.py): started
+  Preparing metadata (setup.py): finished with status 'done'
+Installing collected packages: custom_rasterizer
+  DEPRECATION: Legacy editable install of custom_rasterizer==0.1 from file:///workspace/SimFoundry/deps/Hunyuan3D-2.1/hy3dpaint/custom_rasterizer (setup.py develop) is deprecated. pip 25.3 will enforce this behaviour change. A possible replacement is to add a pyproject.toml or enable --use-pep517, and use setuptools >= 64. If the resulting installation is not behaving as expected, try using --config-settings editable_mode=compat. Please consult the setuptools documentation for more information. Discussion can be found at https://github.com/pypa/pip/issues/11457
+  Running setup.py develop for custom_rasterizer
+---DF---
+ca-mtl-1-vast.runpod.net:/runpodfs/networkvolumes/83dob8euon  261G  105G  157G  40% /workspace
+hunyuan
+simfoundry

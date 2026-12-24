@@ -1,0 +1,81 @@
+Thu Dec 24 03:07:05 UTC 2026
+root       17725  0.0  0.0   4752  1924 ?        S    02:58   0:00 bash /workspace/run_pipeline.sh
+root       17733  0.0  0.0 152872 11484 ?        Sl   02:58   0:00 mamba run -n simfoundry python scripts/pipeline/A_reconstruction/run_reconstruction.py --input-mode video --exec-mode mamba --python-bin python --env-simfoundry simfoundry --env-nerfstudio nerfstudio_simfoundry --env-da3 da3 --env-mesh hunyuan --env-b1k simfoundry --stream-5-8 --stream-start-stage 5 --stream-end-stage 8 root_dir=/workspace/SimFoundry/Data scene_name=desk_yardstick_retry s1_video.video_fpath=/workspace/input/desk_yardstick_retry.mp4 -- s3_ground.detection_model=gemini-3.5-flash s3_ground.frame_selection.vlm_model=gemini-3.5-flash s5_scene.detection_model=gemini-3.5-flash s8_pose.front_pick_model=gemini-3.5-flash s11_sim.vlm_model=gemini-3.5-flash s7_mesh.low_vram=false
+root       17738  0.0  0.0  34776 21580 ?        S    02:58   0:00 python scripts/pipeline/A_reconstruction/run_reconstruction.py --input-mode video --exec-mode mamba --python-bin python --env-simfoundry simfoundry --env-nerfstudio nerfstudio_simfoundry --env-da3 da3 --env-mesh hunyuan --env-b1k simfoundry --stream-5-8 --stream-start-stage 5 --stream-end-stage 8 root_dir=/workspace/SimFoundry/Data scene_name=desk_yardstick_retry s1_video.video_fpath=/workspace/input/desk_yardstick_retry.mp4 -- s3_ground.detection_model=gemini-3.5-flash s3_ground.frame_selection.vlm_model=gemini-3.5-flash s5_scene.detection_model=gemini-3.5-flash s8_pose.front_pick_model=gemini-3.5-flash s11_sim.vlm_model=gemini-3.5-flash s7_mesh.low_vram=false
+root       19473  0.0  0.0 152884 11564 ?        Sl   03:06   0:00 mamba run -n simfoundry python scripts/pipeline/A_reconstruction/stages/58_stream_subsequence.py root_dir=/workspace/SimFoundry/Data scene_name=desk_yardstick_retry s1_video.video_fpath=/workspace/input/desk_yardstick_retry.mp4 s3_ground.detection_model=gemini-3.5-flash s3_ground.frame_selection.vlm_model=gemini-3.5-flash s5_scene.detection_model=gemini-3.5-flash s8_pose.front_pick_model=gemini-3.5-flash s11_sim.vlm_model=gemini-3.5-flash s7_mesh.low_vram=false stream_subseq.start_stage=5 stream_subseq.end_stage=8 stream_subseq.s5_cmd="mamba run -n simfoundry python scripts/pipeline/A_reconstruction/stages/5_decompose_scene.py root_dir=/workspace/SimFoundry/Data scene_name=desk_yardstick_retry s1_video.video_fpath=/workspace/input/desk_yardstick_retry.mp4 s3_ground.detection_model=gemini-3.5-flash s3_ground.frame_selection.vlm_model=gemini-3.5-flash s5_scene.detection_model=gemini-3.5-flash s8_pose.front_pick_model=gemini-3.5-flash s11_sim.vlm_model=gemini-3.5-flash s7_mesh.low_vram=false" stream_subseq.s6_cmd="mamba run -n simfoundry python scripts/pipeline/A_reconstruction/stages/6_upsample_object_images.py root_dir=/workspace/SimFoundry/Data scene_name=desk_yardstick_retry s1_video.video_fpath=/workspace/input/desk_yardstick_retry.mp4 s3_ground.detection_model=gemini-3.5-flash s3_ground.frame_selection.vlm_model=gemini-3.5-flash s5_scene.detection_model=gemini-3.5-flash s8_pose.front_pick_model=gemini-3.5-flash s11_sim.vlm_model=gemini-3.5-flash s7_mesh.low_vram=false" stream_subseq.s7_cmd="mamba run -n hunyuan python scripts/pipeline/A_reconstruction/stages/7_generate_object_meshes.py root_dir=/workspace/SimFoundry/Data scene_name=desk_yardstick_retry s1_video.video_fpath=/workspace/input/desk_yardstick_retry.mp4 s3_ground.detection_model=gemini-3.5-flash s3_ground.frame_selection.vlm_model=gemini-3.5-flash s5_scene.detection_model=gemini-3.5-flash s8_pose.front_pick_model=gemini-3.5-flash s11_sim.vlm_model=gemini-3.5-flash s7_mesh.low_vram=false" stream_subseq.s8_cmd="mamba run -n simfoundry python scripts/pipeline/A_reconstruction/stages/8_match_object_poses.py root_dir=/workspace/SimFoundry/Data scene_name=desk_yardstick_retry s1_video.video_fpath=/workspace/input/desk_yardstick_retry.mp4 s3_ground.detection_model=gemini-3.5-flash s3_ground.frame_selection.vlm_model=gemini-3.5-flash s5_scene.detection_model=gemini-3.5-flash s8_pose.front_pick_model=gemini-3.5-flash s11_sim.vlm_model=gemini-3.5-flash s7_mesh.low_vram=false"
+root       19475 54.1  0.1 15814072 770576 ?     Sl   03:06   0:13 python scripts/pipeline/A_reconstruction/stages/58_stream_subsequence.py root_dir=/workspace/SimFoundry/Data scene_name=desk_yardstick_retry s1_video.video_fpath=/workspace/input/desk_yardstick_retry.mp4 s3_ground.detection_model=gemini-3.5-flash s3_ground.frame_selection.vlm_model=gemini-3.5-flash s5_scene.detection_model=gemini-3.5-flash s8_pose.front_pick_model=gemini-3.5-flash s11_sim.vlm_model=gemini-3.5-flash s7_mesh.low_vram=false stream_subseq.start_stage=5 stream_subseq.end_stage=8 stream_subseq.s5_cmd="mamba run -n simfoundry python scripts/pipeline/A_reconstruction/stages/5_decompose_scene.py root_dir=/workspace/SimFoundry/Data scene_name=desk_yardstick_retry s1_video.video_fpath=/workspace/input/desk_yardstick_retry.mp4 s3_ground.detection_model=gemini-3.5-flash s3_ground.frame_selection.vlm_model=gemini-3.5-flash s5_scene.detection_model=gemini-3.5-flash s8_pose.front_pick_model=gemini-3.5-flash s11_sim.vlm_model=gemini-3.5-flash s7_mesh.low_vram=false" stream_subseq.s6_cmd="mamba run -n simfoundry python scripts/pipeline/A_reconstruction/stages/6_upsample_object_images.py root_dir=/workspace/SimFoundry/Data scene_name=desk_yardstick_retry s1_video.video_fpath=/workspace/input/desk_yardstick_retry.mp4 s3_ground.detection_model=gemini-3.5-flash s3_ground.frame_selection.vlm_model=gemini-3.5-flash s5_scene.detection_model=gemini-3.5-flash s8_pose.front_pick_model=gemini-3.5-flash s11_sim.vlm_model=gemini-3.5-flash s7_mesh.low_vram=false" stream_subseq.s7_cmd="mamba run -n hunyuan python scripts/pipeline/A_reconstruction/stages/7_generate_object_meshes.py root_dir=/workspace/SimFoundry/Data scene_name=desk_yardstick_retry s1_video.video_fpath=/workspace/input/desk_yardstick_retry.mp4 s3_ground.detection_model=gemini-3.5-flash s3_ground.frame_selection.vlm_model=gemini-3.5-flash s5_scene.detection_model=gemini-3.5-flash s8_pose.front_pick_model=gemini-3.5-flash s11_sim.vlm_model=gemini-3.5-flash s7_mesh.low_vram=false" stream_subseq.s8_cmd="mamba run -n simfoundry python scripts/pipeline/A_reconstruction/stages/8_match_object_poses.py root_dir=/workspace/SimFoundry/Data scene_name=desk_yardstick_retry s1_video.video_fpath=/workspace/input/desk_yardstick_retry.mp4 s3_ground.detection_model=gemini-3.5-flash s3_ground.frame_selection.vlm_model=gemini-3.5-flash s5_scene.detection_model=gemini-3.5-flash s8_pose.front_pick_model=gemini-3.5-flash s11_sim.vlm_model=gemini-3.5-flash s7_mesh.low_vram=false"
+root       19620  1.5  0.0 152860 11540 ?        Sl   03:07   0:00 mamba run -n simfoundry python scripts/pipeline/A_reconstruction/stages/5_decompose_scene.py root_dir=/workspace/SimFoundry/Data scene_name=desk_yardstick_retry s1_video.video_fpath=/workspace/input/desk_yardstick_retry.mp4 s3_ground.detection_model=gemini-3.5-flash s3_ground.frame_selection.vlm_model=gemini-3.5-flash s5_scene.detection_model=gemini-3.5-flash s8_pose.front_pick_model=gemini-3.5-flash s11_sim.vlm_model=gemini-3.5-flash s7_mesh.low_vram=false
+root       19622  135  0.0 6967912 339916 ?      Rl   03:07   0:02 python scripts/pipeline/A_reconstruction/stages/5_decompose_scene.py root_dir=/workspace/SimFoundry/Data scene_name=desk_yardstick_retry s1_video.video_fpath=/workspace/input/desk_yardstick_retry.mp4 s3_ground.detection_model=gemini-3.5-flash s3_ground.frame_selection.vlm_model=gemini-3.5-flash s5_scene.detection_model=gemini-3.5-flash s8_pose.front_pick_model=gemini-3.5-flash s11_sim.vlm_model=gemini-3.5-flash s7_mesh.low_vram=false
+---TAIL---
+[97m[INFO ] Conversion to Prediction Done. Time: 0.022918224334716797 seconds[0m
+[97m[INFO ] Export Results Done. Time: 0.000652313232421875 seconds[0m
+[2026-12-24 03:04:07][2_run_depth.py:40][INFO] - Completed backend=da3 with 15 inputs
+[2026-12-24 03:04:07][2_run_depth.py:41][INFO] - ============================================================
+/workspace/miniforge3/envs/simfoundry/lib/python3.11/site-packages/requests/__init__.py:113: RequestsDependencyWarning: urllib3 (2.8.1) or chardet (7.7.0)/charset_normalizer (3.3.2) doesn't match a supported version!
+  warnings.warn(
+/workspace/miniforge3/envs/simfoundry/lib/python3.11/site-packages/timm/models/layers/__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+Exception ignored in: <function BaseFileLock.__del__ at 0x75836f51d120>
+Traceback (most recent call last):
+  File "/workspace/miniforge3/envs/simfoundry/lib/python3.11/site-packages/filelock/_api.py", line 317, in __del__
+    self.release(force=True)
+  File "/workspace/miniforge3/envs/simfoundry/lib/python3.11/site-packages/filelock/_api.py", line 280, in release
+    if self.is_locked:
+       ^^^^^^^^^^^^^^
+  File "/workspace/miniforge3/envs/simfoundry/lib/python3.11/site-packages/filelock/_api.py", line 190, in is_locked
+    return self._context.lock_file_fd is not None
+           ^^^^^^^^^^^^^
+AttributeError: 'UnixFileLock' object has no attribute '_context'
+Exception ignored in: <function BaseFileLock.__del__ at 0x75836f51d120>
+Traceback (most recent call last):
+  File "/workspace/miniforge3/envs/simfoundry/lib/python3.11/site-packages/filelock/_api.py", line 317, in __del__
+    self.release(force=True)
+  File "/workspace/miniforge3/envs/simfoundry/lib/python3.11/site-packages/filelock/_api.py", line 280, in release
+    if self.is_locked:
+       ^^^^^^^^^^^^^^
+  File "/workspace/miniforge3/envs/simfoundry/lib/python3.11/site-packages/filelock/_api.py", line 190, in is_locked
+    return self._context.lock_file_fd is not None
+           ^^^^^^^^^^^^^
+AttributeError: 'UnixFileLock' object has no attribute '_context'
+Exception ignored in: <function BaseFileLock.__del__ at 0x75836f51d120>
+Traceback (most recent call last):
+  File "/workspace/miniforge3/envs/simfoundry/lib/python3.11/site-packages/filelock/_api.py", line 317, in __del__
+    self.release(force=True)
+  File "/workspace/miniforge3/envs/simfoundry/lib/python3.11/site-packages/filelock/_api.py", line 280, in release
+    if self.is_locked:
+       ^^^^^^^^^^^^^^
+  File "/workspace/miniforge3/envs/simfoundry/lib/python3.11/site-packages/filelock/_api.py", line 190, in is_locked
+    return self._context.lock_file_fd is not None
+           ^^^^^^^^^^^^^
+AttributeError: 'UnixFileLock' object has no attribute '_context'
+Error importing diffusers, due to error: 
+
+Failed to import diffusers.pipelines.flux.pipeline_flux_kontext because of the following error (look up to see its traceback):
+Failed to import diffusers.loaders.ip_adapter because of the following error (look up to see its traceback):
+Requires Flash-Attention version >=2.7.1,<=2.7.4 but got 2.8.3.
+
+[2026-12-24 03:06:11][3_segment_ground_plane.py:202][INFO] - Wrote frame selection to /workspace/SimFoundry/Data/desk_yardstick_retry/s3_ground/frame_selection.json
+[2026-12-24 03:06:11][3_segment_ground_plane.py:219][INFO] - Using Depth Anything output
+Found inverted floor z plane normal, un-inverting so that it points upwards
+Estimated z-direction computed from floor point cloud: [ 0.05463918 -0.56633528 -0.82236179]
+/workspace/miniforge3/envs/simfoundry/lib/python3.11/site-packages/requests/__init__.py:113: RequestsDependencyWarning: urllib3 (2.8.1) or chardet (7.7.0)/charset_normalizer (3.3.2) doesn't match a supported version!
+  warnings.warn(
+[2026-12-24 03:06:38][4_unify_world_frame.py:64][INFO] - Using Depth Anything output
+[2026-12-24 03:06:39][4_unify_world_frame.py:84][INFO] - PCL saved to /workspace/SimFoundry/Data/desk_yardstick_retry/s4_frame
+/workspace/miniforge3/envs/simfoundry/lib/python3.11/site-packages/requests/__init__.py:113: RequestsDependencyWarning: urllib3 (2.8.1) or chardet (7.7.0)/charset_normalizer (3.3.2) doesn't match a supported version!
+  warnings.warn(
+[2026-12-24 03:07:03][58_stream_subsequence.py:211][INFO] - Streaming subsequence: [5, 6, 7, 8]
+[2026-12-24 03:07:03][58_stream_subsequence.py:92][INFO] - Running: mamba run -n simfoundry python scripts/pipeline/A_reconstruction/stages/5_decompose_scene.py root_dir=/workspace/SimFoundry/Data scene_name=desk_yardstick_retry s1_video.video_fpath=/workspace/input/desk_yardstick_retry.mp4 s3_ground.detection_model=gemini-3.5-flash s3_ground.frame_selection.vlm_model=gemini-3.5-flash s5_scene.detection_model=gemini-3.5-flash s8_pose.front_pick_model=gemini-3.5-flash s11_sim.vlm_model=gemini-3.5-flash s7_mesh.low_vram=false
+[2026-12-24 03:07:03][58_stream_subsequence.py:100][INFO] - Stage 5 waited 0.03s for GPU memory budget
+---DF---
+ca-mtl-1-vast.runpod.net:/runpodfs/networkvolumes/83dob8euon  261G  152G  109G  59% /workspace
+pipeline_timing.log
+s1_video
+s2_da
+s3_ground
+s4_frame
+2026-12-24 02:57:15 | stage=1b | status=completed | elapsed_s=221.823951 | elapsed=3m 41.82s | Process raw video
+2026-12-24 03:02:24 | stage=1b | status=completed | elapsed_s=216.462227 | elapsed=3m 36.46s | Process raw video
+2026-12-24 03:04:09 | stage=2 | status=completed | elapsed_s=104.886898 | elapsed=1m 44.89s | Run depth backend
+2026-12-24 03:06:15 | stage=3 | status=completed | elapsed_s=125.476892 | elapsed=2m 5.48s | Segment ground plane
+2026-12-24 03:06:41 | stage=4 | status=completed | elapsed_s=25.836912 | elapsed=25.84s | Unify world frame

@@ -1,0 +1,24 @@
+{
+  "cache_mode": "",
+  "created_at": "2026-12-23 21:40:13",
+  "manifest_signature": "ab376c44c1f490bb0de9170a4531470abecdfd05f0cc00a672c8d1149659fc94",
+  "memory_samples": {
+    "2": {
+      "after_used_gb": 0.0,
+      "before_used_gb": 0.0
+    },
+    "3": {
+      "after_used_gb": 0.0,
+      "before_used_gb": 0.0
+    }
+  },
+  "model_cache_dir": "",
+  "scene_dir": "/workspace/SimFoundry/Data/desk_yardstick",
+  "stage_durations_s": {
+    "2": 46.964091748930514,
+    "3": 54.39282163907774
+  },
+  "streaming_resource_report": null,
+  "test_mode": "",
+  "wall_time_s": 101.46132758585736
+}
