@@ -183,3 +183,20 @@ install_started pod=q7gg62uvglkmb5 volume=83dob8euon
 2026-12-24T15:08:01Z poll_stage14_attempt3 4 NOT_RUNNING
 2026-12-24T15:08:06Z stage14_attempt3_DONE_rc0 freezing_hashing
 2026-12-24T15:08:40Z stage14_frozen sha256=fa6b639f addendum_written pod_ti2fycmv4v7axj_STOPPED_EXITED volume_preserved_pending_decision est_cumulative_6.55 cap850
+2026-12-24T15:49:37Z rtx_render_start Dallas_approved pod=ti2fycmv4v7axj volume=83dob8euon est_cumulative_6.55 cap850
+2026-12-24T15:49:56Z retry 1 start ti2 + create A40
+2026-12-24T15:50:42Z retry 2 start ti2 + create A40
+2026-12-24T15:51:29Z retry 3 start ti2 + create A40
+2026-12-24T15:52:15Z retry 4 start ti2 + create A40
+2026-12-24T15:53:01Z retry 5 start ti2 + create A40
+2026-12-24T15:53:06Z rtx_render A40_unavailable_5retries creating_H100_4.39h cap_headroom_1.95_strict_20min_budget
+2026-12-24T15:55:38Z poll_rtx 1
+2026-12-24T15:56:19Z poll_rtx 2
+2026-12-24T15:57:00Z poll_rtx 3
+2026-12-24T15:57:08Z rtx_render_attempt1_GPU_DEVICE_LOST_rc139 retry_minimal_config
+2026-12-24T15:57:42Z poll_rtx 4
+2026-12-24T15:58:23Z poll_rtx 5
+2026-12-24T15:59:04Z poll_rtx 6
+2026-12-24T15:59:45Z poll_rtx 7
+2026-12-24T16:00:27Z poll_rtx 8
+2026-12-24T16:00:52Z rtx_render_DONE_textured_fallback 52_frames mp4 pod_stopped est_cumulative_7.10 cap850

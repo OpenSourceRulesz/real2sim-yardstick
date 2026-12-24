@@ -132,3 +132,24 @@ untouched. Addendum reports/STAGE13_USD_ADDENDUM.md. Est cumulative ~$6.40,
 cap flag $8.50, pod left running per instruction, volume NOT terminated.
 Recommendation: stop pod on Dallas go; keep volume 2-3d only for stage14,
 else delete volume+exited pods (USD/logs frozen local).
+
+## RTX render attempt 2026-12-24T15:49-16:01Z — RTX crashed, textured fallback done
+Dallas approved restart pod for Isaac RTX render. A40 pods ti2/q7 start 400 host
+no free GPUs x5 retries; A40 create CA-MTL-1 unavailable. Only CA-MTL-1 GPU in
+catalog: H100 80GB secure $4.39/h LOW. Created pod z1l86g0kqxo89w on volume
+83dob8euon, strict budget (cap headroom ~$1.95).
+Assembled render-only USD referencing frozen s13 USDs at frozen s14 settled
+poses (Franka robot0 excluded, s14 default add; floor/light added for render).
+Isaac Sim 5.1 SimulationApp headless RTX: attempt1 RaytracedLighting and
+attempt2 minimal config both GPU crash VkResult ERROR_DEVICE_LOST during
+startup (before scene open), rc139, 0 frames. Driver 595.112.07 H100.
+Exact blocker: Isaac RTX/Vulkan renderer crashes in this env/host; same class
+as stage13 RTX plugin crash on A40.
+Fallback on same pod (labelled, NOT RTX): pyrender EGL textured s13 visual
+meshes at frozen s14 settled poses, 48 orbit + 4 stills 1280x720 + mp4.
+Output tgz sha256 7a1f6bbeafa23f2ae832d6a5c5c421e65d7cd459f740f814c6d875b3ce04fd0a
+verified local. Selected PNGs results/simfoundry_retry/visual_record/textured/;
+mp4 there locally, gitignored (*.mp4) excluded from push.
+Pod stopped EXITED 16:00Z, volume preserved. H100 ~7.5min ~$0.55; est
+cumulative ~$7.10 under $8.50 cap. No move/repair/rescore; original frozen
+bundle/score untouched.
